@@ -1,0 +1,616 @@
+[
+ {
+  "grupo": "Unitarias",
+  "archivo": "00-identidad.test.ts",
+  "nombre": "el código de las unitarias compila exactamente al HTML probado"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "01-geometria.test.ts",
+  "nombre": "recorte rectangular válido: quita justo 120 × 80 donde se pidió, desde cada esquina"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "01-geometria.test.ts",
+  "nombre": "recorte rectangular en la esquina deja seis puntos"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "01-geometria.test.ts",
+  "nombre": "recorte rectangular con medidas negativas o en cero"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "01-geometria.test.ts",
+  "nombre": "recorte rectangular fuera de la pieza, aunque sea por un milímetro"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "01-geometria.test.ts",
+  "nombre": "recorte rectangular que elimina o invalida la pieza"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "01-geometria.test.ts",
+  "nombre": "recorte rectangular con una medida sin escribir"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "01-geometria.test.ts",
+  "nombre": "diagonal de 200 × 300 en la esquina: 360,6 mm, cinco puntos y 30.000 mm² menos"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "01-geometria.test.ts",
+  "nombre": "diagonal de borde a borde: 509,9 mm"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "01-geometria.test.ts",
+  "nombre": "diagonal en las cuatro esquinas, y conservando un lado o el otro"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "01-geometria.test.ts",
+  "nombre": "diagonal puntos coincidentes"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "01-geometria.test.ts",
+  "nombre": "diagonal puntos fuera de la pieza"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "01-geometria.test.ts",
+  "nombre": "diagonal operaciones que se llevan la pieza"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "01-geometria.test.ts",
+  "nombre": "las dos cosas en la misma pieza siete puntos y las dos áreas restadas"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "01-geometria.test.ts",
+  "nombre": "las dos cosas en la misma pieza el rectángulo inicial, lo retirado y lo terminado cuadran"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "01-geometria.test.ts",
+  "nombre": "las dos cosas en la misma pieza lo retirado no aumenta los retales ni se acomoda otra pieza encima"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "01-geometria.test.ts",
+  "nombre": "las dos cosas en la misma pieza si se montan, no se adivina"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "01-geometria.test.ts",
+  "nombre": "al cambiar el mueble los puntos guardan su distancia y no se voltean, en todas las orientaciones"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "01-geometria.test.ts",
+  "nombre": "al cambiar el mueble si deja de caber, bloquea y no se recorta sola"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "01-geometria.test.ts",
+  "nombre": "uniones y trabajos que no se saben hacer detecta la unión con la tapa, con su porcentaje"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "01-geometria.test.ts",
+  "nombre": "uniones y trabajos que no se saben hacer si se lleva toda la unión, bloquea"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "01-geometria.test.ts",
+  "nombre": "uniones y trabajos que no se saben hacer lejos de toda unión no pregunta de más"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "01-geometria.test.ts",
+  "nombre": "uniones y trabajos que no se saben hacer un arco, otro trabajo o uno desconocido se guardan, se nombran y bloquean"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "02-parametrico-y-archivos.test.ts",
+  "nombre": "el mueble de 1200 × 1800 × 450 a 1350: base y tapa de 1314, trasero de 1326, entrepaños de 573 y 723"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "02-parametrico-y-archivos.test.ts",
+  "nombre": "el mueble de 1200 × 1800 × 450 el recorte sigue de 120 × 80 y en su sitio"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "02-parametrico-y-archivos.test.ts",
+  "nombre": "el mueble de 1200 × 1800 × 450 materiales y costos se recalculan, y al volver son los de antes"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "02-parametrico-y-archivos.test.ts",
+  "nombre": "el mueble de 1200 × 1800 × 450 guardar y leer el archivo no cambia nada"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "02-parametrico-y-archivos.test.ts",
+  "nombre": "proyectos de versiones anteriores personalizado-5.3.0: el CSV es el que daba su versión"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "02-parametrico-y-archivos.test.ts",
+  "nombre": "proyectos de versiones anteriores personalizado-con-frentes-5.3.0: el CSV es el que daba su versión"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "02-parametrico-y-archivos.test.ts",
+  "nombre": "proyectos de versiones anteriores biblioteca-5.2.6: el CSV es el que daba su versión"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "02-parametrico-y-archivos.test.ts",
+  "nombre": "proyectos de versiones anteriores la cajonera de 560 a 610: piezas de 609,6 y rieles de 500"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "02-parametrico-y-archivos.test.ts",
+  "nombre": "la aprobación es de un solo diseño: cualquier cambio de fabricación le cambia la huella"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "03-limites-y-azar.test.ts",
+  "nombre": "límites en el mínimo y el máximo no salen piezas negativas ni códigos repetidos"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "03-limites-y-azar.test.ts",
+  "nombre": "límites un archivo con medidas imposibles no se arregla a escondidas: no arma piezas, dice el rango y bloquea"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "03-limites-y-azar.test.ts",
+  "nombre": "límites piezas angostas: el zócalo de 80 admite trabajos hasta dejar el grueso del tablero"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "03-limites-y-azar.test.ts",
+  "nombre": "límites pegado al borde, un milímetro decide"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "03-limites-y-azar.test.ts",
+  "nombre": "al azar semillas 1 a 250"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "03-limites-y-azar.test.ts",
+  "nombre": "al azar semillas 251 a 500"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "03-limites-y-azar.test.ts",
+  "nombre": "al azar semillas 501 a 750"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "03-limites-y-azar.test.ts",
+  "nombre": "al azar semillas 751 a 1000"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "03-limites-y-azar.test.ts",
+  "nombre": "al azar la muestra sirve"
+ },
+ {
+  "grupo": "Unitarias",
+  "archivo": "04-resumen-comercial.test.ts",
+  "nombre": "resumen comercial: cuenta entrepaños fijos y móviles en singular, plural y tras guardar, sin confundir otros cierres"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "01-caso-1200-a-1350.spec.ts",
+  "nombre": "al pasar de 1200 a 1350 se recalculan piezas, materiales y costos, y al volver queda como estaba"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "01-caso-1200-a-1350.spec.ts",
+  "nombre": "guardar, recargar, exportar, importar en otro computador y restaurar la copia general"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "01-caso-1200-a-1350.spec.ts",
+  "nombre": "un cambio que se acaba de escribir no se pierde al cerrar la página"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "02-cajonera-anterior.spec.ts",
+  "nombre": "la cajonera de un proyecto anterior pasa de 560 a 610 de fondo"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "03-migracion.spec.ts",
+  "nombre": "personalizado-5.3.0: los documentos son los que daba la 5.3.0"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "03-migracion.spec.ts",
+  "nombre": "personalizado-con-frentes-5.3.0: los documentos son los que daba la 5.3.0"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "03-migracion.spec.ts",
+  "nombre": "biblioteca-5.2.6: los documentos son los que daba la 5.2.6"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "03-migracion.spec.ts",
+  "nombre": "actualizar en el mismo computador: lo guardado por la 5.3.0 lo abre la versión final"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "03-migracion.spec.ts",
+  "nombre": "un archivo dañado o de otra cosa no entra ni borra lo que hay"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "04-diagonal-y-documentos.spec.ts",
+  "nombre": "recorte de 80 × 60 y diagonal de 200 × 300 en el mismo costado: todos los documentos dicen lo mismo"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "04-diagonal-y-documentos.spec.ts",
+  "nombre": "la diagonal guarda sus distancias cuando el costado pasa de 1200 × 400 a 1300 × 450"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "04-diagonal-y-documentos.spec.ts",
+  "nombre": "las cuatro esquinas y los dos sentidos quedan donde se pidieron"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "05-editor.spec.ts",
+  "nombre": "entrepaños: agregar, mover, redimensionar, copiar y eliminar"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "05-editor.spec.ts",
+  "nombre": "divisiones: agregar, mover, redimensionar, copiar y eliminar"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "05-editor.spec.ts",
+  "nombre": "dos puertas con cuatro bisagras y tres cajones con sus piezas y tres pares de rieles"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "05-editor.spec.ts",
+  "nombre": "deshacer y rehacer, paso por paso"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "05-editor.spec.ts",
+  "nombre": "duplicar un mueble no comparte componentes"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "05-editor.spec.ts",
+  "nombre": "«Mi biblioteca»: guardar, usar en otro proyecto y cambiar la copia sin tocar el original"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "05-editor.spec.ts",
+  "nombre": "lo que no puede ser se dice con el nombre del componente y bloquea el plan › choques entre tableros"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "05-editor.spec.ts",
+  "nombre": "lo que no puede ser se dice con el nombre del componente y bloquea el plan › componentes fuera del mueble"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "05-editor.spec.ts",
+  "nombre": "lo que no puede ser se dice con el nombre del componente y bloquea el plan › apoyos en círculo"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "05-editor.spec.ts",
+  "nombre": "lo que no puede ser se dice con el nombre del componente y bloquea el plan › una referencia a un tablero que no existe"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "06-bloqueos.spec.ts",
+  "nombre": "diagonales que no se pueden hacer"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "06-bloqueos.spec.ts",
+  "nombre": "recortes que no se pueden hacer"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "06-bloqueos.spec.ts",
+  "nombre": "un arco queda anotado, no se dibuja parecido, y bloquea"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "07-aprobacion.spec.ts",
+  "nombre": "antes de aprobar se piden el anclaje, los dos cantos y la unión afectada"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "07-aprobacion.spec.ts",
+  "nombre": "una aprobación ficticia dura después de recargar, y los papeles dejan de ser borrador"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "07-aprobacion.spec.ts",
+  "nombre": "tumba la aprobación cambiar una dimensión del mueble"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "07-aprobacion.spec.ts",
+  "nombre": "tumba la aprobación cambiar el recorte"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "07-aprobacion.spec.ts",
+  "nombre": "tumba la aprobación cambiar la diagonal"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "07-aprobacion.spec.ts",
+  "nombre": "tumba la aprobación cambiar un herraje: de manija a push"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "07-aprobacion.spec.ts",
+  "nombre": "tumba la aprobación cambiar cómo se une un entrepaño"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "07-aprobacion.spec.ts",
+  "nombre": "tumba la aprobación cambiar de dónde se mide un entrepaño"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "07-aprobacion.spec.ts",
+  "nombre": "tumba la aprobación cambiar quitar un componente"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "07-aprobacion.spec.ts",
+  "nombre": "cambiar a qué tablero llega un componente tumba la aprobación"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "08-limites-y-azar.spec.ts",
+  "nombre": "las medidas del mueble: el mínimo y el máximo entran; lo que se pasa no, y se dice"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "08-limites-y-azar.spec.ts",
+  "nombre": "trabajos junto al borde y piezas angostas: se permite hasta el grueso del tablero, ni un milímetro menos"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "08-limites-y-azar.spec.ts",
+  "nombre": "cinco trabajos en un solo tablero, y montarlos uno sobre otro no se deja"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "08-limites-y-azar.spec.ts",
+  "nombre": "al azar por la pantalla, semilla 1"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "08-limites-y-azar.spec.ts",
+  "nombre": "al azar por la pantalla, semilla 2"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "08-limites-y-azar.spec.ts",
+  "nombre": "al azar por la pantalla, semilla 3"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "08-limites-y-azar.spec.ts",
+  "nombre": "al azar por la pantalla, semilla 4"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "08-limites-y-azar.spec.ts",
+  "nombre": "al azar por la pantalla, semilla 5"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "08-limites-y-azar.spec.ts",
+  "nombre": "al azar por la pantalla, semilla 6"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "08-limites-y-azar.spec.ts",
+  "nombre": "al azar por la pantalla, semilla 7"
+ },
+ {
+  "grupo": "Navegador",
+  "archivo": "08-limites-y-azar.spec.ts",
+  "nombre": "al azar por la pantalla, semilla 8"
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "1. Geometría y cálculos",
+  "nombre": "geometria",
+  "comprobaciones": 12
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "2. Relaciones paramétricas",
+  "nombre": "relaciones",
+  "comprobaciones": 17
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "3. Persistencia y migración",
+  "nombre": "persistencia",
+  "comprobaciones": 8
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "3. Persistencia: igual que la 5.3.0",
+  "nombre": "persistencia-530",
+  "comprobaciones": 121
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "5. Correspondencia documental",
+  "nombre": "documentos",
+  "comprobaciones": 8
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "6. Bloqueos y aprobaciones",
+  "nombre": "bloqueos",
+  "comprobaciones": 44
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "Casos al azar",
+  "nombre": "azar",
+  "comprobaciones": 7
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "Motor, pruebas de versiones anteriores",
+  "nombre": "pruebas/motor",
+  "comprobaciones": 1203
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "4. Interfaz, de extremo a extremo",
+  "nombre": "diagonal: entrepano",
+  "comprobaciones": 27
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "4. Interfaz, de extremo a extremo",
+  "nombre": "diagonal: invalida",
+  "comprobaciones": 12
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "4. Interfaz, de extremo a extremo",
+  "nombre": "diagonal: costado",
+  "comprobaciones": 64
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "4. Interfaz, de extremo a extremo",
+  "nombre": "diagonal: aprobar",
+  "comprobaciones": 8
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "4. Interfaz, de extremo a extremo",
+  "nombre": "diagonal: anterior",
+  "comprobaciones": 4
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "4. Interfaz, de extremo a extremo",
+  "nombre": "editor: tableros",
+  "comprobaciones": 11
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "4. Interfaz, de extremo a extremo",
+  "nombre": "editor: frentes",
+  "comprobaciones": 31
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "4. Interfaz, de extremo a extremo",
+  "nombre": "editor: avisos",
+  "comprobaciones": 6
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "4. Interfaz, de extremo a extremo",
+  "nombre": "editor: copias",
+  "comprobaciones": 18
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "4. Interfaz, de extremo a extremo",
+  "nombre": "editor: cajonera",
+  "comprobaciones": 5
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "4. Interfaz, de extremo a extremo",
+  "nombre": "personalizado: viejo",
+  "comprobaciones": 4
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "4. Interfaz, de extremo a extremo",
+  "nombre": "personalizado: limites",
+  "comprobaciones": 8
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "4. Interfaz, de extremo a extremo",
+  "nombre": "personalizado: celular",
+  "comprobaciones": 6
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "4. Interfaz, de extremo a extremo",
+  "nombre": "general",
+  "comprobaciones": 9
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "4. Interfaz, de extremo a extremo",
+  "nombre": "personalizado: flujo",
+  "comprobaciones": 51
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "4. Interfaz, de extremo a extremo",
+  "nombre": "confirmar",
+  "comprobaciones": 16
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "4. Interfaz, de extremo a extremo",
+  "nombre": "referencias",
+  "comprobaciones": 18
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "4. Interfaz, de extremo a extremo",
+  "nombre": "planos",
+  "comprobaciones": 82
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "4. Interfaz, de extremo a extremo",
+  "nombre": "visita de CLN-F y KLA-F",
+  "comprobaciones": 119
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "4. Interfaz, de extremo a extremo",
+  "nombre": "recorrido",
+  "comprobaciones": 194
+ },
+ {
+  "grupo": "Anteriores",
+  "archivo": "4. Interfaz, de extremo a extremo",
+  "nombre": "confianza",
+  "comprobaciones": 388
+ }
+]

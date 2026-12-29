@@ -1,0 +1,1129 @@
+{
+ "codigo": "KLA-M",
+ "webgl": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+ "registro": [
+  {
+   "tipo": "no se pudo",
+   "texto": "Interruptor en el costado derecho (A=300 / H=120): los puntos van en paredes, no en muebles. Se puso como toma en la pared del fondo solo para dejar el sitio."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "A1 Doble colgador: Bajo el tubo de este mueble, nivel 2 quedan 882 mm: la ropa colgada necesita al menos 900."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "A2 Entrepaños y nicho: Los entrepaños de este mueble, nivel 1 tienen 964 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "A2 Entrepaños y nicho: Los entrepaños de este mueble, nivel 3 tienen 964 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+  },
+  {
+   "tipo": "no se pudo",
+   "texto": "Nicho de 60 × 60 en arco R30: no hay calados curvos ni un nicho más angosto que el módulo. Salió un espacio abierto recto de 96,4 × 60 cm, entre 90 y 150 cm."
+  },
+  {
+   "tipo": "no se pudo",
+   "texto": "LED curvo de 70 cm con canal, driver e interruptor: no existen en la aplicación."
+  },
+  {
+   "tipo": "no se pudo",
+   "texto": "Nicho en otro color por dentro (Blanco Nevado): el color del interior es uno solo por mueble."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "A3 Gavetas y ropa larga: Toma eléctrica detrás de «A3 Gavetas y ropa larga», a 1200 mm del piso. Deje cómo llegar a ella."
+  },
+  {
+   "tipo": "cambio",
+   "texto": "A3: con el espacio de 60 cm, las puertas salen de unos 60 y 40 cm, no de 50 y 50: cada puerta sigue a su espacio."
+  }
+ ],
+ "consola": [],
+ "finales": [
+  {
+   "mueble": "A1 Doble colgador",
+   "avisos": [
+    "Bajo el tubo de este mueble, nivel 2 quedan 882 mm: la ropa colgada necesita al menos 900."
+   ],
+   "notas": []
+  },
+  {
+   "mueble": "A2 Entrepaños y nicho",
+   "avisos": [
+    "Los entrepaños de este mueble, nivel 1 tienen 964 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+    "Los entrepaños de este mueble, nivel 3 tienen 964 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+   ],
+   "notas": []
+  },
+  {
+   "mueble": "A3 Gavetas y ropa larga",
+   "avisos": [
+    "Toma eléctrica detrás de «A3 Gavetas y ropa larga», a 1200 mm del piso. Deje cómo llegar a ella."
+   ],
+   "notas": []
+  }
+ ],
+ "barra": [],
+ "cuarto": [
+  "Toma eléctrica detrás de «A3 Gavetas y ropa larga», a 1200 mm del piso. Deje cómo llegar a ella."
+ ],
+ "reabre": true,
+ "difImportar": [],
+ "herrajes": [
+  [
+   "Bisagra recta (Bonuit HBM554-01)",
+   "36 und"
+  ],
+  [
+   "Manija",
+   "18 und"
+  ],
+  [
+   "Riel para cajón de 450 mm (Bonuit HRE126 o HRE320)",
+   "4 par"
+  ],
+  [
+   "Soporte de entrepaño",
+   "20 und"
+  ],
+  [
+   "Soporte de tubo",
+   "8 und"
+  ],
+  [
+   "Tubo para colgar de 363 mm",
+   "1 und"
+  ],
+  [
+   "Tubo para colgar de 563 mm",
+   "1 und"
+  ],
+  [
+   "Tubo para colgar de 954 mm",
+   "2 und"
+  ]
+ ],
+ "material": [
+  [
+   "Blanco Nevado",
+   "18 mm",
+   "6,88 m²",
+   "1,8"
+  ],
+  [
+   "Niebla",
+   "18 mm",
+   "28,73 m²",
+   "7,4"
+  ],
+  [
+   "Niebla",
+   "6 mm",
+   "0,77 m²",
+   "0,2"
+  ],
+  [
+   "Canto delgado (0,4 mm)",
+   "",
+   "45,5 m",
+   ""
+  ],
+  [
+   "Canto grueso (1 mm)",
+   "",
+   "47,6 m",
+   ""
+  ]
+ ],
+ "porMueble": [
+  "M1-04",
+  "M1-10 M1-11",
+  "M1-12 M1-13",
+  "M1-01 M1-02",
+  "M1-03",
+  "M1-07",
+  "M1-08 M1-09",
+  "M1-05",
+  "M1-06",
+  "M2-04",
+  "M2-12 M2-13",
+  "M2-18 M2-19",
+  "M2-20 M2-21",
+  "M2-01 M2-02",
+  "M2-03",
+  "M2-07",
+  "M2-08 M2-14 M2-15",
+  "M2-09 M2-10 M2-11 M2-16 M2-17",
+  "M2-05",
+  "M2-06",
+  "M3-04",
+  "M3-41",
+  "M3-44",
+  "M3-42",
+  "M3-45",
+  "M3-21 M3-27 M3-33 M3-39",
+  "M3-01 M3-02",
+  "M3-03",
+  "M3-07",
+  "M3-08",
+  "M3-09 M3-40",
+  "M3-43",
+  "M3-05",
+  "M3-06",
+  "M3-10 M3-11 M3-13 M3-14",
+  "M3-12 M3-15",
+  "M3-16 M3-17 M3-22 M3-23 M3-28 M3-29 M3-34 M3-35",
+  "M3-19 M3-25 M3-31 M3-37",
+  "M3-18 M3-24 M3-30 M3-36",
+  "M3-20 M3-26 M3-32 M3-38"
+ ],
+ "piezas": [
+  [
+   "M1-01",
+   "Costado",
+   "2400 × 600",
+   "2400 × 599,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M1-02",
+   "Costado",
+   "2400 × 600",
+   "2400 × 599,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M1-03",
+   "Base",
+   "964 × 600",
+   "964 × 599,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M1-04",
+   "Zócalo",
+   "964 × 80",
+   "964 × 79",
+   "18",
+   "Blanco Nevado",
+   "arriba"
+  ],
+  [
+   "M1-05",
+   "Apoyo del zócalo",
+   "532 × 80",
+   "532 × 80",
+   "18",
+   "Niebla",
+   "Sin canto"
+  ],
+  [
+   "M1-06",
+   "Trasero",
+   "2284 × 964",
+   "2284 × 964",
+   "18",
+   "Niebla",
+   "Sin canto"
+  ],
+  [
+   "M1-07",
+   "Tapa",
+   "964 × 600",
+   "964 × 599,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M1-08",
+   "Entrepaño fijo",
+   "964 × 582",
+   "964 × 581,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M1-09",
+   "Entrepaño fijo",
+   "964 × 582",
+   "964 × 581,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M1-10",
+   "Puerta",
+   "1889 × 496",
+   "1887 × 494",
+   "18",
+   "Blanco Nevado",
+   "Los 4 lados"
+  ],
+  [
+   "M1-11",
+   "Puerta",
+   "1889 × 496",
+   "1887 × 494",
+   "18",
+   "Blanco Nevado",
+   "Los 4 lados"
+  ],
+  [
+   "M1-12",
+   "Puerta",
+   "423 × 496",
+   "421 × 494",
+   "18",
+   "Blanco Nevado",
+   "Los 4 lados"
+  ],
+  [
+   "M1-13",
+   "Puerta",
+   "423 × 496",
+   "421 × 494",
+   "18",
+   "Blanco Nevado",
+   "Los 4 lados"
+  ],
+  [
+   "M2-01",
+   "Costado",
+   "2400 × 600",
+   "2400 × 599,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M2-02",
+   "Costado",
+   "2400 × 600",
+   "2400 × 599,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M2-03",
+   "Base",
+   "964 × 600",
+   "964 × 599,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M2-04",
+   "Zócalo",
+   "964 × 80",
+   "964 × 79",
+   "18",
+   "Blanco Nevado",
+   "arriba"
+  ],
+  [
+   "M2-05",
+   "Apoyo del zócalo",
+   "532 × 80",
+   "532 × 80",
+   "18",
+   "Niebla",
+   "Sin canto"
+  ],
+  [
+   "M2-06",
+   "Trasero",
+   "2284 × 964",
+   "2284 × 964",
+   "18",
+   "Niebla",
+   "Sin canto"
+  ],
+  [
+   "M2-07",
+   "Tapa",
+   "964 × 600",
+   "964 × 599,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M2-08",
+   "Entrepaño fijo",
+   "964 × 582",
+   "964 × 581,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M2-09",
+   "Entrepaño",
+   "964 × 562",
+   "964 × 561,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M2-10",
+   "Entrepaño",
+   "964 × 562",
+   "964 × 561,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M2-11",
+   "Entrepaño",
+   "964 × 562",
+   "964 × 561,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M2-12",
+   "Puerta",
+   "807 × 496",
+   "805 × 494",
+   "18",
+   "Blanco Nevado",
+   "Los 4 lados"
+  ],
+  [
+   "M2-13",
+   "Puerta",
+   "807 × 496",
+   "805 × 494",
+   "18",
+   "Blanco Nevado",
+   "Los 4 lados"
+  ],
+  [
+   "M2-14",
+   "Entrepaño fijo",
+   "964 × 582",
+   "964 × 581,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M2-15",
+   "Entrepaño fijo",
+   "964 × 582",
+   "964 × 581,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M2-16",
+   "Entrepaño",
+   "964 × 562",
+   "964 × 561,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M2-17",
+   "Entrepaño",
+   "964 × 562",
+   "964 × 561,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M2-18",
+   "Puerta",
+   "460 × 496",
+   "458 × 494",
+   "18",
+   "Blanco Nevado",
+   "Los 4 lados"
+  ],
+  [
+   "M2-19",
+   "Puerta",
+   "460 × 496",
+   "458 × 494",
+   "18",
+   "Blanco Nevado",
+   "Los 4 lados"
+  ],
+  [
+   "M2-20",
+   "Puerta",
+   "423 × 496",
+   "421 × 494",
+   "18",
+   "Blanco Nevado",
+   "Los 4 lados"
+  ],
+  [
+   "M2-21",
+   "Puerta",
+   "423 × 496",
+   "421 × 494",
+   "18",
+   "Blanco Nevado",
+   "Los 4 lados"
+  ],
+  [
+   "M3-01",
+   "Costado",
+   "2400 × 600",
+   "2400 × 599,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M3-02",
+   "Costado",
+   "2400 × 600",
+   "2400 × 599,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M3-03",
+   "Base",
+   "964 × 600",
+   "964 × 599,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M3-04",
+   "Zócalo",
+   "964 × 80",
+   "964 × 79",
+   "18",
+   "Blanco Nevado",
+   "arriba"
+  ],
+  [
+   "M3-05",
+   "Apoyo del zócalo",
+   "532 × 80",
+   "532 × 80",
+   "18",
+   "Niebla",
+   "Sin canto"
+  ],
+  [
+   "M3-06",
+   "Trasero",
+   "2284 × 964",
+   "2284 × 964",
+   "18",
+   "Niebla",
+   "Sin canto"
+  ],
+  [
+   "M3-07",
+   "Tapa",
+   "964 × 600",
+   "964 × 599,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M3-08",
+   "División vertical",
+   "2284 × 582",
+   "2284 × 581,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M3-09",
+   "Entrepaño fijo",
+   "573 × 582",
+   "573 × 581,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M3-10",
+   "Separador de cajonera",
+   "800 × 100",
+   "800 × 99,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M3-11",
+   "Separador de cajonera",
+   "800 × 100",
+   "800 × 99,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M3-12",
+   "Costado de cajonera",
+   "800 × 502",
+   "800 × 501,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M3-13",
+   "Separador de cajonera",
+   "800 × 100",
+   "800 × 99,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M3-14",
+   "Separador de cajonera",
+   "800 × 100",
+   "800 × 99,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M3-15",
+   "Costado de cajonera",
+   "800 × 502",
+   "800 × 501,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M3-16",
+   "Cajón: costado",
+   "450 × 146",
+   "450 × 145,6",
+   "18",
+   "Niebla",
+   "arriba"
+  ],
+  [
+   "M3-17",
+   "Cajón: costado",
+   "450 × 146",
+   "450 × 145,6",
+   "18",
+   "Niebla",
+   "arriba"
+  ],
+  [
+   "M3-18",
+   "Cajón: frente interior",
+   "438 × 146",
+   "438 × 145,6",
+   "18",
+   "Niebla",
+   "arriba"
+  ],
+  [
+   "M3-19",
+   "Cajón: espaldar",
+   "438 × 146",
+   "438 × 145,6",
+   "18",
+   "Niebla",
+   "arriba"
+  ],
+  [
+   "M3-20",
+   "Cajón: fondo",
+   "450 × 426",
+   "450 × 426",
+   "6",
+   "Niebla",
+   "Sin canto"
+  ],
+  [
+   "M3-21",
+   "Frente de cajón",
+   "196 × 496",
+   "194 × 494",
+   "18",
+   "Blanco Nevado",
+   "Los 4 lados"
+  ],
+  [
+   "M3-22",
+   "Cajón: costado",
+   "450 × 146",
+   "450 × 145,6",
+   "18",
+   "Niebla",
+   "arriba"
+  ],
+  [
+   "M3-23",
+   "Cajón: costado",
+   "450 × 146",
+   "450 × 145,6",
+   "18",
+   "Niebla",
+   "arriba"
+  ],
+  [
+   "M3-24",
+   "Cajón: frente interior",
+   "438 × 146",
+   "438 × 145,6",
+   "18",
+   "Niebla",
+   "arriba"
+  ],
+  [
+   "M3-25",
+   "Cajón: espaldar",
+   "438 × 146",
+   "438 × 145,6",
+   "18",
+   "Niebla",
+   "arriba"
+  ],
+  [
+   "M3-26",
+   "Cajón: fondo",
+   "450 × 426",
+   "450 × 426",
+   "6",
+   "Niebla",
+   "Sin canto"
+  ],
+  [
+   "M3-27",
+   "Frente de cajón",
+   "196 × 496",
+   "194 × 494",
+   "18",
+   "Blanco Nevado",
+   "Los 4 lados"
+  ],
+  [
+   "M3-28",
+   "Cajón: costado",
+   "450 × 146",
+   "450 × 145,6",
+   "18",
+   "Niebla",
+   "arriba"
+  ],
+  [
+   "M3-29",
+   "Cajón: costado",
+   "450 × 146",
+   "450 × 145,6",
+   "18",
+   "Niebla",
+   "arriba"
+  ],
+  [
+   "M3-30",
+   "Cajón: frente interior",
+   "438 × 146",
+   "438 × 145,6",
+   "18",
+   "Niebla",
+   "arriba"
+  ],
+  [
+   "M3-31",
+   "Cajón: espaldar",
+   "438 × 146",
+   "438 × 145,6",
+   "18",
+   "Niebla",
+   "arriba"
+  ],
+  [
+   "M3-32",
+   "Cajón: fondo",
+   "450 × 426",
+   "450 × 426",
+   "6",
+   "Niebla",
+   "Sin canto"
+  ],
+  [
+   "M3-33",
+   "Frente de cajón",
+   "196 × 496",
+   "194 × 494",
+   "18",
+   "Blanco Nevado",
+   "Los 4 lados"
+  ],
+  [
+   "M3-34",
+   "Cajón: costado",
+   "450 × 146",
+   "450 × 145,6",
+   "18",
+   "Niebla",
+   "arriba"
+  ],
+  [
+   "M3-35",
+   "Cajón: costado",
+   "450 × 146",
+   "450 × 145,6",
+   "18",
+   "Niebla",
+   "arriba"
+  ],
+  [
+   "M3-36",
+   "Cajón: frente interior",
+   "438 × 146",
+   "438 × 145,6",
+   "18",
+   "Niebla",
+   "arriba"
+  ],
+  [
+   "M3-37",
+   "Cajón: espaldar",
+   "438 × 146",
+   "438 × 145,6",
+   "18",
+   "Niebla",
+   "arriba"
+  ],
+  [
+   "M3-38",
+   "Cajón: fondo",
+   "450 × 426",
+   "450 × 426",
+   "6",
+   "Niebla",
+   "Sin canto"
+  ],
+  [
+   "M3-39",
+   "Frente de cajón",
+   "196 × 496",
+   "194 × 494",
+   "18",
+   "Blanco Nevado",
+   "Los 4 lados"
+  ],
+  [
+   "M3-40",
+   "Entrepaño fijo",
+   "573 × 582",
+   "573 × 581,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M3-41",
+   "Puerta",
+   "1889 × 596",
+   "1887 × 594",
+   "18",
+   "Blanco Nevado",
+   "Los 4 lados"
+  ],
+  [
+   "M3-42",
+   "Puerta",
+   "423 × 596",
+   "421 × 594",
+   "18",
+   "Blanco Nevado",
+   "Los 4 lados"
+  ],
+  [
+   "M3-43",
+   "Entrepaño fijo",
+   "373 × 582",
+   "373 × 581,6",
+   "18",
+   "Niebla",
+   "frente"
+  ],
+  [
+   "M3-44",
+   "Puerta",
+   "1889 × 396",
+   "1887 × 394",
+   "18",
+   "Blanco Nevado",
+   "Los 4 lados"
+  ],
+  [
+   "M3-45",
+   "Puerta",
+   "423 × 396",
+   "421 × 394",
+   "18",
+   "Blanco Nevado",
+   "Los 4 lados"
+  ]
+ ],
+ "planBien": true,
+ "plan": [
+  "M3-41",
+  "M1-10",
+  "M1-11",
+  "M1-04",
+  "M3-04",
+  "M3-42",
+  "M2-18",
+  "M2-21",
+  "M3-21",
+  "M3-27",
+  "M3-44",
+  "M2-04",
+  "M2-12",
+  "M2-13",
+  "M2-19",
+  "M2-20",
+  "M1-12",
+  "M1-13",
+  "M3-33",
+  "M3-39",
+  "M3-45",
+  "M2-06",
+  "M1-01",
+  "M3-06",
+  "M1-02",
+  "M1-06",
+  "M3-01",
+  "M3-02",
+  "M2-01",
+  "M2-02",
+  "M3-08",
+  "M2-03",
+  "M2-07",
+  "M1-03",
+  "M3-03",
+  "M3-34",
+  "M3-35",
+  "M3-18",
+  "M3-19",
+  "M3-36",
+  "M3-37",
+  "M3-07",
+  "M1-07",
+  "M2-08",
+  "M2-14",
+  "M2-15",
+  "M1-08",
+  "M3-43",
+  "M3-24",
+  "M3-25",
+  "M3-30",
+  "M3-31",
+  "M1-09",
+  "M2-09",
+  "M2-10",
+  "M2-11",
+  "M2-16",
+  "M2-17",
+  "M3-16",
+  "M3-17",
+  "M3-22",
+  "M3-23",
+  "M3-28",
+  "M3-29",
+  "M1-05",
+  "M3-12",
+  "M3-15",
+  "M3-09",
+  "M3-40",
+  "M3-10",
+  "M3-11",
+  "M3-13",
+  "M3-14",
+  "M2-05",
+  "M3-05",
+  "M3-20",
+  "M3-26",
+  "M3-32",
+  "M3-38"
+ ],
+ "fuera": [],
+ "laminas": [
+  "Blanco Nevado de 18 mm: 2 láminas",
+  "Niebla de 18 mm: 8 láminas",
+  "Niebla de 6 mm: 1 lámina"
+ ],
+ "sinPrecio": [
+  "Blanco Nevado de 18 mm",
+  "Niebla de 18 mm",
+  "Niebla de 6 mm",
+  "Canto delgado",
+  "Canto grueso",
+  "Bisagra recta (Bonuit HBM554-01)",
+  "Manija",
+  "Riel para cajón de 450 mm (Bonuit HRE126 o HRE320)",
+  "Soporte de entrepaño",
+  "Soporte de tubo",
+  "Tubo para colgar de 363 mm",
+  "Tubo para colgar de 563 mm",
+  "Tubo para colgar de 954 mm",
+  "Mano de obra"
+ ],
+ "cot": {
+  "renglones": [
+   {
+    "cantidad": "1,77 láminas",
+    "nombre": "Blanco Nevado de 18 mm",
+    "precio": "280.000",
+    "total": "$ 496.407"
+   },
+   {
+    "cantidad": "7,4 láminas",
+    "nombre": "Niebla de 18 mm",
+    "precio": "280.000",
+    "total": "$ 2.071.901"
+   },
+   {
+    "cantidad": "0,2 láminas",
+    "nombre": "Niebla de 6 mm",
+    "precio": "280.000",
+    "total": "$ 55.296"
+   },
+   {
+    "cantidad": "45,53 m",
+    "nombre": "Canto delgado",
+    "precio": "1.500",
+    "total": "$ 68.297"
+   },
+   {
+    "cantidad": "47,57 m",
+    "nombre": "Canto grueso",
+    "precio": "2.500",
+    "total": "$ 118.930"
+   },
+   {
+    "cantidad": "36 und",
+    "nombre": "Bisagra recta (Bonuit HBM554-01)",
+    "precio": "9.000",
+    "total": "$ 324.000"
+   },
+   {
+    "cantidad": "18 und",
+    "nombre": "Manija",
+    "precio": "12.000",
+    "total": "$ 216.000"
+   },
+   {
+    "cantidad": "4 par",
+    "nombre": "Riel para cajón de 450 mm (Bonuit HRE126 o HRE320)",
+    "precio": "45.000",
+    "total": "$ 180.000"
+   },
+   {
+    "cantidad": "20 und",
+    "nombre": "Soporte de entrepaño",
+    "precio": "500",
+    "total": "$ 10.000"
+   },
+   {
+    "cantidad": "8 und",
+    "nombre": "Soporte de tubo",
+    "precio": "3.000",
+    "total": "$ 24.000"
+   },
+   {
+    "cantidad": "1 und",
+    "nombre": "Tubo para colgar de 363 mm",
+    "precio": "25.000",
+    "total": "$ 25.000"
+   },
+   {
+    "cantidad": "1 und",
+    "nombre": "Tubo para colgar de 563 mm",
+    "precio": "25.000",
+    "total": "$ 25.000"
+   },
+   {
+    "cantidad": "2 und",
+    "nombre": "Tubo para colgar de 954 mm",
+    "precio": "25.000",
+    "total": "$ 50.000"
+   },
+   {
+    "cantidad": "3 módulos",
+    "nombre": "Mano de obra por módulo",
+    "precio": "120.000",
+    "total": "$ 360.000"
+   },
+   {
+    "cantidad": "1",
+    "nombre": "Mano de obra general",
+    "precio": "500.000",
+    "total": "$ 500.000"
+   }
+  ],
+  "resumen": [
+   [
+    "Tableros",
+    "$ 2.623.604"
+   ],
+   [
+    "Canto",
+    "$ 187.227"
+   ],
+   [
+    "Herrajes y accesorios",
+    "$ 854.000"
+   ],
+   [
+    "Mano de obra",
+    "$ 860.000"
+   ],
+   [
+    "Otros costos",
+    "$ 0"
+   ],
+   [
+    "Costo",
+    "$ 4.524.831"
+   ],
+   [
+    "Ganancia",
+    "$ 1.357.449"
+   ],
+   [
+    "Valor estimado",
+    "$ 5.882.280"
+   ]
+  ],
+  "avisos": []
+ },
+ "avisosCorte": [],
+ "avisosEntrega": []
+}

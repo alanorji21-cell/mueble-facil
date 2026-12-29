@@ -1,0 +1,7 @@
+13. Proyecto de la 5.2.6
+  ✓ lo guardado por la 5.2.6 aparece: Ejemplo: apartaestudio, CLN-F
+  ✓ los muebles de CLN-F entran sin cambiar
+  ✓ pasa de la versión 4 a la 5
+  ✓ sin errores de la aplicación
+
+4 bien, 0 mal

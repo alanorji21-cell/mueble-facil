@@ -1,0 +1,169 @@
+﻿BORRADOR · NO CORTAR
+Este diseño no está aprobado para el taller.
+Identificación del diseño: IEUT-0J18-RF28-X
+Antes de cortar, revise las medidas definitivas del sitio y las fichas de los equipos.
+Lista de corte: CLN-F
+Cliente: Marta Ruiz (ficticia)
+
+POR MÓDULO
+Módulo;Pieza;Cantidad;Largo terminado (mm);Ancho terminado (mm);Espesor (mm);Material;Veta;Canto largo 1;Canto largo 2;Canto ancho 1;Canto ancho 2;Grosor del canto (mm);Largo de corte (mm);Ancho de corte (mm);Revisar;Códigos;Dónde va el canto
+R1 Relleno;Listón del relleno;1;2300;60;18;Blanco Nevado;Sin veta;No;No;No;No;;2300;60;;M1-02;Sin canto
+R1 Relleno;Zócalo;1;50;100;18;Rovere;A lo largo;Sí;No;No;No;1;50;99;;M1-03;arriba
+R1 Relleno;Relleno;1;2300;50;18;Rovere;A lo largo;Sí;No;No;No;1;2300;49;;M1-01;derecho
+A1 Costado izq nevera;Panel lateral;1;2400;770;18;Rovere;A lo largo;Sí;No;Sí;No;1;2399;769;;M2-01;frente, arriba
+A1 Nevera Haceb BM382;SIN PIEZAS;0;;;;;;;;;;;;;
+A1 Costado der nevera;Panel lateral;1;2400;770;18;Rovere;A lo largo;Sí;No;Sí;No;1;2399;769;;M4-01;frente, arriba
+a1 Sobre nevera;Costado;2;364;600;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;364;599,6;;M5-01 M5-02;frente
+a1 Sobre nevera;Base;1;614;600;18;Blanco Nevado;Sin veta;Sí;No;Sí;Sí;0,4;613,2;599,6;;M5-03;frente, derecho, izquierdo
+a1 Sobre nevera;Tapa;1;614;600;18;Blanco Nevado;Sin veta;Sí;No;Sí;Sí;0,4;613,2;599,6;;M5-05;frente, derecho, izquierdo
+a1 Sobre nevera;Refuerzo trasero;3;578;100;18;Blanco Nevado;Sin veta;No;No;No;No;;578;100;;M5-06 M5-07 M5-08;Sin canto
+a1 Sobre nevera;Trasero;1;376;590;6;Blanco Nevado;Sin veta;No;No;No;No;;376;590;;M5-04;Sin canto
+a1 Sobre nevera;Puerta;2;410;303,5;18;Rovere;A lo largo;Sí;Sí;Sí;Sí;1;408;301,5;;M5-09 M5-10;Los 4 lados
+A2 Lavaplatos;Costado;2;780;560;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;780;559,6;;M6-01 M6-02;frente
+A2 Lavaplatos;Base;1;764;560;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;764;559,6;;M6-03;frente
+A2 Lavaplatos;Refuerzo trasero;1;764;100;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;764;99,6;;M6-05;abajo
+A2 Lavaplatos;Zócalo;1;800;100;18;Rovere;A lo largo;Sí;No;No;No;1;800;99;;M6-04;arriba
+A2 Lavaplatos;Puerta;2;728;396,5;18;Rovere;A lo largo;Sí;Sí;Sí;Sí;1;726;394,5;;M6-06 M6-07;Los 4 lados
+A3 Gavetero 45;Costado;2;780;560;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;780;559,6;;M7-01 M7-02;frente
+A3 Gavetero 45;Base;1;414;560;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;414;559,6;;M7-03;frente
+A3 Gavetero 45;Refuerzo trasero;1;414;100;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;414;99,6;;M7-05;abajo
+A3 Gavetero 45;Cajón: costado;2;450;172,7;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;450;172,3;;M7-06 M7-07;arriba
+A3 Gavetero 45;Cajón: costado;2;450;170,7;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;450;170,3;;M7-12 M7-13;arriba
+A3 Gavetero 45;Cajón: costado;2;450;163,7;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;450;163,3;;M7-18 M7-19;arriba
+A3 Gavetero 45;Cajón: espaldar;1;351;172,7;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;351;172,3;;M7-09;arriba
+A3 Gavetero 45;Cajón: espaldar;1;351;170,7;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;351;170,3;;M7-15;arriba
+A3 Gavetero 45;Cajón: espaldar;1;351;163,7;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;351;163,3;;M7-21;arriba
+A3 Gavetero 45;Cajón: fondo;3;351;414;18;Blanco Nevado;Sin veta;No;No;No;No;;351;414;;M7-10 M7-16 M7-22;Sin canto
+A3 Gavetero 45;Cajón: frente interior;1;351;172,7;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;351;172,3;;M7-08;arriba
+A3 Gavetero 45;Cajón: frente interior;1;351;170,7;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;351;170,3;;M7-14;arriba
+A3 Gavetero 45;Cajón: frente interior;1;351;163,7;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;351;163,3;;M7-20;arriba
+A3 Gavetero 45;Zócalo;1;450;100;18;Rovere;A lo largo;Sí;No;No;No;1;450;99;;M7-04;arriba
+A3 Gavetero 45;Frente de cajón;3;222,7;446;18;Rovere;A lo largo;Sí;Sí;Sí;Sí;1;220,7;444;;M7-11 M7-17 M7-23;Los 4 lados
+A4 Coccion gas;Costado;2;780;560;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;780;559,6;;M8-01 M8-02;frente
+A4 Coccion gas;Base;1;564;560;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;564;559,6;;M8-03;frente
+A4 Coccion gas;Refuerzo trasero;1;564;100;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;564;99,6;;M8-05;abajo
+A4 Coccion gas;Zócalo;1;600;100;18;Rovere;A lo largo;Sí;No;No;No;1;600;99;;M8-04;arriba
+A4 Coccion gas;Puerta;2;728;296,5;18;Rovere;A lo largo;Sí;Sí;Sí;Sí;1;726;294,5;;M8-06 M8-07;Los 4 lados
+A5 Base 40;Costado;2;780;560;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;780;559,6;;M9-01 M9-02;frente
+A5 Base 40;Base;1;364;560;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;364;559,6;;M9-03;frente
+A5 Base 40;Entrepaño;1;364;542;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;364;541,6;;M9-06;frente
+A5 Base 40;Refuerzo trasero;1;364;100;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;364;99,6;;M9-05;abajo
+A5 Base 40;Zócalo;1;400;100;18;Rovere;A lo largo;Sí;No;No;No;1;400;99;;M9-04;arriba
+A5 Base 40;Puerta;1;728;396;18;Rovere;A lo largo;Sí;Sí;Sí;Sí;1;726;394;;M9-07;Los 4 lados
+R2 Relleno;Listón del relleno;1;780;60;18;Blanco Nevado;Sin veta;No;No;No;No;;780;60;;M10-02;Sin canto
+R2 Relleno;Zócalo;1;50;100;18;Rovere;A lo largo;Sí;No;No;No;1;50;99;;M10-03;arriba
+R2 Relleno;Relleno;1;780;50;18;Rovere;A lo largo;Sí;No;No;No;1;780;49;;M10-01;derecho
+a2 Platero 80;Costado;2;764;320;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;764;319,6;;M11-01 M11-02;frente
+a2 Platero 80;Base;1;800;320;18;Blanco Nevado;Sin veta;Sí;No;Sí;Sí;0,4;799,2;319,6;;M11-03;frente, derecho, izquierdo
+a2 Platero 80;Tapa;1;800;320;18;Blanco Nevado;Sin veta;Sí;No;Sí;Sí;0,4;799,2;319,6;;M11-05;frente, derecho, izquierdo
+a2 Platero 80;Refuerzo trasero;3;764;100;18;Blanco Nevado;Sin veta;No;No;No;No;;764;100;;M11-06 M11-07 M11-08;Sin canto
+a2 Platero 80;Trasero;1;776;776;6;Blanco Nevado;Sin veta;No;No;No;No;;776;776;;M11-04;Sin canto
+a2 Platero 80;Puerta;2;810;396,5;18;Rovere;A lo largo;Sí;Sí;Sí;Sí;1;808;394,5;;M11-09 M11-10;Los 4 lados
+a3 Abierto 45;Costado;2;764;320;18;Rovere;A lo largo;Sí;No;No;No;0,4;764;319,6;;M12-01 M12-02;frente
+a3 Abierto 45;Base;1;450;320;18;Rovere;A lo largo;Sí;No;Sí;Sí;0,4;449,2;319,6;;M12-03;frente, derecho, izquierdo
+a3 Abierto 45;Tapa;1;450;320;18;Rovere;A lo largo;Sí;No;Sí;Sí;0,4;449,2;319,6;;M12-05;frente, derecho, izquierdo
+a3 Abierto 45;Entrepaño;1;414;296;18;Rovere;A lo largo;Sí;No;No;No;0,4;414;295,6;;M12-09;frente
+a3 Abierto 45;Refuerzo trasero;3;414;100;18;Rovere;A lo largo;No;No;No;No;;414;100;;M12-06 M12-07 M12-08;Sin canto
+a3 Abierto 45;Trasero;1;776;426;6;Rovere;A lo largo;No;No;No;No;;776;426;;M12-04;Sin canto
+a4 Alto campana;Costado;2;464;320;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;464;319,6;;M13-01 M13-02;frente
+a4 Alto campana;Base;1;600;320;18;Blanco Nevado;Sin veta;Sí;No;Sí;Sí;0,4;599,2;319,6;;M13-03;frente, derecho, izquierdo
+a4 Alto campana;Tapa;1;600;320;18;Blanco Nevado;Sin veta;Sí;No;Sí;Sí;0,4;599,2;319,6;;M13-05;frente, derecho, izquierdo
+a4 Alto campana;Refuerzo trasero;3;564;100;18;Blanco Nevado;Sin veta;No;No;No;No;;564;100;;M13-06 M13-07 M13-08;Sin canto
+a4 Alto campana;Trasero;1;476;576;6;Blanco Nevado;Sin veta;No;No;No;No;;476;576;;M13-04;Sin canto
+a4 Campana Kala 60;SIN PIEZAS;0;;;;;;;;;;;;;
+a5 Alto 40;Costado;2;764;320;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;764;319,6;;M15-01 M15-02;frente
+a5 Alto 40;Base;1;400;320;18;Blanco Nevado;Sin veta;Sí;No;Sí;Sí;0,4;399,2;319,6;;M15-03;frente, derecho, izquierdo
+a5 Alto 40;Tapa;1;400;320;18;Blanco Nevado;Sin veta;Sí;No;Sí;Sí;0,4;399,2;319,6;;M15-05;frente, derecho, izquierdo
+a5 Alto 40;Entrepaño;1;364;296;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;364;295,6;;M15-09;frente
+a5 Alto 40;Refuerzo trasero;3;364;100;18;Blanco Nevado;Sin veta;No;No;No;No;;364;100;;M15-06 M15-07 M15-08;Sin canto
+a5 Alto 40;Trasero;1;776;376;6;Blanco Nevado;Sin veta;No;No;No;No;;776;376;;M15-04;Sin canto
+a5 Alto 40;Puerta;1;810;396;18;Rovere;A lo largo;Sí;Sí;Sí;Sí;1;808;394;;M15-10;Los 4 lados
+R2 Relleno alto;Listón del relleno;1;800;60;18;Blanco Nevado;Sin veta;No;No;No;No;;800;60;;M16-02;Sin canto
+R2 Relleno alto;Relleno;1;800;50;18;Rovere;A lo largo;Sí;No;No;No;1;800;49;;M16-01;derecho
+
+TODO EL PROYECTO
+Módulo;Pieza;Cantidad;Largo terminado (mm);Ancho terminado (mm);Espesor (mm);Material;Veta;Canto largo 1;Canto largo 2;Canto ancho 1;Canto ancho 2;Grosor del canto (mm);Largo de corte (mm);Ancho de corte (mm);Revisar;Códigos;Dónde va el canto
+A2 Lavaplatos (2), A3 Gavetero 45 (2), A4 Coccion gas (2), A5 Base 40 (2);Costado;8;780;560;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;780;559,6;;M6-01 M6-02 M7-01 M7-02 M8-01 M8-02 M9-01 M9-02;frente
+a2 Platero 80 (2), a5 Alto 40 (2);Costado;4;764;320;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;764;319,6;;M11-01 M11-02 M15-01 M15-02;frente
+a4 Alto campana (2);Costado;2;464;320;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;464;319,6;;M13-01 M13-02;frente
+a1 Sobre nevera (2);Costado;2;364;600;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;364;599,6;;M5-01 M5-02;frente
+a2 Platero 80 (1);Base;1;800;320;18;Blanco Nevado;Sin veta;Sí;No;Sí;Sí;0,4;799,2;319,6;;M11-03;frente, derecho, izquierdo
+A2 Lavaplatos (1);Base;1;764;560;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;764;559,6;;M6-03;frente
+a1 Sobre nevera (1);Base;1;614;600;18;Blanco Nevado;Sin veta;Sí;No;Sí;Sí;0,4;613,2;599,6;;M5-03;frente, derecho, izquierdo
+a4 Alto campana (1);Base;1;600;320;18;Blanco Nevado;Sin veta;Sí;No;Sí;Sí;0,4;599,2;319,6;;M13-03;frente, derecho, izquierdo
+A4 Coccion gas (1);Base;1;564;560;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;564;559,6;;M8-03;frente
+A3 Gavetero 45 (1);Base;1;414;560;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;414;559,6;;M7-03;frente
+a5 Alto 40 (1);Base;1;400;320;18;Blanco Nevado;Sin veta;Sí;No;Sí;Sí;0,4;399,2;319,6;;M15-03;frente, derecho, izquierdo
+A5 Base 40 (1);Base;1;364;560;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;364;559,6;;M9-03;frente
+a2 Platero 80 (1);Tapa;1;800;320;18;Blanco Nevado;Sin veta;Sí;No;Sí;Sí;0,4;799,2;319,6;;M11-05;frente, derecho, izquierdo
+a1 Sobre nevera (1);Tapa;1;614;600;18;Blanco Nevado;Sin veta;Sí;No;Sí;Sí;0,4;613,2;599,6;;M5-05;frente, derecho, izquierdo
+a4 Alto campana (1);Tapa;1;600;320;18;Blanco Nevado;Sin veta;Sí;No;Sí;Sí;0,4;599,2;319,6;;M13-05;frente, derecho, izquierdo
+a5 Alto 40 (1);Tapa;1;400;320;18;Blanco Nevado;Sin veta;Sí;No;Sí;Sí;0,4;399,2;319,6;;M15-05;frente, derecho, izquierdo
+A5 Base 40 (1);Entrepaño;1;364;542;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;364;541,6;;M9-06;frente
+a5 Alto 40 (1);Entrepaño;1;364;296;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;364;295,6;;M15-09;frente
+A2 Lavaplatos (1);Refuerzo trasero;1;764;100;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;764;99,6;;M6-05;abajo
+a2 Platero 80 (3);Refuerzo trasero;3;764;100;18;Blanco Nevado;Sin veta;No;No;No;No;;764;100;;M11-06 M11-07 M11-08;Sin canto
+a1 Sobre nevera (3);Refuerzo trasero;3;578;100;18;Blanco Nevado;Sin veta;No;No;No;No;;578;100;;M5-06 M5-07 M5-08;Sin canto
+A4 Coccion gas (1);Refuerzo trasero;1;564;100;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;564;99,6;;M8-05;abajo
+a4 Alto campana (3);Refuerzo trasero;3;564;100;18;Blanco Nevado;Sin veta;No;No;No;No;;564;100;;M13-06 M13-07 M13-08;Sin canto
+A3 Gavetero 45 (1);Refuerzo trasero;1;414;100;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;414;99,6;;M7-05;abajo
+A5 Base 40 (1);Refuerzo trasero;1;364;100;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;364;99,6;;M9-05;abajo
+a5 Alto 40 (3);Refuerzo trasero;3;364;100;18;Blanco Nevado;Sin veta;No;No;No;No;;364;100;;M15-06 M15-07 M15-08;Sin canto
+R1 Relleno (1);Listón del relleno;1;2300;60;18;Blanco Nevado;Sin veta;No;No;No;No;;2300;60;;M1-02;Sin canto
+R2 Relleno alto (1);Listón del relleno;1;800;60;18;Blanco Nevado;Sin veta;No;No;No;No;;800;60;;M16-02;Sin canto
+R2 Relleno (1);Listón del relleno;1;780;60;18;Blanco Nevado;Sin veta;No;No;No;No;;780;60;;M10-02;Sin canto
+A3 Gavetero 45 (2);Cajón: costado;2;450;172,7;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;450;172,3;;M7-06 M7-07;arriba
+A3 Gavetero 45 (2);Cajón: costado;2;450;170,7;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;450;170,3;;M7-12 M7-13;arriba
+A3 Gavetero 45 (2);Cajón: costado;2;450;163,7;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;450;163,3;;M7-18 M7-19;arriba
+A3 Gavetero 45 (1);Cajón: espaldar;1;351;172,7;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;351;172,3;;M7-09;arriba
+A3 Gavetero 45 (1);Cajón: espaldar;1;351;170,7;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;351;170,3;;M7-15;arriba
+A3 Gavetero 45 (1);Cajón: espaldar;1;351;163,7;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;351;163,3;;M7-21;arriba
+A3 Gavetero 45 (3);Cajón: fondo;3;351;414;18;Blanco Nevado;Sin veta;No;No;No;No;;351;414;;M7-10 M7-16 M7-22;Sin canto
+A3 Gavetero 45 (1);Cajón: frente interior;1;351;172,7;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;351;172,3;;M7-08;arriba
+A3 Gavetero 45 (1);Cajón: frente interior;1;351;170,7;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;351;170,3;;M7-14;arriba
+A3 Gavetero 45 (1);Cajón: frente interior;1;351;163,7;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,4;351;163,3;;M7-20;arriba
+a2 Platero 80 (1);Trasero;1;776;776;6;Blanco Nevado;Sin veta;No;No;No;No;;776;776;;M11-04;Sin canto
+a5 Alto 40 (1);Trasero;1;776;376;6;Blanco Nevado;Sin veta;No;No;No;No;;776;376;;M15-04;Sin canto
+a4 Alto campana (1);Trasero;1;476;576;6;Blanco Nevado;Sin veta;No;No;No;No;;476;576;;M13-04;Sin canto
+a1 Sobre nevera (1);Trasero;1;376;590;6;Blanco Nevado;Sin veta;No;No;No;No;;376;590;;M5-04;Sin canto
+a3 Abierto 45 (2);Costado;2;764;320;18;Rovere;A lo largo;Sí;No;No;No;0,4;764;319,6;;M12-01 M12-02;frente
+a3 Abierto 45 (1);Base;1;450;320;18;Rovere;A lo largo;Sí;No;Sí;Sí;0,4;449,2;319,6;;M12-03;frente, derecho, izquierdo
+a3 Abierto 45 (1);Tapa;1;450;320;18;Rovere;A lo largo;Sí;No;Sí;Sí;0,4;449,2;319,6;;M12-05;frente, derecho, izquierdo
+a3 Abierto 45 (1);Entrepaño;1;414;296;18;Rovere;A lo largo;Sí;No;No;No;0,4;414;295,6;;M12-09;frente
+A2 Lavaplatos (1);Zócalo;1;800;100;18;Rovere;A lo largo;Sí;No;No;No;1;800;99;;M6-04;arriba
+A4 Coccion gas (1);Zócalo;1;600;100;18;Rovere;A lo largo;Sí;No;No;No;1;600;99;;M8-04;arriba
+A3 Gavetero 45 (1);Zócalo;1;450;100;18;Rovere;A lo largo;Sí;No;No;No;1;450;99;;M7-04;arriba
+A5 Base 40 (1);Zócalo;1;400;100;18;Rovere;A lo largo;Sí;No;No;No;1;400;99;;M9-04;arriba
+R1 Relleno (1), R2 Relleno (1);Zócalo;2;50;100;18;Rovere;A lo largo;Sí;No;No;No;1;50;99;;M1-03 M10-03;arriba
+a3 Abierto 45 (3);Refuerzo trasero;3;414;100;18;Rovere;A lo largo;No;No;No;No;;414;100;;M12-06 M12-07 M12-08;Sin canto
+A1 Costado izq nevera (1), A1 Costado der nevera (1);Panel lateral;2;2400;770;18;Rovere;A lo largo;Sí;No;Sí;No;1;2399;769;;M2-01 M4-01;frente, arriba
+R1 Relleno (1);Relleno;1;2300;50;18;Rovere;A lo largo;Sí;No;No;No;1;2300;49;;M1-01;derecho
+R2 Relleno alto (1);Relleno;1;800;50;18;Rovere;A lo largo;Sí;No;No;No;1;800;49;;M16-01;derecho
+R2 Relleno (1);Relleno;1;780;50;18;Rovere;A lo largo;Sí;No;No;No;1;780;49;;M10-01;derecho
+a2 Platero 80 (2);Puerta;2;810;396,5;18;Rovere;A lo largo;Sí;Sí;Sí;Sí;1;808;394,5;;M11-09 M11-10;Los 4 lados
+a5 Alto 40 (1);Puerta;1;810;396;18;Rovere;A lo largo;Sí;Sí;Sí;Sí;1;808;394;;M15-10;Los 4 lados
+A2 Lavaplatos (2);Puerta;2;728;396,5;18;Rovere;A lo largo;Sí;Sí;Sí;Sí;1;726;394,5;;M6-06 M6-07;Los 4 lados
+A5 Base 40 (1);Puerta;1;728;396;18;Rovere;A lo largo;Sí;Sí;Sí;Sí;1;726;394;;M9-07;Los 4 lados
+A4 Coccion gas (2);Puerta;2;728;296,5;18;Rovere;A lo largo;Sí;Sí;Sí;Sí;1;726;294,5;;M8-06 M8-07;Los 4 lados
+a1 Sobre nevera (2);Puerta;2;410;303,5;18;Rovere;A lo largo;Sí;Sí;Sí;Sí;1;408;301,5;;M5-09 M5-10;Los 4 lados
+A3 Gavetero 45 (3);Frente de cajón;3;222,7;446;18;Rovere;A lo largo;Sí;Sí;Sí;Sí;1;220,7;444;;M7-11 M7-17 M7-23;Los 4 lados
+a3 Abierto 45 (1);Trasero;1;776;426;6;Rovere;A lo largo;No;No;No;No;;776;426;;M12-04;Sin canto
+
+MATERIAL;Espesor (mm);Área (m²);Láminas aproximadas
+Blanco Nevado;18;10,95;2,8
+Rovere;18;7,96;2,0
+Blanco Nevado;6;1,39;0,4
+Rovere;6;0,33;0,1
+
+HERRAJES Y ACCESORIOS;Cantidad;Unidad
+Bisagra recta (Bonuit HBM554-01);20;und
+Cubierta de piedra;1,38;m²
+Escuadra de gola;8;und
+Fijación de gola;8;und
+Herraje de cuelgue para alto;5;par
+Pata niveladora;18;und
+Perfil gola C;0,83;m
+Perfil gola L;2,11;m
+Platero con bandeja para 764 mm;1;und
+Riel para cajón de 450 mm (Bonuit HRE126 o HRE320);3;par
+Soporte de entrepaño;12;und

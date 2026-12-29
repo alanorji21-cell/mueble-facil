@@ -1,0 +1,3054 @@
+{
+  "version": 4,
+  "id": "my1nloxqpjynp0",
+  "nombre": "CLN-F",
+  "cliente": {
+    "nombre": "Marta Ruiz (ficticia)",
+    "telefono": "3000000001",
+    "direccion": ""
+  },
+  "notas": "",
+  "ambiente": {
+    "ancho": 3000,
+    "fondo": 3000,
+    "alto": 2400,
+    "entrante": null,
+    "aberturas": [],
+    "obstaculos": [],
+    "puntos": [
+      {
+        "id": "my1nmi7vpes66e",
+        "tipo": "agua",
+        "pared": "fondo",
+        "desde": 900,
+        "altura": 500
+      },
+      {
+        "id": "my1nminnq838nq",
+        "tipo": "desague",
+        "pared": "fondo",
+        "desde": 900,
+        "altura": 400
+      },
+      {
+        "id": "my1nmj2vwrzozm",
+        "tipo": "gas",
+        "pared": "fondo",
+        "desde": 2200,
+        "altura": 600
+      },
+      {
+        "id": "my1nmjin0uf09m",
+        "tipo": "electricidad",
+        "pared": "fondo",
+        "desde": 1650,
+        "altura": 1150
+      },
+      {
+        "id": "my1nmjyeartmjl",
+        "tipo": "electricidad",
+        "pared": "fondo",
+        "desde": 2800,
+        "altura": 1150
+      },
+      {
+        "id": "my1nmke3b5zeyo",
+        "tipo": "electricidad",
+        "pared": "fondo",
+        "desde": 720,
+        "altura": 1200
+      },
+      {
+        "id": "my1nmktu9pvf5o",
+        "tipo": "electricidad",
+        "pared": "fondo",
+        "desde": 2250,
+        "altura": 1900
+      }
+    ]
+  },
+  "modulos": [
+    {
+      "id": "my1non4rgug2j1",
+      "codigo": "M1",
+      "tipo": "remate",
+      "familia": {
+        "id": "base:am_relleno_nevera",
+        "version": 1,
+        "nombre": "Relleno hondo de torre"
+      },
+      "nombre": "R1 Relleno",
+      "ancho": 50,
+      "alto": 2400,
+      "fondo": 750,
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "patas",
+      "zocalo": 100,
+      "retiroZocalo": 50,
+      "caja": "tapas",
+      "techo": "tapa",
+      "cubierta": "ninguna",
+      "espesorCubierta": 20,
+      "vueloCubierta": 20,
+      "trasero": "ranurado",
+      "espesorTrasero": 6,
+      "fondoCajon": "grueso",
+      "materialCaja": "blanco",
+      "materialFrente": "rovere",
+      "vetaFrente": "vertical",
+      "apertura": "manija",
+      "holguras": {
+        "borde": 2,
+        "junta": 3,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 0
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 100,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 60,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "marca": "bonuit",
+      "remate": "relleno",
+      "linea": "torre",
+      "rango": {
+        "ancho": [
+          30,
+          100
+        ],
+        "alto": [
+          1600,
+          2400
+        ],
+        "fondo": [
+          650,
+          900
+        ]
+      },
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": null,
+              "contenido": "abierto",
+              "puertas": 2,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my1noos1077174",
+      "codigo": "M2",
+      "tipo": "remate",
+      "familia": {
+        "id": "base:am_costado_nevera",
+        "version": 1,
+        "nombre": "Costado hondo para nevera"
+      },
+      "nombre": "A1 Costado izq nevera",
+      "ancho": 18,
+      "alto": 2400,
+      "fondo": 750,
+      "x": 50,
+      "y": 0,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "patas",
+      "zocalo": 100,
+      "retiroZocalo": 50,
+      "caja": "tapas",
+      "techo": "tapa",
+      "cubierta": "ninguna",
+      "espesorCubierta": 20,
+      "vueloCubierta": 20,
+      "trasero": "ranurado",
+      "espesorTrasero": 6,
+      "fondoCajon": "grueso",
+      "materialCaja": "blanco",
+      "materialFrente": "rovere",
+      "vetaFrente": "vertical",
+      "apertura": "manija",
+      "holguras": {
+        "borde": 2,
+        "junta": 3,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 0
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 100,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 60,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "marca": "bonuit",
+      "remate": "panel",
+      "linea": "torre",
+      "rango": {
+        "ancho": [
+          18,
+          18
+        ],
+        "alto": [
+          1600,
+          2400
+        ],
+        "fondo": [
+          650,
+          900
+        ]
+      },
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": null,
+              "contenido": "abierto",
+              "puertas": 2,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my1noqjg5acxr2",
+      "codigo": "M3",
+      "tipo": "equipo",
+      "familia": {
+        "id": "base:nevera",
+        "version": 1,
+        "nombre": "Nevera"
+      },
+      "nombre": "A1 Nevera Haceb BM382",
+      "ancho": 600,
+      "alto": 1950,
+      "fondo": 685,
+      "x": 75,
+      "y": 0,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "costados",
+      "zocalo": 0,
+      "retiroZocalo": 50,
+      "caja": "costados",
+      "techo": "tapa",
+      "cubierta": "ninguna",
+      "espesorCubierta": 20,
+      "vueloCubierta": 20,
+      "trasero": "ranurado",
+      "espesorTrasero": 6,
+      "fondoCajon": "delgado",
+      "materialCaja": "blanco",
+      "materialFrente": "rovere",
+      "vetaFrente": "vertical",
+      "apertura": "manija",
+      "holguras": {
+        "borde": 2,
+        "junta": 4,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 20
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 80,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 60,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "equipo": "nevera",
+      "rango": null,
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": null,
+              "contenido": "abierto",
+              "puertas": 2,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my1nosgw0kwtpp",
+      "codigo": "M4",
+      "tipo": "remate",
+      "familia": {
+        "id": "base:am_costado_nevera",
+        "version": 1,
+        "nombre": "Costado hondo para nevera"
+      },
+      "nombre": "A1 Costado der nevera",
+      "ancho": 18,
+      "alto": 2400,
+      "fondo": 750,
+      "x": 682,
+      "y": 0,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "patas",
+      "zocalo": 100,
+      "retiroZocalo": 50,
+      "caja": "tapas",
+      "techo": "tapa",
+      "cubierta": "ninguna",
+      "espesorCubierta": 20,
+      "vueloCubierta": 20,
+      "trasero": "ranurado",
+      "espesorTrasero": 6,
+      "fondoCajon": "grueso",
+      "materialCaja": "blanco",
+      "materialFrente": "rovere",
+      "vetaFrente": "vertical",
+      "apertura": "manija",
+      "holguras": {
+        "borde": 2,
+        "junta": 3,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 0
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 100,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 60,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "marca": "bonuit",
+      "remate": "panel",
+      "linea": "torre",
+      "rango": {
+        "ancho": [
+          18,
+          18
+        ],
+        "alto": [
+          1600,
+          2400
+        ],
+        "fondo": [
+          650,
+          900
+        ]
+      },
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": null,
+              "contenido": "abierto",
+              "puertas": 2,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my1nou8ceivmim",
+      "codigo": "M5",
+      "tipo": "aereo",
+      "familia": {
+        "id": "base:alto_nevera",
+        "version": 2,
+        "nombre": "Alto sobre nevera"
+      },
+      "nombre": "a1 Sobre nevera",
+      "ancho": 614,
+      "alto": 400,
+      "fondo": 600,
+      "x": 68,
+      "y": 2000,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "colgado",
+      "zocalo": 0,
+      "retiroZocalo": 50,
+      "caja": "tapas",
+      "techo": "tapa",
+      "cubierta": "ninguna",
+      "espesorCubierta": 20,
+      "vueloCubierta": 20,
+      "trasero": "ranurado",
+      "espesorTrasero": 6,
+      "fondoCajon": "grueso",
+      "materialCaja": "blanco",
+      "materialFrente": "rovere",
+      "vetaFrente": "vertical",
+      "apertura": "larga",
+      "holguras": {
+        "borde": 2,
+        "junta": 3,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 0
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 100,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 60,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "marca": "bonuit",
+      "linea": "alto",
+      "rango": {
+        "ancho": [
+          150,
+          1200
+        ],
+        "alto": [
+          300,
+          1100
+        ],
+        "fondo": [
+          250,
+          620
+        ]
+      },
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": null,
+              "contenido": "puertas",
+              "puertas": 2,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my1nowvodqzf8y",
+      "codigo": "M6",
+      "tipo": "base",
+      "familia": {
+        "id": "base:fregadero",
+        "version": 2,
+        "nombre": "Bajo de lavaplatos"
+      },
+      "nombre": "A2 Lavaplatos",
+      "ancho": 800,
+      "alto": 900,
+      "fondo": 560,
+      "x": 700,
+      "y": 0,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "patas",
+      "zocalo": 100,
+      "retiroZocalo": 50,
+      "caja": "costados",
+      "techo": "amarres",
+      "cubierta": "piedra",
+      "espesorCubierta": 20,
+      "vueloCubierta": 40,
+      "trasero": "ninguno",
+      "espesorTrasero": 6,
+      "fondoCajon": "grueso",
+      "materialCaja": "blanco",
+      "materialFrente": "rovere",
+      "vetaFrente": "vertical",
+      "apertura": "gola",
+      "holguras": {
+        "borde": 2,
+        "junta": 3,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 0
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 100,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 60,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "enMeson": {
+        "ficha": "sobreponer_80",
+        "recorte": null
+      },
+      "marca": "bonuit",
+      "linea": "bajo",
+      "rango": {
+        "ancho": [
+          150,
+          1200
+        ],
+        "alto": [
+          700,
+          1000
+        ],
+        "fondo": [
+          450,
+          700
+        ]
+      },
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": null,
+              "contenido": "puertas",
+              "puertas": 2,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my1noypwrd3ve4",
+      "codigo": "M7",
+      "tipo": "base",
+      "familia": {
+        "id": "base:cajonera",
+        "version": 2,
+        "nombre": "Cajonera"
+      },
+      "nombre": "A3 Gavetero 45",
+      "ancho": 450,
+      "alto": 900,
+      "fondo": 560,
+      "x": 1500,
+      "y": 0,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "patas",
+      "zocalo": 100,
+      "retiroZocalo": 50,
+      "caja": "costados",
+      "techo": "amarres",
+      "cubierta": "piedra",
+      "espesorCubierta": 20,
+      "vueloCubierta": 40,
+      "trasero": "ninguno",
+      "espesorTrasero": 6,
+      "fondoCajon": "grueso",
+      "materialCaja": "blanco",
+      "materialFrente": "rovere",
+      "vetaFrente": "vertical",
+      "apertura": "gola",
+      "holguras": {
+        "borde": 2,
+        "junta": 3,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 0
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 100,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 60,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "marca": "bonuit",
+      "linea": "bajo",
+      "rango": {
+        "ancho": [
+          150,
+          1200
+        ],
+        "alto": [
+          700,
+          1000
+        ],
+        "fondo": [
+          450,
+          700
+        ]
+      },
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": null,
+              "contenido": "cajones",
+              "puertas": 2,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my1np0q3xzy0g7",
+      "codigo": "M8",
+      "tipo": "base",
+      "familia": {
+        "id": "base:bajo_estufa",
+        "version": 2,
+        "nombre": "Bajo de estufa"
+      },
+      "nombre": "A4 Coccion gas",
+      "ancho": 600,
+      "alto": 900,
+      "fondo": 560,
+      "x": 1950,
+      "y": 0,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "patas",
+      "zocalo": 100,
+      "retiroZocalo": 50,
+      "caja": "costados",
+      "techo": "amarres",
+      "cubierta": "piedra",
+      "espesorCubierta": 20,
+      "vueloCubierta": 40,
+      "trasero": "ninguno",
+      "espesorTrasero": 6,
+      "fondoCajon": "grueso",
+      "materialCaja": "blanco",
+      "materialFrente": "rovere",
+      "vetaFrente": "vertical",
+      "apertura": "gola",
+      "holguras": {
+        "borde": 2,
+        "junta": 3,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 0
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 100,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 60,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "enMeson": {
+        "ficha": "gas_60",
+        "recorte": null
+      },
+      "marca": "bonuit",
+      "linea": "bajo",
+      "rango": {
+        "ancho": [
+          150,
+          1200
+        ],
+        "alto": [
+          700,
+          1000
+        ],
+        "fondo": [
+          450,
+          700
+        ]
+      },
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": null,
+              "contenido": "puertas",
+              "puertas": 2,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my1np2oyh6rbyg",
+      "codigo": "M9",
+      "tipo": "base",
+      "familia": {
+        "id": "base:bajo_1p",
+        "version": 2,
+        "nombre": "Bajo de una puerta"
+      },
+      "nombre": "A5 Base 40",
+      "ancho": 400,
+      "alto": 900,
+      "fondo": 560,
+      "x": 2550,
+      "y": 0,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "patas",
+      "zocalo": 100,
+      "retiroZocalo": 50,
+      "caja": "costados",
+      "techo": "amarres",
+      "cubierta": "piedra",
+      "espesorCubierta": 20,
+      "vueloCubierta": 40,
+      "trasero": "ninguno",
+      "espesorTrasero": 6,
+      "fondoCajon": "grueso",
+      "materialCaja": "blanco",
+      "materialFrente": "rovere",
+      "vetaFrente": "vertical",
+      "apertura": "gola",
+      "holguras": {
+        "borde": 2,
+        "junta": 3,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 0
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 100,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 60,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "marca": "bonuit",
+      "linea": "bajo",
+      "rango": {
+        "ancho": [
+          150,
+          1200
+        ],
+        "alto": [
+          700,
+          1000
+        ],
+        "fondo": [
+          450,
+          700
+        ]
+      },
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 1,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": null,
+              "contenido": "puertas",
+              "puertas": 1,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my1np4o8b020go",
+      "codigo": "M10",
+      "tipo": "remate",
+      "familia": {
+        "id": "base:relleno",
+        "version": 2,
+        "nombre": "Relleno contra pared"
+      },
+      "nombre": "R2 Relleno",
+      "ancho": 50,
+      "alto": 900,
+      "fondo": 560,
+      "x": 2950,
+      "y": 0,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "patas",
+      "zocalo": 100,
+      "retiroZocalo": 50,
+      "caja": "costados",
+      "techo": "amarres",
+      "cubierta": "piedra",
+      "espesorCubierta": 20,
+      "vueloCubierta": 20,
+      "trasero": "ninguno",
+      "espesorTrasero": 6,
+      "fondoCajon": "grueso",
+      "materialCaja": "blanco",
+      "materialFrente": "rovere",
+      "vetaFrente": "vertical",
+      "apertura": "manija",
+      "holguras": {
+        "borde": 2,
+        "junta": 3,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 0
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 100,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 60,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "marca": "bonuit",
+      "remate": "relleno",
+      "linea": "bajo",
+      "rango": {
+        "ancho": [
+          30,
+          100
+        ],
+        "alto": [
+          700,
+          1000
+        ],
+        "fondo": [
+          450,
+          700
+        ]
+      },
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": null,
+              "contenido": "abierto",
+              "puertas": 2,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my1npg2u00oorn",
+      "codigo": "M11",
+      "tipo": "aereo",
+      "familia": {
+        "id": "base:platero",
+        "version": 2,
+        "nombre": "Alto platero"
+      },
+      "nombre": "a2 Platero 80",
+      "ancho": 800,
+      "alto": 800,
+      "fondo": 320,
+      "x": 700,
+      "y": 1400,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "colgado",
+      "zocalo": 0,
+      "retiroZocalo": 50,
+      "caja": "tapas",
+      "techo": "tapa",
+      "cubierta": "ninguna",
+      "espesorCubierta": 20,
+      "vueloCubierta": 20,
+      "trasero": "ranurado",
+      "espesorTrasero": 6,
+      "fondoCajon": "grueso",
+      "materialCaja": "blanco",
+      "materialFrente": "rovere",
+      "vetaFrente": "vertical",
+      "apertura": "larga",
+      "holguras": {
+        "borde": 2,
+        "junta": 3,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 0
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 100,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 60,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "marca": "bonuit",
+      "linea": "alto",
+      "rango": {
+        "ancho": [
+          150,
+          1200
+        ],
+        "alto": [
+          300,
+          1100
+        ],
+        "fondo": [
+          250,
+          620
+        ]
+      },
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "platero": true,
+              "alto": null,
+              "contenido": "puertas",
+              "puertas": 2,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my1nphw5k05usc",
+      "codigo": "M12",
+      "tipo": "aereo",
+      "familia": {
+        "id": "base:alto_abierto",
+        "version": 2,
+        "nombre": "Alto abierto"
+      },
+      "nombre": "a3 Abierto 45",
+      "ancho": 450,
+      "alto": 800,
+      "fondo": 320,
+      "x": 1500,
+      "y": 1400,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "colgado",
+      "zocalo": 0,
+      "retiroZocalo": 50,
+      "caja": "tapas",
+      "techo": "tapa",
+      "cubierta": "ninguna",
+      "espesorCubierta": 20,
+      "vueloCubierta": 20,
+      "trasero": "ranurado",
+      "espesorTrasero": 6,
+      "fondoCajon": "grueso",
+      "materialCaja": "rovere",
+      "materialFrente": "rovere",
+      "vetaFrente": "vertical",
+      "apertura": "larga",
+      "holguras": {
+        "borde": 2,
+        "junta": 3,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 0
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 100,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 60,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "marca": "bonuit",
+      "linea": "alto",
+      "rango": {
+        "ancho": [
+          150,
+          1200
+        ],
+        "alto": [
+          300,
+          1100
+        ],
+        "fondo": [
+          250,
+          620
+        ]
+      },
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 1,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": null,
+              "contenido": "abierto",
+              "puertas": 2,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my1npjso5rmpdf",
+      "codigo": "M13",
+      "tipo": "aereo",
+      "familia": {
+        "id": "base:alto_campana",
+        "version": 2,
+        "nombre": "Alto sobre campana"
+      },
+      "nombre": "a4 Alto campana",
+      "ancho": 600,
+      "alto": 500,
+      "fondo": 320,
+      "x": 1950,
+      "y": 1700,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "colgado",
+      "zocalo": 0,
+      "retiroZocalo": 50,
+      "caja": "tapas",
+      "techo": "tapa",
+      "cubierta": "ninguna",
+      "espesorCubierta": 20,
+      "vueloCubierta": 20,
+      "trasero": "ranurado",
+      "espesorTrasero": 6,
+      "fondoCajon": "grueso",
+      "materialCaja": "blanco",
+      "materialFrente": "rovere",
+      "vetaFrente": "vertical",
+      "apertura": "larga",
+      "holguras": {
+        "borde": 2,
+        "junta": 3,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 0
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 100,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 60,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "marca": "bonuit",
+      "linea": "alto",
+      "rango": {
+        "ancho": [
+          150,
+          1200
+        ],
+        "alto": [
+          300,
+          1100
+        ],
+        "fondo": [
+          250,
+          620
+        ]
+      },
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": null,
+              "contenido": "abierto",
+              "puertas": 2,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my1nplcobomgbv",
+      "codigo": "M14",
+      "tipo": "equipo",
+      "familia": {
+        "id": "base:campana_slim",
+        "version": 1,
+        "nombre": "Campana bajo alacena"
+      },
+      "nombre": "a4 Campana Kala 60",
+      "ancho": 600,
+      "alto": 150,
+      "fondo": 455,
+      "x": 1950,
+      "y": 1550,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "colgado",
+      "zocalo": 0,
+      "retiroZocalo": 50,
+      "caja": "costados",
+      "techo": "tapa",
+      "cubierta": "ninguna",
+      "espesorCubierta": 20,
+      "vueloCubierta": 20,
+      "trasero": "ranurado",
+      "espesorTrasero": 6,
+      "fondoCajon": "delgado",
+      "materialCaja": "blanco",
+      "materialFrente": "rovere",
+      "vetaFrente": "vertical",
+      "apertura": "manija",
+      "holguras": {
+        "borde": 2,
+        "junta": 4,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 20
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 80,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 60,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "equipo": "campana_slim_60",
+      "rango": null,
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": null,
+              "contenido": "abierto",
+              "puertas": 2,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my1npmvquetrk1",
+      "codigo": "M15",
+      "tipo": "aereo",
+      "familia": {
+        "id": "base:alto_1p",
+        "version": 2,
+        "nombre": "Alto de una puerta"
+      },
+      "nombre": "a5 Alto 40",
+      "ancho": 400,
+      "alto": 800,
+      "fondo": 320,
+      "x": 2550,
+      "y": 1400,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "colgado",
+      "zocalo": 0,
+      "retiroZocalo": 50,
+      "caja": "tapas",
+      "techo": "tapa",
+      "cubierta": "ninguna",
+      "espesorCubierta": 20,
+      "vueloCubierta": 20,
+      "trasero": "ranurado",
+      "espesorTrasero": 6,
+      "fondoCajon": "grueso",
+      "materialCaja": "blanco",
+      "materialFrente": "rovere",
+      "vetaFrente": "vertical",
+      "apertura": "larga",
+      "holguras": {
+        "borde": 2,
+        "junta": 3,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 0
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 100,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 60,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "marca": "bonuit",
+      "linea": "alto",
+      "rango": {
+        "ancho": [
+          150,
+          1200
+        ],
+        "alto": [
+          300,
+          1100
+        ],
+        "fondo": [
+          250,
+          620
+        ]
+      },
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 1,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": null,
+              "contenido": "puertas",
+              "puertas": 1,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my1nposa489ktb",
+      "codigo": "M16",
+      "tipo": "remate",
+      "familia": {
+        "id": "base:relleno_alto",
+        "version": 2,
+        "nombre": "Relleno alto"
+      },
+      "nombre": "R2 Relleno alto",
+      "ancho": 50,
+      "alto": 800,
+      "fondo": 320,
+      "x": 2950,
+      "y": 1400,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "colgado",
+      "zocalo": 0,
+      "retiroZocalo": 50,
+      "caja": "tapas",
+      "techo": "tapa",
+      "cubierta": "ninguna",
+      "espesorCubierta": 20,
+      "vueloCubierta": 20,
+      "trasero": "ranurado",
+      "espesorTrasero": 6,
+      "fondoCajon": "grueso",
+      "materialCaja": "blanco",
+      "materialFrente": "rovere",
+      "vetaFrente": "vertical",
+      "apertura": "manija",
+      "holguras": {
+        "borde": 2,
+        "junta": 3,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 0
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 100,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 60,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "marca": "bonuit",
+      "remate": "relleno",
+      "linea": "alto",
+      "rango": {
+        "ancho": [
+          30,
+          100
+        ],
+        "alto": [
+          300,
+          1100
+        ],
+        "fondo": [
+          250,
+          620
+        ]
+      },
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": null,
+              "contenido": "abierto",
+              "puertas": 2,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "familias": [
+    {
+      "id": "base:nevera",
+      "version": 1,
+      "nombre": "Nevera",
+      "ambiente": "Cocina",
+      "categoria": "Electrodomésticos",
+      "descripcion": "Reserva el sitio de la nevera, con su medida",
+      "ref": "TL04",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "equipo",
+        "nombre": "Nevera",
+        "ancho": 750,
+        "alto": 1780,
+        "fondo": 700,
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "costados",
+        "zocalo": 0,
+        "retiroZocalo": 50,
+        "caja": "costados",
+        "techo": "tapa",
+        "cubierta": "ninguna",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "ranurado",
+        "espesorTrasero": 6,
+        "fondoCajon": "delgado",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "manija",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 20
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 80,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "equipo": "nevera",
+        "rango": null,
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 0,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": null,
+                "contenido": "abierto",
+                "puertas": 2,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "base:torre_nevera",
+      "version": 2,
+      "nombre": "Torre de nevera con alacena",
+      "ambiente": "Cocina",
+      "categoria": "Torres",
+      "descripcion": "Hueco para la nevera y puerta que sube arriba. Pida la ventilación en la ficha de la nevera",
+      "ref": "TL05",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "torre",
+        "nombre": "Torre de nevera con alacena",
+        "ancho": 900,
+        "alto": 2200,
+        "fondo": 600,
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "patas",
+        "zocalo": 100,
+        "retiroZocalo": 50,
+        "caja": "tapas",
+        "techo": "tapa",
+        "cubierta": "ninguna",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "ranurado",
+        "espesorTrasero": 6,
+        "fondoCajon": "grueso",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "gola",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 0
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 100,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "linea": "torre",
+        "rango": {
+          "ancho": [
+            400,
+            1000
+          ],
+          "alto": [
+            1600,
+            2500
+          ],
+          "fondo": [
+            450,
+            650
+          ]
+        },
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 0,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": 1646,
+                "contenido": "abierto",
+                "puertas": 2,
+                "cajones": 3
+              },
+              {
+                "entrepanos": 0,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "sube": "piston",
+                "alto": null,
+                "contenido": "puertas",
+                "puertas": 1,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "base:fregadero",
+      "version": 2,
+      "nombre": "Bajo de lavaplatos",
+      "ambiente": "Cocina",
+      "categoria": "Estufa, horno y lavaplatos",
+      "descripcion": "Con lavaplatos de sobreponer; sin entrepaño, para la tubería",
+      "ref": "MI05",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "base",
+        "nombre": "Bajo de lavaplatos",
+        "ancho": 800,
+        "alto": 900,
+        "fondo": 560,
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "patas",
+        "zocalo": 100,
+        "retiroZocalo": 50,
+        "caja": "costados",
+        "techo": "amarres",
+        "cubierta": "piedra",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "ninguno",
+        "espesorTrasero": 6,
+        "fondoCajon": "grueso",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "gola",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 0
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 100,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "enMeson": {
+          "ficha": "sobreponer_80",
+          "recorte": null
+        },
+        "linea": "bajo",
+        "rango": {
+          "ancho": [
+            150,
+            1200
+          ],
+          "alto": [
+            700,
+            1000
+          ],
+          "fondo": [
+            450,
+            700
+          ]
+        },
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 0,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": null,
+                "contenido": "puertas",
+                "puertas": 2,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "base:cajonera",
+      "version": 2,
+      "nombre": "Cajonera",
+      "ambiente": "Cocina",
+      "categoria": "Bajos",
+      "descripcion": "Base de cocina con tres cajones",
+      "ref": "MI03",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "base",
+        "nombre": "Cajonera",
+        "ancho": 600,
+        "alto": 900,
+        "fondo": 560,
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "patas",
+        "zocalo": 100,
+        "retiroZocalo": 50,
+        "caja": "costados",
+        "techo": "amarres",
+        "cubierta": "piedra",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "ninguno",
+        "espesorTrasero": 6,
+        "fondoCajon": "grueso",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "gola",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 0
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 100,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "linea": "bajo",
+        "rango": {
+          "ancho": [
+            150,
+            1200
+          ],
+          "alto": [
+            700,
+            1000
+          ],
+          "fondo": [
+            450,
+            700
+          ]
+        },
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 0,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": null,
+                "contenido": "cajones",
+                "puertas": 2,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "base:bajo_estufa",
+      "version": 2,
+      "nombre": "Bajo de estufa",
+      "ambiente": "Cocina",
+      "categoria": "Estufa, horno y lavaplatos",
+      "descripcion": "Estufa de empotrar y dos puertas",
+      "ref": "MI08",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "base",
+        "nombre": "Bajo de estufa",
+        "ancho": 800,
+        "alto": 900,
+        "fondo": 560,
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "patas",
+        "zocalo": 100,
+        "retiroZocalo": 50,
+        "caja": "costados",
+        "techo": "amarres",
+        "cubierta": "piedra",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "ninguno",
+        "espesorTrasero": 6,
+        "fondoCajon": "grueso",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "gola",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 0
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 100,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "enMeson": {
+          "ficha": "gas_60",
+          "recorte": null
+        },
+        "linea": "bajo",
+        "rango": {
+          "ancho": [
+            150,
+            1200
+          ],
+          "alto": [
+            700,
+            1000
+          ],
+          "fondo": [
+            450,
+            700
+          ]
+        },
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 0,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": null,
+                "contenido": "puertas",
+                "puertas": 2,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "base:platero",
+      "version": 2,
+      "nombre": "Alto platero",
+      "ambiente": "Cocina",
+      "categoria": "Altos",
+      "descripcion": "Con platero detrás de las puertas",
+      "ref": "MS11",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "aereo",
+        "nombre": "Alto platero",
+        "ancho": 700,
+        "alto": 700,
+        "fondo": 320,
+        "x": 0,
+        "y": 1500,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "colgado",
+        "zocalo": 0,
+        "retiroZocalo": 50,
+        "caja": "tapas",
+        "techo": "tapa",
+        "cubierta": "ninguna",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "ranurado",
+        "espesorTrasero": 6,
+        "fondoCajon": "grueso",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "larga",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 0
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 100,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "linea": "alto",
+        "rango": {
+          "ancho": [
+            150,
+            1200
+          ],
+          "alto": [
+            300,
+            1100
+          ],
+          "fondo": [
+            250,
+            620
+          ]
+        },
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 0,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "platero": true,
+                "alto": null,
+                "contenido": "puertas",
+                "puertas": 2,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "base:alto_campana",
+      "version": 2,
+      "nombre": "Alto sobre campana",
+      "ambiente": "Cocina",
+      "categoria": "Altos",
+      "descripcion": "Abierto y más bajito, para dejar el sitio de la campana",
+      "ref": "MS10",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "aereo",
+        "nombre": "Alto sobre campana",
+        "ancho": 600,
+        "alto": 500,
+        "fondo": 320,
+        "x": 0,
+        "y": 1700,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "colgado",
+        "zocalo": 0,
+        "retiroZocalo": 50,
+        "caja": "tapas",
+        "techo": "tapa",
+        "cubierta": "ninguna",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "ranurado",
+        "espesorTrasero": 6,
+        "fondoCajon": "grueso",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "larga",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 0
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 100,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "linea": "alto",
+        "rango": {
+          "ancho": [
+            150,
+            1200
+          ],
+          "alto": [
+            300,
+            1100
+          ],
+          "fondo": [
+            250,
+            620
+          ]
+        },
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 0,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": null,
+                "contenido": "abierto",
+                "puertas": 2,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "base:am_relleno_nevera",
+      "version": 1,
+      "nombre": "Relleno hondo de torre",
+      "ambiente": "Cocina",
+      "categoria": "Remates",
+      "descripcion": "Ajusta contra el muro al lado de un costado hondo",
+      "ref": "AM19",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "remate",
+        "nombre": "Relleno hondo de torre",
+        "ancho": 50,
+        "alto": 2100,
+        "fondo": 732,
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "patas",
+        "zocalo": 100,
+        "retiroZocalo": 50,
+        "caja": "tapas",
+        "techo": "tapa",
+        "cubierta": "ninguna",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "ranurado",
+        "espesorTrasero": 6,
+        "fondoCajon": "grueso",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "manija",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 0
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 100,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "remate": "relleno",
+        "linea": "torre",
+        "rango": {
+          "ancho": [
+            30,
+            100
+          ],
+          "alto": [
+            1600,
+            2400
+          ],
+          "fondo": [
+            650,
+            900
+          ]
+        },
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 0,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": null,
+                "contenido": "abierto",
+                "puertas": 2,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "base:am_costado_nevera",
+      "version": 1,
+      "nombre": "Costado hondo para nevera",
+      "ambiente": "Cocina",
+      "categoria": "Remates",
+      "descripcion": "Tapa el lado de una nevera que sale más que los muebles",
+      "ref": "AM18",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "remate",
+        "nombre": "Costado hondo para nevera",
+        "ancho": 18,
+        "alto": 2100,
+        "fondo": 732,
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "patas",
+        "zocalo": 100,
+        "retiroZocalo": 50,
+        "caja": "tapas",
+        "techo": "tapa",
+        "cubierta": "ninguna",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "ranurado",
+        "espesorTrasero": 6,
+        "fondoCajon": "grueso",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "manija",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 0
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 100,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "remate": "panel",
+        "linea": "torre",
+        "rango": {
+          "ancho": [
+            18,
+            18
+          ],
+          "alto": [
+            1600,
+            2400
+          ],
+          "fondo": [
+            650,
+            900
+          ]
+        },
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 0,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": null,
+                "contenido": "abierto",
+                "puertas": 2,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "base:alto_nevera",
+      "version": 2,
+      "nombre": "Alto sobre nevera",
+      "ambiente": "Cocina",
+      "categoria": "Altos",
+      "descripcion": "Hondo, para llegar al frente de la nevera",
+      "ref": "MS13",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "aereo",
+        "nombre": "Alto sobre nevera",
+        "ancho": 800,
+        "alto": 400,
+        "fondo": 600,
+        "x": 0,
+        "y": 1800,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "colgado",
+        "zocalo": 0,
+        "retiroZocalo": 50,
+        "caja": "tapas",
+        "techo": "tapa",
+        "cubierta": "ninguna",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "ranurado",
+        "espesorTrasero": 6,
+        "fondoCajon": "grueso",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "larga",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 0
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 100,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "linea": "alto",
+        "rango": {
+          "ancho": [
+            150,
+            1200
+          ],
+          "alto": [
+            300,
+            1100
+          ],
+          "fondo": [
+            250,
+            620
+          ]
+        },
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 0,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": null,
+                "contenido": "puertas",
+                "puertas": 2,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "base:bajo_1p",
+      "version": 2,
+      "nombre": "Bajo de una puerta",
+      "ambiente": "Cocina",
+      "categoria": "Bajos",
+      "descripcion": "Con un entrepaño",
+      "ref": "MI01",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "base",
+        "nombre": "Bajo de una puerta",
+        "ancho": 450,
+        "alto": 900,
+        "fondo": 560,
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "patas",
+        "zocalo": 100,
+        "retiroZocalo": 50,
+        "caja": "costados",
+        "techo": "amarres",
+        "cubierta": "piedra",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "ninguno",
+        "espesorTrasero": 6,
+        "fondoCajon": "grueso",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "gola",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 0
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 100,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "linea": "bajo",
+        "rango": {
+          "ancho": [
+            150,
+            1200
+          ],
+          "alto": [
+            700,
+            1000
+          ],
+          "fondo": [
+            450,
+            700
+          ]
+        },
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 1,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": null,
+                "contenido": "puertas",
+                "puertas": 1,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "base:relleno",
+      "version": 2,
+      "nombre": "Relleno contra pared",
+      "ambiente": "Cocina",
+      "categoria": "Remates",
+      "descripcion": "Ajusta la línea contra el muro",
+      "ref": "TR07",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "remate",
+        "nombre": "Relleno contra pared",
+        "ancho": 50,
+        "alto": 900,
+        "fondo": 560,
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "patas",
+        "zocalo": 100,
+        "retiroZocalo": 50,
+        "caja": "costados",
+        "techo": "amarres",
+        "cubierta": "piedra",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "ninguno",
+        "espesorTrasero": 6,
+        "fondoCajon": "grueso",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "manija",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 0
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 100,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "remate": "relleno",
+        "linea": "bajo",
+        "rango": {
+          "ancho": [
+            30,
+            100
+          ],
+          "alto": [
+            700,
+            1000
+          ],
+          "fondo": [
+            450,
+            700
+          ]
+        },
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 0,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": null,
+                "contenido": "abierto",
+                "puertas": 2,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "base:alto_abierto",
+      "version": 2,
+      "nombre": "Alto abierto",
+      "ambiente": "Cocina",
+      "categoria": "Altos",
+      "descripcion": "Repisas a la vista",
+      "ref": "MS04",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "aereo",
+        "nombre": "Alto abierto",
+        "ancho": 600,
+        "alto": 700,
+        "fondo": 320,
+        "x": 0,
+        "y": 1500,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "colgado",
+        "zocalo": 0,
+        "retiroZocalo": 50,
+        "caja": "tapas",
+        "techo": "tapa",
+        "cubierta": "ninguna",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "ranurado",
+        "espesorTrasero": 6,
+        "fondoCajon": "grueso",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "larga",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 0
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 100,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "linea": "alto",
+        "rango": {
+          "ancho": [
+            150,
+            1200
+          ],
+          "alto": [
+            300,
+            1100
+          ],
+          "fondo": [
+            250,
+            620
+          ]
+        },
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 1,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": null,
+                "contenido": "abierto",
+                "puertas": 2,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "base:campana_slim",
+      "version": 1,
+      "nombre": "Campana bajo alacena",
+      "ambiente": "Cocina",
+      "categoria": "Electrodomésticos",
+      "descripcion": "Delgada, debajo del alto sobre campana",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "equipo",
+        "nombre": "Campana bajo alacena",
+        "ancho": 600,
+        "alto": 150,
+        "fondo": 500,
+        "x": 0,
+        "y": 1550,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "colgado",
+        "zocalo": 0,
+        "retiroZocalo": 50,
+        "caja": "costados",
+        "techo": "tapa",
+        "cubierta": "ninguna",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "ranurado",
+        "espesorTrasero": 6,
+        "fondoCajon": "delgado",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "manija",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 20
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 80,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "equipo": "campana_slim_60",
+        "rango": null,
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 0,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": null,
+                "contenido": "abierto",
+                "puertas": 2,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "base:alto_1p",
+      "version": 2,
+      "nombre": "Alto de una puerta",
+      "ambiente": "Cocina",
+      "categoria": "Altos",
+      "descripcion": "Con un entrepaño",
+      "ref": "MS01",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "aereo",
+        "nombre": "Alto de una puerta",
+        "ancho": 400,
+        "alto": 700,
+        "fondo": 320,
+        "x": 0,
+        "y": 1500,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "colgado",
+        "zocalo": 0,
+        "retiroZocalo": 50,
+        "caja": "tapas",
+        "techo": "tapa",
+        "cubierta": "ninguna",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "ranurado",
+        "espesorTrasero": 6,
+        "fondoCajon": "grueso",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "larga",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 0
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 100,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "linea": "alto",
+        "rango": {
+          "ancho": [
+            150,
+            1200
+          ],
+          "alto": [
+            300,
+            1100
+          ],
+          "fondo": [
+            250,
+            620
+          ]
+        },
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 1,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": null,
+                "contenido": "puertas",
+                "puertas": 1,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "base:relleno_alto",
+      "version": 2,
+      "nombre": "Relleno alto",
+      "ambiente": "Cocina",
+      "categoria": "Remates",
+      "descripcion": "El mismo ajuste, en los altos",
+      "ref": "TR07",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "remate",
+        "nombre": "Relleno alto",
+        "ancho": 50,
+        "alto": 700,
+        "fondo": 320,
+        "x": 0,
+        "y": 1500,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "colgado",
+        "zocalo": 0,
+        "retiroZocalo": 50,
+        "caja": "tapas",
+        "techo": "tapa",
+        "cubierta": "ninguna",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "ranurado",
+        "espesorTrasero": 6,
+        "fondoCajon": "grueso",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "manija",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 0
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 100,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "remate": "relleno",
+        "linea": "alto",
+        "rango": {
+          "ancho": [
+            30,
+            100
+          ],
+          "alto": [
+            300,
+            1100
+          ],
+          "fondo": [
+            250,
+            620
+          ]
+        },
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 0,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": null,
+                "contenido": "abierto",
+                "puertas": 2,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    }
+  ],
+  "acabados": [],
+  "vistas": [],
+  "taller": {
+    "nombre": "Carpintería Juan Pérez (prueba)",
+    "nit": "900000000-0",
+    "telefono": "3000000000",
+    "correo": "taller@ejemplo.com",
+    "direccion": "Calle Ficticia 1 # 2-3",
+    "web": "",
+    "logo": null
+  },
+  "propuesta": {
+    "presentacion": "Cocina lineal esencial de 300 cm con nevera integrada. Encargo de prueba con datos ficticios.",
+    "condiciones": "Forma de pago: 50 % para empezar y 50 % contra entrega.\nTiempo de entrega: 30 días hábiles desde el anticipo y la aprobación de esta propuesta.\nIncluye muebles, mesón, rellenos, herrajes y montaje del mobiliario.\nNo incluye equipos, poza, grifería ni trabajos de gas, electricidad o fontanería: se cotizan aparte.\nPrecio final sujeto a visita técnica y selección de equipos.",
+    "validez": 15,
+    "imagenes": [
+      "general",
+      "abierto",
+      "pared:fondo",
+      "arriba"
+    ],
+    "planos": null,
+    "precio": true,
+    "tecnico": true
+  },
+  "ajustes": {
+    "laminaLargo": 2440,
+    "laminaAncho": 1830,
+    "refilado": 20,
+    "cantoCaja": 0.4,
+    "cantoFrente": 1,
+    "sierra": 4,
+    "cobrar": "area",
+    "girar": {},
+    "desperdicio": 15
+  },
+  "precios": {
+    "laminas": {
+      "blanco|18": 280000,
+      "rovere|18": 280000,
+      "blanco|6": 120000,
+      "rovere|6": 120000
+    },
+    "accesorios": {
+      "Bisagra recta": 6500,
+      "Cubierta de piedra": 750000,
+      "Escuadra de gola": 3000,
+      "Fijación de gola": 1500,
+      "Herraje de cuelgue para alto": 9000,
+      "Pata niveladora": 2500,
+      "Perfil gola C": 28000,
+      "Perfil gola L": 28000,
+      "Platero con bandeja para 764 mm": 185000,
+      "Riel para cajón de 450 mm": 48000,
+      "Soporte de entrepaño": 600,
+      "Bisagra recta (Bonuit HBM554-01)": 6500,
+      "Riel para cajón de 450 mm (Bonuit HRE126 o HRE320)": 48000
+    },
+    "cantoCajaMetro": 900,
+    "cantoFrenteMetro": 2500,
+    "manoObraModulo": 120000,
+    "manoObraFija": 300000,
+    "margen": 30,
+    "extras": []
+  },
+  "aprobado": null,
+  "creado": "2026-12-24T14:25:18.974Z",
+  "modificado": "2026-12-24T14:31:37.431Z"
+}

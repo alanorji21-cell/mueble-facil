@@ -1,0 +1,14 @@
+freno 1×, vez 1: a los 500 ms «Hola»; guardado a los 509 ms o antes; al recargar está
+freno 1×, vez 2: a los 500 ms «Hola»; guardado a los 520 ms o antes; al recargar está
+freno 1×, vez 3: a los 500 ms «Hola»; guardado a los 510 ms o antes; al recargar está
+freno 6×, vez 1: a los 500 ms «Hola»; guardado a los 528 ms o antes; al recargar está
+freno 6×, vez 2: a los 500 ms «Hola»; guardado a los 519 ms o antes; al recargar está
+freno 6×, vez 3: a los 500 ms «Hola»; guardado a los 515 ms o antes; al recargar está
+freno 12×, vez 1: a los 500 ms «Hola»; guardado a los 626 ms o antes; al recargar está
+freno 12×, vez 2: a los 500 ms «Hola»; guardado a los 558 ms o antes; al recargar está
+freno 12×, vez 3: a los 500 ms «Hola»; guardado a los 613 ms o antes; al recargar está
+freno 20×, vez 1: a los 500 ms «»; guardado a los 808 ms o antes; al recargar está
+freno 20×, vez 2: a los 500 ms «»; guardado a los 890 ms o antes; al recargar está
+freno 20×, vez 3: a los 500 ms «»; guardado a los 952 ms o antes; al recargar está
+
+Nunca se perdió.

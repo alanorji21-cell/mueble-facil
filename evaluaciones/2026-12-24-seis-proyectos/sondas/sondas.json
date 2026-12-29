@@ -1,0 +1,80 @@
+[
+ {
+  "caso": "propuesta-con-errores",
+  "que": "¿Bloquea la propuesta de un mueble con piezas que no salen de la lámina?",
+  "respuesta": [
+   "Avisos: Antes de entregar, corrija esto en «Diseño»:«A2 Gavetas y ropa larga» se cruza con «Columna al fondo».",
+   "Botón de propuesta disponible: true"
+  ]
+ },
+ {
+  "caso": "lamina-de-meson-en-relleno",
+  "que": "¿El relleno del final puede llevar el mesón con 4 cm al frente como los demás?",
+  "respuesta": [
+   "Secciones que ofrece el relleno: Medidas, Material y color, Tenga en cuenta (1), Ubicación",
+   "¿se puede escoger el mesón?: no"
+  ]
+ },
+ {
+  "caso": "costos-en-cero",
+  "que": "¿Avisa que hay costos pendientes en cero?",
+  "respuesta": [
+   "Avisos: ninguno"
+  ]
+ },
+ {
+  "caso": "cama-a-10-cm-entregar",
+  "que": "Con la cama a 10 cm, ¿deja entregar sin aviso de la cama?",
+  "respuesta": [
+   "Antes de entregar, corrija esto en «Diseño»:«A2 Gavetas y ropa larga» se cruza con «Columna al fondo»."
+  ]
+ },
+ {
+  "caso": "campana-a-20-cm-del-fuego",
+  "que": "Campana a 20 cm de la estufa de gas",
+  "respuesta": []
+ },
+ {
+  "caso": "toma-A20-nevera-contra-la-pared",
+  "que": "Toma en A=20 / H=115 con la nevera pegada a la pared",
+  "respuesta": [
+   "Toma eléctrica detrás de «A1 Nevera Haceb BM 382», a 1150 mm del piso. Deje cómo llegar a ella."
+  ]
+ },
+ {
+  "caso": "lavaplatos-sobre-gavetas",
+  "que": "Poza sobre un mueble de tres gavetas",
+  "respuesta": [
+   "3 cajones no caben en 744 mm de alto. Quite cajones o deles más alto.",
+   "«A3 Gavetero 45» y «A4 Cocción» se montan uno sobre otro."
+  ]
+ },
+ {
+  "caso": "desague-detras-de-gavetas",
+  "que": "Gavetero puesto delante del desagüe y del agua",
+  "respuesta": [
+   "Punto de agua detrás de «A3 Gavetero 45», a 500 mm del piso. Hay que abrirle paso en el trasero.",
+   "Desagüe detrás de «A3 Gavetero 45», a 400 mm del piso. Hay que abrirle paso en el trasero."
+  ]
+ },
+ {
+  "caso": "nevera-junto-a-estufa",
+  "que": "Nevera pegada a la estufa",
+  "respuesta": []
+ },
+ {
+  "caso": "horno-a-gas-en-torre",
+  "que": "Horno a gas en una torre sin punto ni ventilación",
+  "respuesta": [
+   "Se deja escoger «Horno a gas de empotrar, 60 (Haceb)»",
+   "Horno a gas de empotrar, 60 (Haceb): pide 560 mm de fondo y hay 558. Quite el trasero o aumente el fondo.",
+   "«A5 Torre de horno eléctrico» se cruza con «Viga».",
+   "Toma eléctrica detrás de «A5 Torre de horno eléctrico», a 600 mm del piso. Deje cómo llegar a ella."
+  ]
+ },
+ {
+  "caso": "puerta-contra-pared",
+  "que": "Pared lateral: ¿avisa si una puerta no abre 90°?",
+  "respuesta": []
+ }
+]

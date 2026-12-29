@@ -1,0 +1,24 @@
+Item;Descripcion;Largo_mm;Ancho_mm;Espesor_mm;Canto_A;Canto_B;Canto_C;Canto_D;Corte_largo_mm;Corte_ancho_mm;Ranura;Perforaciones_bisagra;Lado_bisagra;Canto;Tipo_Canto;Cantidad;Veta;Labrado;Tablero
+1;Base;600;400;18;0,45;0,45;0,45;0,45;599,1;399,1;No;;;4 bordes (perímetro completo);flexible;6;Sin veta;;Plomo
+2;Contrafrente Cajón;501;154;18;0,45;0;0;0;501;153,6;No;;;1 borde — el de arriba (se ve al abrir la gaveta);flexible;2;Sin veta;;Plomo
+3;Entrepaño;564;382;18;0,45;0;0;0;564;381,6;No;;;1 borde — el frontal (el que queda a la vista);flexible;1;Sin veta;;Plomo
+4;Entrepaño;564;302;18;0,45;0;0;0;564;301,6;No;;;1 borde — el frontal (el que queda a la vista);flexible;1;Sin veta;;Plomo
+5;Fondo;564;414;18;0;0;0;0;564;414;No;;;Sin canto — sus bordes quedan entre los costados, la base y la tapa;;2;Sin veta;;Plomo
+6;Fondo;564;414;18;0;0;0;0;564;414;No;;;Sin canto — sus bordes quedan entre los costados, la base y la tapa;;1;Sin veta;calado de 120 × 80 para el toma, con el centro a 282 del borde izquierdo y 282 de abajo (visto de frente);Plomo
+7;Fondo Cajón (macizo);501;264;18;0;0;0;0;501;264;No;;;Sin canto — va metido entre las piezas de la gaveta;;2;Sin veta;;Plomo
+8;Frente de Cajón;204;596;18;1;1;1;1;202;594;No;;;4 bordes (perímetro completo);rígido;2;A lo largo de L;;Rovere
+9;Lateral;414;400;18;0,45;0,45;0;0;414;399,1;No;;;2 bordes — el frontal y el trasero (los que quedan a la vista); arriba y abajo van capturados entre base y tapa;flexible;6;Sin veta;;Plomo
+10;Lateral Cajón;154;300;18;0,45;0;0;0;154;299,6;No;;;1 borde — el de arriba (se ve al abrir la gaveta);flexible;4;Sin veta;;Plomo
+11;Puerta Der;446;296;18;1;1;1;1;444;294;No;2;Derecho;4 bordes (perímetro completo);rígido;1;A lo largo de L;;Rovere
+12;Puerta Izq;446;296;18;1;1;1;1;444;294;No;2;Izquierdo;4 bordes (perímetro completo);rígido;1;A lo largo de L;;Rovere
+13;Testero;501;154;18;0,45;0;0;0;501;153,6;No;;;1 borde — el de arriba (se ve al abrir la gaveta);flexible;2;Sin veta;;Plomo
+
+Herrajes;Especificacion;;;;;;;;;;;;;;;Cantidad
+Bisagra recta;Copa 35 mm · tapa todo el costado · sin muelle (para push) · HBM997 push to open;;;;;;;;;;;;;;;4
+Expulsor push;para puertas sin tirador;;;;;;;;;;;;;;;2
+Riel telescópico push;30 cm · HRE677;;;;;;;;;;;;;;;2
+Pata;Regulable;;;;;;;;;;;;;;;12
+Soporte de pared fijo para televisor de 65" (equipo del cliente);;;;;;;;;;;;;;;;1
+Ducto de 50 mm por dentro de la pared, del mueble al televisor (63 cm), con dos tapas pasacables;;;;;;;;;;;;;;;;1
+Tornillos para aglomerado 1½″;uniones y soportes (aprox.);;;;;;;;;;;;;;;48
+Soportes de entrepaño;uniones y soportes (aprox.);;;;;;;;;;;;;;;8

@@ -1,0 +1,53 @@
+﻿BORRADOR · NO CORTAR
+Este diseño no está aprobado para el taller.
+Identificación del diseño: 1DXK-ZDP1-OOCP-RT
+Antes de cortar, revise las medidas definitivas del sitio y las fichas de los equipos.
+Lista de corte: Con frentes, hecho en 5.3.0
+Cliente: sin registrar
+
+POR MÓDULO
+Módulo;Pieza;Cantidad;Largo terminado (mm);Ancho terminado (mm);Espesor (mm);Material;Veta;Canto largo 1;Canto largo 2;Canto ancho 1;Canto ancho 2;Grosor del canto (mm);Largo de corte (mm);Ancho de corte (mm);Revisar;Códigos;Dónde va el canto;Recorte después de cortar el rectángulo
+Aparador anterior;Costado;1;900;450;18;Blanco Nevado;Sin veta;Sí;No;Sí;No;0,45;899,6;449,6;;M1-01;frente, arriba;
+Aparador anterior;Costado;1;900;450;18;Blanco Nevado;Sin veta;Sí;No;Sí;No;0,45;899,6;449,6;;M1-02;frente, arriba;Recorte rectangular de 60 en fondo × 90 en alto, a 0 del borde de atrás y a 0 del borde de abajo. Medidas sobre la pieza terminada.
+Aparador anterior;Base;1;1264;450;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;1264;449,6;;M1-03;frente;
+Aparador anterior;Tapa;1;1264;450;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;1264;449,6;;M1-04;frente;
+Aparador anterior;División vertical;1;784;426;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;784;425,6;;M1-07;frente;
+Aparador anterior;Entrepaño;1;700;406;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;700;405,6;;M1-10;frente;
+Aparador anterior;Zócalo;1;1264;80;18;Blanco Nevado;Sin veta;Sí;No;No;No;1;1264;79;;M1-06;arriba;
+Aparador anterior;Apoyo del zócalo;1;382;80;18;Blanco Nevado;Sin veta;No;No;No;No;;382;80;;M1-06.1;Sin canto;
+Aparador anterior;Puerta;2;816;359,5;18;Blanco Nevado;Sin veta;Sí;Sí;Sí;Sí;1;814;357,5;;M1-08.1 M1-08.2;Los 4 lados;
+Aparador anterior;Frente de cajón;3;269,3;569;18;Blanco Nevado;Sin veta;Sí;Sí;Sí;Sí;1;267,3;567;;M1-09.6 M1-09.12 M1-09.18;Los 4 lados;
+Aparador anterior;Cajón: costado;6;350;219,3;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;350;218,9;;M1-09.1 M1-09.2 M1-09.7 M1-09.8 M1-09.13 M1-09.14;arriba;
+Aparador anterior;Cajón: espaldar;3;483;219,3;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;483;218,9;;M1-09.4 M1-09.10 M1-09.16;arriba;
+Aparador anterior;Cajón: frente interior;3;483;219,3;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;483;218,9;;M1-09.3 M1-09.9 M1-09.15;arriba;
+Aparador anterior;Trasero;1;796;1276;6;Blanco Nevado;Sin veta;No;No;No;No;;796;1276;;M1-05;Sin canto;
+Aparador anterior;Cajón: fondo;3;495;326;6;Blanco Nevado;Sin veta;No;No;No;No;;495;326;;M1-09.5 M1-09.11 M1-09.17;Sin canto;
+
+TODO EL PROYECTO
+Módulo;Pieza;Cantidad;Largo terminado (mm);Ancho terminado (mm);Espesor (mm);Material;Veta;Canto largo 1;Canto largo 2;Canto ancho 1;Canto ancho 2;Grosor del canto (mm);Largo de corte (mm);Ancho de corte (mm);Revisar;Códigos;Dónde va el canto;Recorte después de cortar el rectángulo
+Aparador anterior (1);Costado;1;900;450;18;Blanco Nevado;Sin veta;Sí;No;Sí;No;0,45;899,6;449,6;;M1-01;frente, arriba;
+Aparador anterior (1);Costado;1;900;450;18;Blanco Nevado;Sin veta;Sí;No;Sí;No;0,45;899,6;449,6;;M1-02;frente, arriba;Recorte rectangular de 60 en fondo × 90 en alto, a 0 del borde de atrás y a 0 del borde de abajo. Medidas sobre la pieza terminada.
+Aparador anterior (1);Base;1;1264;450;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;1264;449,6;;M1-03;frente;
+Aparador anterior (1);Tapa;1;1264;450;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;1264;449,6;;M1-04;frente;
+Aparador anterior (1);División vertical;1;784;426;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;784;425,6;;M1-07;frente;
+Aparador anterior (1);Entrepaño;1;700;406;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;700;405,6;;M1-10;frente;
+Aparador anterior (1);Zócalo;1;1264;80;18;Blanco Nevado;Sin veta;Sí;No;No;No;1;1264;79;;M1-06;arriba;
+Aparador anterior (1);Apoyo del zócalo;1;382;80;18;Blanco Nevado;Sin veta;No;No;No;No;;382;80;;M1-06.1;Sin canto;
+Aparador anterior (2);Puerta;2;816;359,5;18;Blanco Nevado;Sin veta;Sí;Sí;Sí;Sí;1;814;357,5;;M1-08.1 M1-08.2;Los 4 lados;
+Aparador anterior (3);Frente de cajón;3;269,3;569;18;Blanco Nevado;Sin veta;Sí;Sí;Sí;Sí;1;267,3;567;;M1-09.6 M1-09.12 M1-09.18;Los 4 lados;
+Aparador anterior (6);Cajón: costado;6;350;219,3;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;350;218,9;;M1-09.1 M1-09.2 M1-09.7 M1-09.8 M1-09.13 M1-09.14;arriba;
+Aparador anterior (3);Cajón: espaldar;3;483;219,3;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;483;218,9;;M1-09.4 M1-09.10 M1-09.16;arriba;
+Aparador anterior (3);Cajón: frente interior;3;483;219,3;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;483;218,9;;M1-09.3 M1-09.9 M1-09.15;arriba;
+Aparador anterior (1);Trasero;1;796;1276;6;Blanco Nevado;Sin veta;No;No;No;No;;796;1276;;M1-05;Sin canto;
+Aparador anterior (3);Cajón: fondo;3;495;326;6;Blanco Nevado;Sin veta;No;No;No;No;;495;326;;M1-09.5 M1-09.11 M1-09.17;Sin canto;
+
+MATERIAL;Espesor (mm);Área (m²);Láminas aproximadas
+Blanco Nevado;18;4,84;1,2
+Blanco Nevado;6;1,50;0,4
+
+HERRAJES Y ACCESORIOS;Cantidad;Unidad
+Bisagra recta;2;und
+Bisagra semiacodada;2;und
+Manija;5;und
+Riel para cajón de 350 mm;3;par
+Soporte de entrepaño;4;und

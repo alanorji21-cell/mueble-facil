@@ -1,0 +1,18 @@
+La columna de la izquierda es cuántas veces salió eso.
+
+ANTES del arreglo
+4 nucleos
+     39 sale 0
+      1 sale 1   ✗ si no cabe, lo dice: salió "Guardando…", se esperaba "Sin guardar"
+2 nucleos
+      9 sale 0
+      6 sale 1   ✗ si no cabe, lo dice: salió "Guardando…", se esperaba "Sin guardar"
+
+DESPUÉS del arreglo
+4 nucleos
+     40 sale 0 
+2 nucleos
+     15 sale 0 
+defecto: nunca dice Sin guardar
+dist/index.html /bateria/aplicacion/mueble-facil-5.4.0.html differ: byte 3239900, line 4469
+      1 sale 1   ✗ lleno se detuvo: page.waitForFunction: Timeout 8000ms exceeded. 

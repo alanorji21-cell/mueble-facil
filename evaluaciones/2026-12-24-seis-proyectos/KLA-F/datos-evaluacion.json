@@ -1,0 +1,893 @@
+{
+ "codigo": "KLA-F",
+ "webgl": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+ "registro": [
+  {
+   "tipo": "cambio",
+   "texto": "Barras pedidas a 180 cm: la altura no se escribe, sale del maletero menos una regla de máximo 15 cm. La más cercana es 181,4 cm."
+  },
+  {
+   "tipo": "no se pudo",
+   "texto": "Anclaje anti-vuelco: no hay pieza, herraje ni paso de armado. Se anotó en «Otros costos» sin valor."
+  },
+  {
+   "tipo": "no se pudo",
+   "texto": "Manija negra: la manija sale como «Manija», sin color ni referencia."
+  },
+  {
+   "tipo": "prueba",
+   "texto": "Holgura del riel Bonuit → Riel a cada lado: 13,5 mm (2,7 cm en total)"
+  },
+  {
+   "tipo": "prueba",
+   "texto": "Cama a 28 cm del frente (la puerta de 40 cm no abre) → la aplicación no dice nada"
+  }
+ ],
+ "consola": [],
+ "finales": [
+  {
+   "mueble": "A1 Ropa larga",
+   "avisos": [],
+   "notas": []
+  },
+  {
+   "mueble": "A2 Ropa corta y gavetas",
+   "avisos": [],
+   "notas": []
+  },
+  {
+   "mueble": "A3 Ropa doblada",
+   "avisos": [],
+   "notas": []
+  }
+ ],
+ "barra": [],
+ "cuarto": [],
+ "reabre": true,
+ "difImportar": [],
+ "herrajes": [
+  [
+   "Bisagra recta (Bonuit HBM554-01)",
+   "28 und"
+  ],
+  [
+   "Manija",
+   "13 und"
+  ],
+  [
+   "Riel para cajón de 450 mm (Bonuit HRE126 o HRE320)",
+   "3 par"
+  ],
+  [
+   "Soporte de entrepaño",
+   "20 und"
+  ],
+  [
+   "Soporte de tubo",
+   "4 und"
+  ],
+  [
+   "Tubo para colgar de 754 mm",
+   "2 und"
+  ]
+ ],
+ "material": [
+  [
+   "Blanco Nube",
+   "18 mm",
+   "22,34 m²",
+   "5,8"
+  ],
+  [
+   "Rovere",
+   "18 mm",
+   "4,58 m²",
+   "1,2"
+  ],
+  [
+   "Blanco Nube",
+   "6 mm",
+   "0,82 m²",
+   "0,2"
+  ],
+  [
+   "Canto delgado (0,4 mm)",
+   "",
+   "35,9 m",
+   ""
+  ],
+  [
+   "Canto grueso (1 mm)",
+   "",
+   "35,7 m",
+   ""
+  ]
+ ],
+ "porMueble": [
+  "M1-01 M1-02",
+  "M1-03",
+  "M1-06",
+  "M1-07",
+  "M1-05",
+  "M1-04",
+  "M1-08 M1-09",
+  "M1-10 M1-11",
+  "M2-01 M2-02",
+  "M2-03",
+  "M2-06",
+  "M2-07 M2-32",
+  "M2-05",
+  "M2-08 M2-09 M2-11 M2-12",
+  "M2-10 M2-13",
+  "M2-14 M2-15 M2-20 M2-21 M2-26 M2-27",
+  "M2-17 M2-23 M2-29",
+  "M2-16 M2-22 M2-28",
+  "M2-18 M2-24 M2-30",
+  "M2-04",
+  "M2-33 M2-34",
+  "M2-35 M2-36",
+  "M2-19 M2-25 M2-31",
+  "M3-01 M3-02",
+  "M3-03",
+  "M3-06",
+  "M3-07",
+  "M3-08 M3-09 M3-10 M3-11 M3-12",
+  "M3-05",
+  "M3-04",
+  "M3-13 M3-14"
+ ],
+ "piezas": [
+  [
+   "M1-01",
+   "Costado",
+   "2400 × 600",
+   "2400 × 599,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M1-02",
+   "Costado",
+   "2400 × 600",
+   "2400 × 599,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M1-03",
+   "Base",
+   "764 × 600",
+   "764 × 599,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M1-04",
+   "Zócalo",
+   "764 × 80",
+   "764 × 79",
+   "18",
+   "Rovere",
+   "arriba"
+  ],
+  [
+   "M1-05",
+   "Trasero",
+   "2284 × 764",
+   "2284 × 764",
+   "18",
+   "Blanco Nube",
+   "Sin canto"
+  ],
+  [
+   "M1-06",
+   "Tapa",
+   "764 × 600",
+   "764 × 599,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M1-07",
+   "Entrepaño fijo",
+   "764 × 582",
+   "764 × 581,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M1-08",
+   "Puerta",
+   "1889 × 396",
+   "1887 × 394",
+   "18",
+   "Rovere",
+   "Los 4 lados"
+  ],
+  [
+   "M1-09",
+   "Puerta",
+   "1889 × 396",
+   "1887 × 394",
+   "18",
+   "Rovere",
+   "Los 4 lados"
+  ],
+  [
+   "M1-10",
+   "Puerta",
+   "423 × 396",
+   "421 × 394",
+   "18",
+   "Rovere",
+   "Los 4 lados"
+  ],
+  [
+   "M1-11",
+   "Puerta",
+   "423 × 396",
+   "421 × 394",
+   "18",
+   "Rovere",
+   "Los 4 lados"
+  ],
+  [
+   "M2-01",
+   "Costado",
+   "2400 × 600",
+   "2400 × 599,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M2-02",
+   "Costado",
+   "2400 × 600",
+   "2400 × 599,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M2-03",
+   "Base",
+   "764 × 600",
+   "764 × 599,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M2-04",
+   "Zócalo",
+   "764 × 80",
+   "764 × 79",
+   "18",
+   "Rovere",
+   "arriba"
+  ],
+  [
+   "M2-05",
+   "Trasero",
+   "2284 × 764",
+   "2284 × 764",
+   "18",
+   "Blanco Nube",
+   "Sin canto"
+  ],
+  [
+   "M2-06",
+   "Tapa",
+   "764 × 600",
+   "764 × 599,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M2-07",
+   "Entrepaño fijo",
+   "764 × 582",
+   "764 × 581,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M2-08",
+   "Separador de cajonera",
+   "600 × 100",
+   "600 × 99,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M2-09",
+   "Separador de cajonera",
+   "600 × 100",
+   "600 × 99,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M2-10",
+   "Costado de cajonera",
+   "600 × 502",
+   "600 × 501,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M2-11",
+   "Separador de cajonera",
+   "600 × 100",
+   "600 × 99,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M2-12",
+   "Separador de cajonera",
+   "600 × 100",
+   "600 × 99,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M2-13",
+   "Costado de cajonera",
+   "600 × 502",
+   "600 × 501,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M2-14",
+   "Cajón: costado",
+   "450 × 146",
+   "450 × 145,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M2-15",
+   "Cajón: costado",
+   "450 × 146",
+   "450 × 145,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M2-16",
+   "Cajón: frente interior",
+   "629 × 146",
+   "629 × 145,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M2-17",
+   "Cajón: espaldar",
+   "629 × 146",
+   "629 × 145,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M2-18",
+   "Cajón: fondo",
+   "641 × 426",
+   "641 × 426",
+   "6",
+   "Blanco Nube",
+   "Sin canto"
+  ],
+  [
+   "M2-19",
+   "Frente de cajón",
+   "196 × 687",
+   "194 × 685",
+   "18",
+   "Rovere",
+   "Los 4 lados"
+  ],
+  [
+   "M2-20",
+   "Cajón: costado",
+   "450 × 146",
+   "450 × 145,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M2-21",
+   "Cajón: costado",
+   "450 × 146",
+   "450 × 145,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M2-22",
+   "Cajón: frente interior",
+   "629 × 146",
+   "629 × 145,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M2-23",
+   "Cajón: espaldar",
+   "629 × 146",
+   "629 × 145,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M2-24",
+   "Cajón: fondo",
+   "641 × 426",
+   "641 × 426",
+   "6",
+   "Blanco Nube",
+   "Sin canto"
+  ],
+  [
+   "M2-25",
+   "Frente de cajón",
+   "196 × 687",
+   "194 × 685",
+   "18",
+   "Rovere",
+   "Los 4 lados"
+  ],
+  [
+   "M2-26",
+   "Cajón: costado",
+   "450 × 146",
+   "450 × 145,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M2-27",
+   "Cajón: costado",
+   "450 × 146",
+   "450 × 145,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M2-28",
+   "Cajón: frente interior",
+   "629 × 146",
+   "629 × 145,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M2-29",
+   "Cajón: espaldar",
+   "629 × 146",
+   "629 × 145,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M2-30",
+   "Cajón: fondo",
+   "641 × 426",
+   "641 × 426",
+   "6",
+   "Blanco Nube",
+   "Sin canto"
+  ],
+  [
+   "M2-31",
+   "Frente de cajón",
+   "196 × 687",
+   "194 × 685",
+   "18",
+   "Rovere",
+   "Los 4 lados"
+  ],
+  [
+   "M2-32",
+   "Entrepaño fijo",
+   "764 × 582",
+   "764 × 581,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M2-33",
+   "Puerta",
+   "1889 × 396",
+   "1887 × 394",
+   "18",
+   "Rovere",
+   "Los 4 lados"
+  ],
+  [
+   "M2-34",
+   "Puerta",
+   "1889 × 396",
+   "1887 × 394",
+   "18",
+   "Rovere",
+   "Los 4 lados"
+  ],
+  [
+   "M2-35",
+   "Puerta",
+   "423 × 396",
+   "421 × 394",
+   "18",
+   "Rovere",
+   "Los 4 lados"
+  ],
+  [
+   "M2-36",
+   "Puerta",
+   "423 × 396",
+   "421 × 394",
+   "18",
+   "Rovere",
+   "Los 4 lados"
+  ],
+  [
+   "M3-01",
+   "Costado",
+   "2400 × 600",
+   "2400 × 599,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M3-02",
+   "Costado",
+   "2400 × 600",
+   "2400 × 599,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M3-03",
+   "Base",
+   "764 × 600",
+   "764 × 599,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M3-04",
+   "Zócalo",
+   "764 × 80",
+   "764 × 79",
+   "18",
+   "Rovere",
+   "arriba"
+  ],
+  [
+   "M3-05",
+   "Trasero",
+   "2284 × 764",
+   "2284 × 764",
+   "18",
+   "Blanco Nube",
+   "Sin canto"
+  ],
+  [
+   "M3-06",
+   "Tapa",
+   "764 × 600",
+   "764 × 599,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M3-07",
+   "Entrepaño fijo",
+   "764 × 582",
+   "764 × 581,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M3-08",
+   "Entrepaño",
+   "764 × 562",
+   "764 × 561,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M3-09",
+   "Entrepaño",
+   "764 × 562",
+   "764 × 561,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M3-10",
+   "Entrepaño",
+   "764 × 562",
+   "764 × 561,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M3-11",
+   "Entrepaño",
+   "764 × 562",
+   "764 × 561,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M3-12",
+   "Entrepaño",
+   "764 × 562",
+   "764 × 561,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M3-13",
+   "Puerta",
+   "423 × 396",
+   "421 × 394",
+   "18",
+   "Rovere",
+   "Los 4 lados"
+  ],
+  [
+   "M3-14",
+   "Puerta",
+   "423 × 396",
+   "421 × 394",
+   "18",
+   "Rovere",
+   "Los 4 lados"
+  ]
+ ],
+ "planBien": true,
+ "plan": [
+  "M1-05",
+  "M3-05",
+  "M2-16",
+  "M2-17",
+  "M2-22",
+  "M2-14",
+  "M2-09",
+  "M2-11",
+  "M2-05",
+  "M1-01",
+  "M2-23",
+  "M2-28",
+  "M2-29",
+  "M2-20",
+  "M2-21",
+  "M2-26",
+  "M2-27",
+  "M2-12",
+  "M1-02",
+  "M3-01",
+  "M3-02",
+  "M2-01",
+  "M2-02",
+  "M2-06",
+  "M1-03",
+  "M3-03",
+  "M2-08",
+  "M3-06",
+  "M1-06",
+  "M2-03",
+  "M2-07",
+  "M2-32",
+  "M3-07",
+  "M1-07",
+  "M3-08",
+  "M3-09",
+  "M3-10",
+  "M3-11",
+  "M3-12",
+  "M2-10",
+  "M2-13",
+  "M2-15",
+  "M1-08",
+  "M2-34",
+  "M1-09",
+  "M2-33",
+  "M2-35",
+  "M2-36",
+  "M3-13",
+  "M3-14",
+  "M1-04",
+  "M3-04",
+  "M2-04",
+  "M1-10",
+  "M1-11",
+  "M2-19",
+  "M2-25",
+  "M2-31",
+  "M2-18",
+  "M2-24",
+  "M2-30"
+ ],
+ "fuera": [],
+ "laminas": [
+  "Blanco Nube de 18 mm: 6 láminas",
+  "Rovere de 18 mm: 2 láminas",
+  "Blanco Nube de 6 mm: 1 lámina"
+ ],
+ "sinPrecio": [
+  "Blanco Nube de 18 mm",
+  "Rovere de 18 mm",
+  "Blanco Nube de 6 mm",
+  "Canto delgado",
+  "Canto grueso",
+  "Bisagra recta (Bonuit HBM554-01)",
+  "Manija",
+  "Riel para cajón de 450 mm (Bonuit HRE126 o HRE320)",
+  "Soporte de entrepaño",
+  "Soporte de tubo",
+  "Tubo para colgar de 754 mm",
+  "Mano de obra"
+ ],
+ "cot": {
+  "renglones": [
+   {
+    "cantidad": "5,75 láminas",
+    "nombre": "Blanco Nube de 18 mm",
+    "precio": "280.000",
+    "total": "$ 1.610.892"
+   },
+   {
+    "cantidad": "1,18 láminas",
+    "nombre": "Rovere de 18 mm",
+    "precio": "280.000",
+    "total": "$ 330.606"
+   },
+   {
+    "cantidad": "0,21 láminas",
+    "nombre": "Blanco Nube de 6 mm",
+    "precio": "280.000",
+    "total": "$ 59.075"
+   },
+   {
+    "cantidad": "35,93 m",
+    "nombre": "Canto delgado",
+    "precio": "1.500",
+    "total": "$ 53.901"
+   },
+   {
+    "cantidad": "35,7 m",
+    "nombre": "Canto grueso",
+    "precio": "2.500",
+    "total": "$ 89.245"
+   },
+   {
+    "cantidad": "28 und",
+    "nombre": "Bisagra recta (Bonuit HBM554-01)",
+    "precio": "9.000",
+    "total": "$ 252.000"
+   },
+   {
+    "cantidad": "13 und",
+    "nombre": "Manija",
+    "precio": "12.000",
+    "total": "$ 156.000"
+   },
+   {
+    "cantidad": "3 par",
+    "nombre": "Riel para cajón de 450 mm (Bonuit HRE126 o HRE320)",
+    "precio": "45.000",
+    "total": "$ 135.000"
+   },
+   {
+    "cantidad": "20 und",
+    "nombre": "Soporte de entrepaño",
+    "precio": "500",
+    "total": "$ 10.000"
+   },
+   {
+    "cantidad": "4 und",
+    "nombre": "Soporte de tubo",
+    "precio": "3.000",
+    "total": "$ 12.000"
+   },
+   {
+    "cantidad": "2 und",
+    "nombre": "Tubo para colgar de 754 mm",
+    "precio": "25.000",
+    "total": "$ 50.000"
+   },
+   {
+    "cantidad": "3 módulos",
+    "nombre": "Mano de obra por módulo",
+    "precio": "120.000",
+    "total": "$ 360.000"
+   },
+   {
+    "cantidad": "1",
+    "nombre": "Mano de obra general",
+    "precio": "500.000",
+    "total": "$ 500.000"
+   }
+  ],
+  "resumen": [
+   [
+    "Tableros",
+    "$ 2.000.573"
+   ],
+   [
+    "Canto",
+    "$ 143.146"
+   ],
+   [
+    "Herrajes y accesorios",
+    "$ 615.000"
+   ],
+   [
+    "Mano de obra",
+    "$ 860.000"
+   ],
+   [
+    "Otros costos",
+    "$ 0"
+   ],
+   [
+    "Costo",
+    "$ 3.618.719"
+   ],
+   [
+    "Ganancia",
+    "$ 1.085.616"
+   ],
+   [
+    "Valor estimado",
+    "$ 4.704.334"
+   ]
+  ],
+  "avisos": []
+ },
+ "avisosCorte": [],
+ "avisosEntrega": []
+}

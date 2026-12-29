@@ -1,0 +1,6302 @@
+{
+ "cuentas": {
+  "visibles": 130,
+  "antes": 104,
+  "siguen": 104
+ },
+ "biblioteca": [
+  {
+   "codigo": "MI01",
+   "suNombre": "Bajo 1 puerta",
+   "pagina": 4,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Bajo de una puerta",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "450 × 900 × 560",
+     "piezas": 7,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 720 × 450",
+     "piezas": 7,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "675 × 870 × 575",
+     "piezas": 7,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "La puerta mide 671 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 7,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 1164 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+      "La puerta mide 1196 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "MI02",
+   "suNombre": "Bajo 2 puertas",
+   "pagina": 4,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Módulo base",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 900 × 560",
+     "piezas": 8,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 720 × 450",
+     "rechaza": "Las puertas quedarían de 71 × 548 mm: son muy pequeñas."
+    },
+    "intermedia": {
+     "talla": "675 × 870 × 575",
+     "piezas": 8,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 8,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 1164 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "MI03",
+   "suNombre": "Cajonero",
+   "pagina": 5,
+   "grupo": "Cocina",
+   "marcas": [
+    "Ficha pendiente"
+   ],
+   "clase": "receta",
+   "nombre": "Cajonera",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 900 × 560",
+     "piezas": 23,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 720 × 450",
+     "rechaza": "El espacio es muy angosto para cajones (114 mm)."
+    },
+    "intermedia": {
+     "talla": "675 × 870 × 575",
+     "piezas": 23,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 23,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "MI04",
+   "suNombre": "Cajones y puerta",
+   "pagina": 5,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Cajón arriba y puerta",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 900 × 560",
+     "piezas": 14,
+     "herrajes": 9,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 720 × 450",
+     "rechaza": "El espacio de este mueble, nivel 2 es muy angosto para cajones (114 mm)."
+    },
+    "intermedia": {
+     "talla": "675 × 870 × 575",
+     "piezas": 14,
+     "herrajes": 9,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "La puerta de este mueble, nivel 1 mide 671 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 14,
+     "herrajes": 9,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños de este mueble, nivel 1 tienen 1164 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+      "La puerta de este mueble, nivel 1 mide 1196 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "Los cajones de este mueble, nivel 2 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "ME07",
+   "suNombre": "Gavetas interiores",
+   "pagina": 6,
+   "grupo": "Cocina",
+   "marcas": [
+    "Ficha pendiente"
+   ],
+   "clase": "receta",
+   "nombre": "Cajones detrás de la puerta",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 900 × 560",
+     "piezas": 32,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 720 × 450",
+     "rechaza": "El espacio de este mueble, nivel 1 es muy angosto para cajones (42 mm)."
+    },
+    "intermedia": {
+     "talla": "675 × 870 × 575",
+     "piezas": 32,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 32,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones de este mueble, nivel 1 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "MI15",
+   "suNombre": "Cajones profundos",
+   "pagina": 7,
+   "grupo": "Cocina",
+   "marcas": [
+    "Ficha pendiente"
+   ],
+   "clase": "receta",
+   "nombre": "Cajones hondos",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 900 × 560",
+     "piezas": 17,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 720 × 450",
+     "rechaza": "El espacio es muy angosto para cajones (114 mm)."
+    },
+    "intermedia": {
+     "talla": "675 × 870 × 575",
+     "piezas": 17,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 17,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "MI16",
+   "suNombre": "Cacerolero",
+   "pagina": 7,
+   "grupo": "Cocina",
+   "marcas": [
+    "Ficha pendiente"
+   ],
+   "clase": "receta",
+   "nombre": "Cacerolero",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 900 × 560",
+     "piezas": 17,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 720 × 450",
+     "rechaza": "El espacio es muy angosto para cajones (114 mm)."
+    },
+    "intermedia": {
+     "talla": "675 × 870 × 575",
+     "piezas": 17,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 17,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "MI05",
+   "suNombre": "Fregadero",
+   "pagina": 8,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Bajo de lavaplatos",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 900 × 560",
+     "piezas": 7,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 720 × 450",
+     "rechaza": "El lavaplatos no cabe de fondo: el recorte es de 470 mm. Aumente el fondo del mueble o escoja otro equipo."
+    },
+    "intermedia": {
+     "talla": "675 × 870 × 575",
+     "rechaza": "El lavaplatos no cabe: el recorte es de 770 mm y por dentro hay 639. Ensanche el mueble."
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 7,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "MI06",
+   "suNombre": "Lavavajillas",
+   "pagina": 8,
+   "grupo": "Cocina",
+   "marcas": [
+    "Ficha pendiente"
+   ],
+   "clase": "reserva",
+   "nombre": "Lavavajillas"
+  },
+  {
+   "codigo": "MI07",
+   "suNombre": "Horno bajo cubierta",
+   "pagina": 9,
+   "grupo": "Cocina",
+   "marcas": [
+    "Ficha pendiente"
+   ],
+   "clase": "receta",
+   "nombre": "Horno debajo de la estufa",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 900 × 560",
+     "piezas": 7,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 720 × 450",
+     "rechaza": "La estufa no cabe de fondo: el recorte es de 472 mm. Aumente el fondo del mueble o escoja otro equipo."
+    },
+    "intermedia": {
+     "talla": "675 × 870 × 575",
+     "piezas": 6,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 6,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "MI14",
+   "suNombre": "Horno + puerta",
+   "pagina": 9,
+   "grupo": "Cocina",
+   "marcas": [
+    "Ficha pendiente"
+   ],
+   "clase": "receta",
+   "nombre": "Horno y puerta",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "1050 × 900 × 580",
+     "piezas": 9,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 720 × 450",
+     "rechaza": "Los 2 espacios no caben: por dentro hay 96 mm y alguno queda de menos de 100. Quite divisiones o aumente el ancho."
+    },
+    "intermedia": {
+     "talla": "675 × 870 × 575",
+     "rechaza": "Horno eléctrico de empotrar, 60 (Teka): no cabe en el espacio 2. Necesita 560 de ancho por dentro y 595 de alto; hay 298 × 732."
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 9,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "MI08",
+   "suNombre": "Bajo placa",
+   "pagina": 10,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Bajo de estufa",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 900 × 560",
+     "piezas": 7,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 720 × 450",
+     "rechaza": "La estufa no cabe de fondo: el recorte es de 472 mm. Aumente el fondo del mueble o escoja otro equipo."
+    },
+    "intermedia": {
+     "talla": "675 × 870 × 575",
+     "piezas": 7,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 7,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "EL06",
+   "suNombre": "Estufa de piso",
+   "pagina": 10,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "reserva",
+   "nombre": "Estufa de piso"
+  },
+  {
+   "codigo": "MI09",
+   "suNombre": "Canecas",
+   "pagina": 11,
+   "grupo": "Cocina",
+   "marcas": [
+    "Ficha pendiente"
+   ],
+   "clase": "receta",
+   "nombre": "Bajo de canecas",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "450 × 900 × 560",
+     "piezas": 11,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 720 × 450",
+     "piezas": 11,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "675 × 870 × 575",
+     "piezas": 11,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 11,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "MI10",
+   "suNombre": "Botellero",
+   "pagina": 11,
+   "grupo": "Cocina",
+   "marcas": [
+    "Ficha pendiente"
+   ],
+   "clase": "receta",
+   "nombre": "Botellero",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "200 × 900 × 560",
+     "piezas": 11,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 720 × 450",
+     "piezas": 11,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "675 × 870 × 575",
+     "piezas": 11,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 11,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "MI11",
+   "suNombre": "Bandejero",
+   "pagina": 12,
+   "grupo": "Cocina",
+   "marcas": [
+    "Ficha pendiente"
+   ],
+   "clase": "receta",
+   "nombre": "Bandejero",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "200 × 900 × 560",
+     "piezas": 11,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 720 × 450",
+     "piezas": 11,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "675 × 870 × 575",
+     "piezas": 11,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 11,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "MI12",
+   "suNombre": "Bajo abierto",
+   "pagina": 12,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Bajo abierto",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 900 × 560",
+     "piezas": 7,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 720 × 450",
+     "piezas": 7,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "675 × 870 × 575",
+     "piezas": 7,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 7,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 1164 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "MI17",
+   "suNombre": "Bajo de servicio",
+   "pagina": 13,
+   "grupo": "Cocina",
+   "marcas": [
+    "Ficha pendiente"
+   ],
+   "clase": "receta",
+   "nombre": "Bajo de servicio",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 900 × 560",
+     "piezas": 7,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 720 × 450",
+     "rechaza": "Las puertas quedarían de 71 × 548 mm: son muy pequeñas."
+    },
+    "intermedia": {
+     "talla": "675 × 870 × 575",
+     "piezas": 7,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 7,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "E01",
+   "suNombre": "Esquina en L",
+   "pagina": 13,
+   "grupo": "Cocina",
+   "marcas": [
+    "Solo en esquina",
+    "No sale en la pantalla"
+   ],
+   "clase": "pendiente",
+   "falta": "La biblioteca dice «puerta plegable pendiente» y no da medidas de los dos brazos."
+  },
+  {
+   "codigo": "E04",
+   "suNombre": "Esquina diagonal 45°",
+   "pagina": 14,
+   "grupo": "Cocina",
+   "marcas": [
+    "Solo en esquina"
+   ],
+   "clase": "pendiente",
+   "falta": "La lista de piezas no trae la puerta a 45° ni las medidas de los dos brazos."
+  },
+  {
+   "codigo": "E02",
+   "suNombre": "Esquina cerrada (tapón)",
+   "pagina": 14,
+   "grupo": "Cocina",
+   "marcas": [
+    "Solo en esquina"
+   ],
+   "clase": "receta",
+   "nombre": "Esquina cerrada",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "580 × 900 × 560",
+     "piezas": 1,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "300 × 720 × 450",
+     "piezas": 1,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "550 × 870 × 575",
+     "piezas": 1,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "800 × 1020 × 700",
+     "piezas": 1,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "E03",
+   "suNombre": "Esquina ciega",
+   "pagina": 15,
+   "grupo": "Cocina",
+   "marcas": [
+    "Solo en esquina"
+   ],
+   "clase": "receta",
+   "nombre": "Esquina ciega",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "1050 × 900 × 560",
+     "piezas": 8,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "800 × 720 × 450",
+     "piezas": 8,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "950 × 870 × 575",
+     "piezas": 8,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1100 × 1020 × 700",
+     "piezas": 8,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "TR150",
+   "suNombre": "Terminal 150",
+   "pagina": 15,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Terminal de 15",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "150 × 900 × 560",
+     "piezas": 7,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 720 × 450",
+     "piezas": 7,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "150 × 870 × 575",
+     "piezas": 7,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "150 × 1020 × 700",
+     "piezas": 7,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "TR01",
+   "suNombre": "Terminal abierto",
+   "pagina": 16,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Terminal abierto",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "200 × 900 × 560",
+     "piezas": 7,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 720 × 450",
+     "piezas": 7,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "675 × 870 × 575",
+     "piezas": 7,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 7,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 1164 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "TR14",
+   "suNombre": "Barra desayunador",
+   "pagina": 16,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Barra desayunador",
+   "estaba": false,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "900 × 900 × 450",
+     "piezas": 1,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "400 × 720 × 450",
+     "piezas": 1,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "1400 × 870 × 575",
+     "piezas": 1,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "2400 × 1020 × 700",
+     "piezas": 1,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "TR12",
+   "suNombre": "Panel de listones",
+   "pagina": 16,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Panel de listones",
+   "estaba": false,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 880 × 36",
+     "piezas": 16,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "100 × 700 × 36",
+     "piezas": 3,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "1250 × 850 × 36",
+     "piezas": 32,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "2400 × 1000 × 36",
+     "piezas": 61,
+     "herrajes": 0,
+     "fuera": 1,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "TR13",
+   "suNombre": "Cabecera de repisas curvas",
+   "pagina": 17,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Cabecera de repisas curvas",
+   "estaba": false,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "318 × 900 × 560",
+     "piezas": 8,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "200 × 720 × 450",
+     "piezas": 8,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "325 × 870 × 575",
+     "piezas": 8,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "450 × 1020 × 700",
+     "piezas": 8,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "TR05",
+   "suNombre": "Panel lateral bajo",
+   "pagina": 17,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Panel lateral",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "18 × 900 × 560",
+     "piezas": 1,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "18 × 720 × 450",
+     "piezas": 1,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "18 × 870 × 575",
+     "piezas": 1,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "18 × 1020 × 700",
+     "piezas": 1,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "TR07",
+   "suNombre": "Relleno contra pared",
+   "pagina": 17,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Relleno contra pared",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "50 × 900 × 560",
+     "piezas": 3,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "30 × 720 × 450",
+     "piezas": 3,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "65 × 870 × 575",
+     "piezas": 3,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "100 × 1020 × 700",
+     "piezas": 3,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "MS01",
+   "suNombre": "Alto 1 puerta",
+   "pagina": 18,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Alto de una puerta",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "400 × 700 × 320",
+     "piezas": 10,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 300 × 250",
+     "piezas": 9,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "675 × 700 × 435",
+     "piezas": 10,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "La puerta mide 671 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    },
+    "maxima": {
+     "talla": "1200 × 1100 × 620",
+     "piezas": 10,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 1164 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+      "La puerta mide 1196 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "MS02",
+   "suNombre": "Alto 2 puertas",
+   "pagina": 18,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Módulo aéreo",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 700 × 320",
+     "piezas": 11,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 300 × 250",
+     "rechaza": "Las puertas quedarían de 71 × 310 mm: son muy pequeñas."
+    },
+    "intermedia": {
+     "talla": "675 × 700 × 435",
+     "piezas": 11,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1100 × 620",
+     "piezas": 11,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 1164 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "MS03",
+   "suNombre": "Alto 3 puertas",
+   "pagina": 19,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Alto de tres puertas",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "900 × 700 × 320",
+     "piezas": 14,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 300 × 250",
+     "rechaza": "Los 2 espacios no caben: por dentro hay 96 mm y alguno queda de menos de 100. Quite divisiones o aumente el ancho."
+    },
+    "intermedia": {
+     "talla": "675 × 700 × 435",
+     "piezas": 14,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Las puertas en el espacio 1 de 164,8 mm son muy angostas."
+     ]
+    },
+    "maxima": {
+     "talla": "1200 × 1100 × 620",
+     "piezas": 14,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "MS05",
+   "suNombre": "Alto con entrepaños",
+   "pagina": 19,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Alto con dos entrepaños",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 700 × 320",
+     "piezas": 12,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 300 × 250",
+     "rechaza": "Las puertas quedarían de 71 × 310 mm: son muy pequeñas."
+    },
+    "intermedia": {
+     "talla": "675 × 700 × 435",
+     "piezas": 12,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1100 × 620",
+     "piezas": 12,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 1164 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "MS04",
+   "suNombre": "Alto abierto",
+   "pagina": 20,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Alto abierto",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 700 × 320",
+     "piezas": 9,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 300 × 250",
+     "piezas": 8,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "675 × 700 × 435",
+     "piezas": 9,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1100 × 620",
+     "piezas": 9,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 1164 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "MS12",
+   "suNombre": "Escurridor abierto",
+   "pagina": 20,
+   "grupo": "Cocina",
+   "marcas": [
+    "Ficha pendiente"
+   ],
+   "clase": "receta",
+   "nombre": "Escurridor abierto",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 700 × 320",
+     "piezas": 8,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 300 × 250",
+     "piezas": 7,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "675 × 700 × 435",
+     "piezas": 8,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1100 × 620",
+     "piezas": 8,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "MS06",
+   "suNombre": "Elevable de una pieza",
+   "pagina": 21,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Puerta que sube",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 720 × 320",
+     "piezas": 10,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Ningún elevable conocido sirve para una puerta de 730 × 596 mm. Cambie el alto o busque el herraje antes de cortar."
+     ]
+    },
+    "minima": {
+     "talla": "150 × 300 × 250",
+     "piezas": 9,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "675 × 700 × 435",
+     "piezas": 10,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1100 × 620",
+     "piezas": 10,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 1164 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "MS07",
+   "suNombre": "Elevable plegable",
+   "pagina": 21,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Puerta plegable que sube",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "700 × 720 × 320",
+     "piezas": 11,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 300 × 250",
+     "piezas": 10,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Ningún elevable conocido sirve para una puerta de 310 × 146 mm. Cambie el alto o busque el herraje antes de cortar."
+     ]
+    },
+    "intermedia": {
+     "talla": "675 × 700 × 435",
+     "piezas": 11,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1100 × 620",
+     "piezas": 11,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 1164 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+      "Ningún elevable conocido sirve para una puerta de 1110 × 1196 mm. Cambie el alto o busque el herraje antes de cortar."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "MS08",
+   "suNombre": "Elevable paralelo",
+   "pagina": 22,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Puerta que sube derecha",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 450 × 320",
+     "piezas": 9,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 300 × 250",
+     "piezas": 8,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "675 × 700 × 435",
+     "piezas": 9,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Ningún elevable conocido sirve para una puerta de 710 × 671 mm. Cambie el alto o busque el herraje antes de cortar."
+     ]
+    },
+    "maxima": {
+     "talla": "1200 × 1100 × 620",
+     "piezas": 9,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Ningún elevable conocido sirve para una puerta de 1110 × 1196 mm. Cambie el alto o busque el herraje antes de cortar."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "ME01",
+   "suNombre": "Estación pequeños equipos",
+   "pagina": 22,
+   "grupo": "Cocina",
+   "marcas": [
+    "Ficha pendiente"
+   ],
+   "clase": "receta",
+   "nombre": "Alto para cafetera",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 720 × 350",
+     "piezas": 9,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 300 × 250",
+     "piezas": 8,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "675 × 700 × 435",
+     "piezas": 9,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1100 × 620",
+     "piezas": 9,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "MS10",
+   "suNombre": "Alto para campana",
+   "pagina": 23,
+   "grupo": "Cocina",
+   "marcas": [
+    "Ficha pendiente"
+   ],
+   "clase": "receta",
+   "nombre": "Alto sobre campana",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 500 × 320",
+     "piezas": 8,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 300 × 250",
+     "piezas": 7,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "675 × 700 × 435",
+     "piezas": 8,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1100 × 620",
+     "piezas": 8,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "MS13",
+   "suNombre": "Alto sobre nevera",
+   "pagina": 23,
+   "grupo": "Cocina",
+   "marcas": [
+    "Ficha pendiente"
+   ],
+   "clase": "receta",
+   "nombre": "Alto sobre nevera",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 400 × 600",
+     "piezas": 10,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 300 × 250",
+     "rechaza": "Las puertas quedarían de 71 × 310 mm: son muy pequeñas."
+    },
+    "intermedia": {
+     "talla": "675 × 700 × 435",
+     "piezas": 10,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1100 × 620",
+     "piezas": 10,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "MS11",
+   "suNombre": "Alto platero",
+   "pagina": 24,
+   "grupo": "Cocina",
+   "marcas": [
+    "Ficha pendiente"
+   ],
+   "clase": "receta",
+   "nombre": "Alto platero",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "700 × 700 × 320",
+     "piezas": 10,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 300 × 250",
+     "rechaza": "Las puertas quedarían de 71 × 310 mm: son muy pequeñas."
+    },
+    "intermedia": {
+     "talla": "675 × 700 × 435",
+     "piezas": 10,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1100 × 620",
+     "piezas": 10,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "TR08",
+   "suNombre": "Terminal superior 150",
+   "pagina": 24,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Terminal alto de 15",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "150 × 700 × 320",
+     "piezas": 10,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 300 × 250",
+     "piezas": 9,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "150 × 700 × 435",
+     "piezas": 10,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "150 × 1100 × 620",
+     "piezas": 10,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "TR05",
+   "suNombre": "Panel lateral alto",
+   "pagina": 25,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Panel lateral alto",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "18 × 700 × 320",
+     "piezas": 1,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "18 × 300 × 250",
+     "piezas": 1,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "18 × 700 × 435",
+     "piezas": 1,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "18 × 1100 × 620",
+     "piezas": 1,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "TR07",
+   "suNombre": "Relleno alto",
+   "pagina": 25,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Relleno alto",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "50 × 700 × 320",
+     "piezas": 2,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "30 × 300 × 250",
+     "piezas": 2,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "65 × 700 × 435",
+     "piezas": 2,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "100 × 1100 × 620",
+     "piezas": 2,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "E02",
+   "suNombre": "Esquina alta cerrada",
+   "pagina": 25,
+   "grupo": "Cocina",
+   "marcas": [
+    "Solo en esquina"
+   ],
+   "clase": "receta",
+   "nombre": "Esquina alta cerrada",
+   "estaba": false,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "320 × 700 × 320",
+     "piezas": 1,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "200 × 300 × 250",
+     "piezas": 1,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "350 × 700 × 435",
+     "piezas": 1,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "500 × 1100 × 620",
+     "piezas": 1,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "E03",
+   "suNombre": "Esquina alta ciega",
+   "pagina": 26,
+   "grupo": "Cocina",
+   "marcas": [
+    "Solo en esquina"
+   ],
+   "clase": "receta",
+   "nombre": "Esquina ciega alta",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 700 × 320",
+     "piezas": 11,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "600 × 300 × 250",
+     "piezas": 10,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "800 × 700 × 435",
+     "piezas": 11,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1000 × 1100 × 620",
+     "piezas": 11,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "TL01",
+   "suNombre": "Torre despensa",
+   "pagina": 26,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Torre",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 2200 × 580",
+     "piezas": 18,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "400 × 1600 × 450",
+     "piezas": 18,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Las puertas de este mueble, nivel 1 de 196 mm son muy angostas.",
+      "Entre dos entrepaños de este mueble, nivel 2 quedan solo 49 mm.",
+      "Las puertas de este mueble, nivel 2 de 196 mm son muy angostas."
+     ]
+    },
+    "intermedia": {
+     "talla": "700 × 2050 × 550",
+     "piezas": 18,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1000 × 2500 × 650",
+     "piezas": 18,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños de este mueble, nivel 1 tienen 964 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+      "Los entrepaños de este mueble, nivel 2 tienen 964 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "TL06",
+   "suNombre": "Torre de limpieza",
+   "pagina": 27,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Torre de limpieza",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "500 × 2200 × 580",
+     "piezas": 12,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "400 × 1600 × 450",
+     "rechaza": "Los entrepaños se montan entre ellos o se salen: el espacio tiene 1464 mm de alto. Corrija las alturas o use «repartir parejo»."
+    },
+    "intermedia": {
+     "talla": "700 × 2050 × 550",
+     "piezas": 12,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "La puerta mide 696 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    },
+    "maxima": {
+     "talla": "1000 × 2500 × 650",
+     "piezas": 12,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 964 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+      "La puerta mide 996 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "TL02",
+   "suNombre": "Torre horno",
+   "pagina": 28,
+   "grupo": "Cocina",
+   "marcas": [
+    "Ficha pendiente"
+   ],
+   "clase": "receta",
+   "nombre": "Torre de horno",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 2200 × 580",
+     "piezas": 26,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "400 × 1600 × 450",
+     "rechaza": "Horno eléctrico de empotrar, 60 (Teka): no cabe de este mueble, nivel 2. Necesita 560 de ancho por dentro y 595 de alto; hay 364 × 620."
+    },
+    "intermedia": {
+     "talla": "700 × 2050 × 550",
+     "piezas": 27,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Horno eléctrico de empotrar, 60 (Teka): pide 548 mm de fondo y hay 526. Quite el trasero o aumente el fondo."
+     ]
+    },
+    "maxima": {
+     "talla": "1000 × 2500 × 650",
+     "piezas": 27,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones de este mueble, nivel 1 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+      "Los entrepaños de este mueble, nivel 3 tienen 964 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "TL03",
+   "suNombre": "Torre horno + microondas",
+   "pagina": 29,
+   "grupo": "Cocina",
+   "marcas": [
+    "Ficha pendiente"
+   ],
+   "clase": "receta",
+   "nombre": "Torre de horno y microondas",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 2200 × 580",
+     "piezas": 25,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "400 × 1600 × 450",
+     "rechaza": "Los 4 niveles no caben: por dentro hay 1464 mm de alto y alguno queda de menos de 60. Baje el alto de alguno o quite uno."
+    },
+    "intermedia": {
+     "talla": "700 × 2050 × 550",
+     "piezas": 27,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Horno eléctrico de empotrar, 60 (Teka): pide 548 mm de fondo y hay 526. Quite el trasero o aumente el fondo.",
+      "La puerta de este mueble, nivel 4 mide 696 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    },
+    "maxima": {
+     "talla": "1000 × 2500 × 650",
+     "piezas": 27,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones de este mueble, nivel 1 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+      "La puerta de este mueble, nivel 4 mide 996 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "TL04",
+   "suNombre": "Torre nevera",
+   "pagina": 29,
+   "grupo": "Cocina",
+   "marcas": [
+    "Ficha pendiente"
+   ],
+   "clase": "reserva",
+   "nombre": "Nevera"
+  },
+  {
+   "codigo": "TL05",
+   "suNombre": "Nevera + almacenamiento",
+   "pagina": 30,
+   "grupo": "Cocina",
+   "marcas": [
+    "Ficha pendiente"
+   ],
+   "clase": "receta",
+   "nombre": "Torre de nevera con alacena",
+   "estaba": false,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "900 × 2200 × 600",
+     "piezas": 11,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "400 × 1600 × 450",
+     "rechaza": "Los 2 niveles no caben: por dentro hay 1464 mm de alto y alguno queda de menos de 60. Baje el alto de alguno o quite uno."
+    },
+    "intermedia": {
+     "talla": "700 × 2050 × 550",
+     "piezas": 11,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1000 × 2500 × 650",
+     "piezas": 11,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "TL08",
+   "suNombre": "Torre pequeños equipos",
+   "pagina": 31,
+   "grupo": "Cocina",
+   "marcas": [
+    "Ficha pendiente"
+   ],
+   "clase": "receta",
+   "nombre": "Torre de pequeños equipos",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 2200 × 580",
+     "piezas": 26,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "400 × 1600 × 450",
+     "piezas": 26,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Las puertas de este mueble, nivel 3 de 196 mm son muy angostas."
+     ]
+    },
+    "intermedia": {
+     "talla": "700 × 2050 × 550",
+     "piezas": 26,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1000 × 2500 × 650",
+     "piezas": 26,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones de este mueble, nivel 1 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+      "Los entrepaños de este mueble, nivel 3 tienen 964 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "TR06",
+   "suNombre": "Panel lateral piso a techo",
+   "pagina": 31,
+   "grupo": "Cocina",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Panel de piso a techo",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "18 × 2100 × 580",
+     "piezas": 1,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "18 × 1600 × 450",
+     "piezas": 1,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "18 × 2050 × 550",
+     "piezas": 1,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "18 × 2500 × 650",
+     "piezas": 1,
+     "herrajes": 0,
+     "fuera": 1,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "TR07",
+   "suNombre": "Relleno de torre",
+   "pagina": 32,
+   "grupo": "Cocina",
+   "marcas": [
+    "No sale en la pantalla"
+   ],
+   "clase": "receta",
+   "nombre": "Relleno de torre",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "50 × 2100 × 580",
+     "piezas": 3,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "30 × 1600 × 450",
+     "piezas": 3,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "65 × 2050 × 550",
+     "piezas": 3,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "100 × 2500 × 650",
+     "piezas": 3,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "CL01",
+   "suNombre": "Colgador largo",
+   "pagina": 33,
+   "grupo": "Closets",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Colgador largo",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 2400 × 600",
+     "piezas": 10,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "400 × 2000 × 300",
+     "piezas": 10,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Las puertas del maletero de 196 mm son muy angostas.",
+      "Por dentro hay 282 mm de fondo: una percha necesita 500.",
+      "Las puertas de 196 mm son muy angostas."
+     ]
+    },
+    "intermedia": {
+     "talla": "950 × 2400 × 500",
+     "piezas": 10,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Por dentro hay 482 mm de fondo: una percha necesita 500."
+     ]
+    },
+    "maxima": {
+     "talla": "1500 × 2800 × 700",
+     "piezas": 10,
+     "herrajes": 4,
+     "fuera": 3,
+     "fallas": [],
+     "avisos": [
+      "La puerta del maletero mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "La puerta mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "CL02",
+   "suNombre": "Doble colgador",
+   "pagina": 33,
+   "grupo": "Closets",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Doble colgador",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 2400 × 600",
+     "piezas": 10,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "400 × 2000 × 300",
+     "piezas": 10,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Las puertas del maletero de 196 mm son muy angostas.",
+      "Bajo el tubo quedan 777,5 mm: la ropa colgada necesita al menos 900.",
+      "Por dentro hay 282 mm de fondo: una percha necesita 500.",
+      "Las puertas de 196 mm son muy angostas."
+     ]
+    },
+    "intermedia": {
+     "talla": "950 × 2400 × 500",
+     "piezas": 10,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Por dentro hay 482 mm de fondo: una percha necesita 500."
+     ]
+    },
+    "maxima": {
+     "talla": "1500 × 2800 × 700",
+     "piezas": 10,
+     "herrajes": 4,
+     "fuera": 3,
+     "fallas": [],
+     "avisos": [
+      "La puerta del maletero mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "La puerta mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "CL03",
+   "suNombre": "Colgador + entrepaños abajo",
+   "pagina": 34,
+   "grupo": "Closets",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Colgador y entrepaños abajo",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 2400 × 600",
+     "piezas": 12,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "400 × 2000 × 300",
+     "piezas": 12,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Las puertas del maletero de 196 mm son muy angostas.",
+      "Por dentro hay 282 mm de fondo: una percha necesita 500.",
+      "Las puertas de 196 mm son muy angostas."
+     ]
+    },
+    "intermedia": {
+     "talla": "950 × 2400 × 500",
+     "piezas": 12,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 914 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+      "Por dentro hay 482 mm de fondo: una percha necesita 500."
+     ]
+    },
+    "maxima": {
+     "talla": "1500 × 2800 × 700",
+     "piezas": 12,
+     "herrajes": 5,
+     "fuera": 3,
+     "fallas": [],
+     "avisos": [
+      "La puerta del maletero mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "Los entrepaños tienen 1464 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+      "La puerta mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "CL05",
+   "suNombre": "Colgador + zapatera",
+   "pagina": 34,
+   "grupo": "Closets",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Colgador y zapatera",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 2400 × 600",
+     "piezas": 11,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "400 × 2000 × 300",
+     "piezas": 11,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Las puertas del maletero de 196 mm son muy angostas.",
+      "Por dentro hay 282 mm de fondo: una percha necesita 500.",
+      "Las puertas de este mueble, nivel 2 de 196 mm son muy angostas."
+     ]
+    },
+    "intermedia": {
+     "talla": "950 × 2400 × 500",
+     "piezas": 11,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Por dentro hay 482 mm de fondo: una percha necesita 500."
+     ]
+    },
+    "maxima": {
+     "talla": "1500 × 2800 × 700",
+     "piezas": 11,
+     "herrajes": 4,
+     "fuera": 3,
+     "fallas": [],
+     "avisos": [
+      "La puerta del maletero mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "La puerta de este mueble, nivel 2 mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "CL07",
+   "suNombre": "Zapatera + gavetas + colgador",
+   "pagina": 35,
+   "grupo": "Closets",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Zapatera, cajones y colgador",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 2400 × 600",
+     "piezas": 31,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "400 × 2000 × 300",
+     "rechaza": "No cabe un riel de cajón de este mueble, nivel 2: el más corto es de 250 mm y quedan 157. Aumente el fondo del mueble."
+    },
+    "intermedia": {
+     "talla": "950 × 2400 × 500",
+     "piezas": 31,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones de este mueble, nivel 2 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+      "Los entrepaños de este mueble, nivel 3 tienen 914 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+      "Por dentro hay 482 mm de fondo: una percha necesita 500."
+     ]
+    },
+    "maxima": {
+     "talla": "1500 × 2800 × 700",
+     "piezas": 31,
+     "herrajes": 6,
+     "fuera": 3,
+     "fallas": [],
+     "avisos": [
+      "La puerta del maletero mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "Los cajones de este mueble, nivel 2 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+      "Los entrepaños de este mueble, nivel 3 tienen 1464 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+      "La puerta de este mueble, nivel 3 mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "CL04",
+   "suNombre": "Colgador + gavetas",
+   "pagina": 36,
+   "grupo": "Closets",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Colgador y cajones adentro",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 2400 × 600",
+     "piezas": 35,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "400 × 2000 × 300",
+     "rechaza": "No cabe un riel de cajón de este mueble, nivel 1: el más corto es de 250 mm y quedan 157. Aumente el fondo del mueble."
+    },
+    "intermedia": {
+     "talla": "950 × 2400 × 500",
+     "piezas": 35,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones de este mueble, nivel 1 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+      "Por dentro hay 482 mm de fondo: una percha necesita 500."
+     ]
+    },
+    "maxima": {
+     "talla": "1500 × 2800 × 700",
+     "piezas": 35,
+     "herrajes": 5,
+     "fuera": 3,
+     "fallas": [],
+     "avisos": [
+      "La puerta del maletero mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "Los cajones de este mueble, nivel 1 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+      "La puerta de este mueble, nivel 2 mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "CL10",
+   "suNombre": "Gavetas + entrepaños",
+   "pagina": 37,
+   "grupo": "Closets",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Cajones y entrepaños",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 2400 × 600",
+     "piezas": 44,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "400 × 2000 × 300",
+     "rechaza": "No cabe un riel de cajón de este mueble, nivel 1: el más corto es de 250 mm y quedan 157. Aumente el fondo del mueble."
+    },
+    "intermedia": {
+     "talla": "950 × 2400 × 500",
+     "piezas": 44,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones de este mueble, nivel 1 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+      "Los entrepaños de este mueble, nivel 2 tienen 914 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    },
+    "maxima": {
+     "talla": "1500 × 2800 × 700",
+     "piezas": 44,
+     "herrajes": 4,
+     "fuera": 3,
+     "fallas": [],
+     "avisos": [
+      "La puerta del maletero mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "Los cajones de este mueble, nivel 1 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+      "Los entrepaños de este mueble, nivel 2 tienen 1464 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+      "La puerta de este mueble, nivel 2 mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "CL06",
+   "suNombre": "Gavetas por fuera + colgador",
+   "pagina": 38,
+   "grupo": "Closets",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Cajones por fuera y colgador",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 2400 × 600",
+     "piezas": 29,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "400 × 2000 × 300",
+     "rechaza": "No cabe un riel de cajón de este mueble, nivel 1: el más corto es de 250 mm y quedan 237. Aumente el fondo del mueble."
+    },
+    "intermedia": {
+     "talla": "950 × 2400 × 500",
+     "piezas": 29,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones de este mueble, nivel 1 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+      "Por dentro hay 482 mm de fondo: una percha necesita 500."
+     ]
+    },
+    "maxima": {
+     "talla": "1500 × 2800 × 700",
+     "piezas": 29,
+     "herrajes": 5,
+     "fuera": 3,
+     "fallas": [],
+     "avisos": [
+      "La puerta del maletero mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "Los cajones de este mueble, nivel 1 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+      "La puerta de este mueble, nivel 2 mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "CL10",
+   "suNombre": "Gavetas + entrepaños — Banco de gavetas abierto (vestidor)",
+   "pagina": 38,
+   "grupo": "Closets",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Vestidor abierto",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 2400 × 600",
+     "piezas": 31,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "400 × 2000 × 300",
+     "rechaza": "No cabe un riel de cajón de este mueble, nivel 1: el más corto es de 250 mm y quedan 237. Aumente el fondo del mueble."
+    },
+    "intermedia": {
+     "talla": "950 × 2400 × 500",
+     "piezas": 31,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones de este mueble, nivel 1 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+      "Los entrepaños de este mueble, nivel 2 tienen 914 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    },
+    "maxima": {
+     "talla": "1500 × 2800 × 700",
+     "piezas": 31,
+     "herrajes": 4,
+     "fuera": 3,
+     "fallas": [],
+     "avisos": [
+      "La puerta del maletero mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "Los cajones de este mueble, nivel 1 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+      "Los entrepaños de este mueble, nivel 2 tienen 1464 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "CL09",
+   "suNombre": "Entrepaños",
+   "pagina": 39,
+   "grupo": "Closets",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Clóset de entrepaños",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 2400 × 600",
+     "piezas": 15,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "400 × 2000 × 300",
+     "piezas": 15,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Las puertas del maletero de 196 mm son muy angostas.",
+      "Las puertas de 196 mm son muy angostas."
+     ]
+    },
+    "intermedia": {
+     "talla": "950 × 2400 × 500",
+     "piezas": 15,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 914 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    },
+    "maxima": {
+     "talla": "1500 × 2800 × 700",
+     "piezas": 15,
+     "herrajes": 3,
+     "fuera": 3,
+     "fallas": [],
+     "avisos": [
+      "La puerta del maletero mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "Los entrepaños tienen 1464 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+      "La puerta mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "CL15",
+   "suNombre": "Zapatero",
+   "pagina": 39,
+   "grupo": "Closets",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Zapatero",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 2400 × 600",
+     "piezas": 18,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "400 × 2000 × 300",
+     "piezas": 18,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Las puertas del maletero de 196 mm son muy angostas.",
+      "Las puertas de 196 mm son muy angostas."
+     ]
+    },
+    "intermedia": {
+     "talla": "950 × 2400 × 500",
+     "piezas": 18,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 914 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    },
+    "maxima": {
+     "talla": "1500 × 2800 × 700",
+     "piezas": 18,
+     "herrajes": 3,
+     "fuera": 3,
+     "fallas": [],
+     "avisos": [
+      "La puerta del maletero mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "Los entrepaños tienen 1464 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+      "La puerta mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "CL08",
+   "suNombre": "Colgador | entrepaños",
+   "pagina": 40,
+   "grupo": "Closets",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Colgador y entrepaños",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 2400 × 600",
+     "piezas": 16,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "800 × 2000 × 300",
+     "piezas": 16,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Por dentro hay 282 mm de fondo: una percha necesita 500."
+     ]
+    },
+    "intermedia": {
+     "talla": "1150 × 2400 × 500",
+     "piezas": 16,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Por dentro hay 482 mm de fondo: una percha necesita 500."
+     ]
+    },
+    "maxima": {
+     "talla": "1500 × 2800 × 700",
+     "piezas": 16,
+     "herrajes": 5,
+     "fuera": 3,
+     "fallas": [],
+     "avisos": [
+      "La puerta del maletero mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "La puerta en el espacio 1 mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "La puerta en el espacio 2 mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "CL08",
+   "suNombre": "Gavetas | colgador",
+   "pagina": 40,
+   "grupo": "Closets",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Cajones y colgador",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 2400 × 600",
+     "piezas": 45,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "800 × 2000 × 300",
+     "rechaza": "No cabe un riel de cajón en el espacio 1, nivel 1: el más corto es de 250 mm y quedan 157. Aumente el fondo del mueble."
+    },
+    "intermedia": {
+     "talla": "1150 × 2400 × 500",
+     "piezas": 45,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Por dentro hay 482 mm de fondo: una percha necesita 500."
+     ]
+    },
+    "maxima": {
+     "talla": "1500 × 2800 × 700",
+     "piezas": 45,
+     "herrajes": 6,
+     "fuera": 3,
+     "fallas": [],
+     "avisos": [
+      "La puerta del maletero mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "La puerta en el espacio 1, nivel 2 mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "La puerta en el espacio 2 mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "CL08",
+   "suNombre": "Doble colgador | largo",
+   "pagina": 41,
+   "grupo": "Closets",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Doble colgador y largo",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 2400 × 600",
+     "piezas": 11,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "800 × 2000 × 300",
+     "piezas": 11,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Bajo el tubo en el espacio 1 quedan 777,5 mm: la ropa colgada necesita al menos 900.",
+      "Por dentro hay 282 mm de fondo: una percha necesita 500.",
+      "Por dentro hay 282 mm de fondo: una percha necesita 500."
+     ]
+    },
+    "intermedia": {
+     "talla": "1150 × 2400 × 500",
+     "piezas": 11,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Por dentro hay 482 mm de fondo: una percha necesita 500.",
+      "Por dentro hay 482 mm de fondo: una percha necesita 500."
+     ]
+    },
+    "maxima": {
+     "talla": "1500 × 2800 × 700",
+     "piezas": 11,
+     "herrajes": 4,
+     "fuera": 3,
+     "fallas": [],
+     "avisos": [
+      "La puerta del maletero mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "La puerta en el espacio 1 mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "La puerta en el espacio 2 mide 746 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "CL23",
+   "suNombre": "Esquina en L",
+   "pagina": 41,
+   "grupo": "Closets",
+   "marcas": [],
+   "clase": "pendiente",
+   "falta": "La biblioteca da una sola medida (100 × 100 × 240, con un módulo de 60 a cada lado), sin fórmulas, y dice «pendiente: barra en L y entrepaño en L»."
+  },
+  {
+   "codigo": "HB03",
+   "suNombre": "3 gavetas",
+   "pagina": 42,
+   "grupo": "Alcoba",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Mesa de noche de 3 cajones",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "500 × 600 × 400",
+     "piezas": 23,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "300 × 200 × 250",
+     "rechaza": "No cabe un riel de cajón: el más corto es de 250 mm y quedan 187. Aumente el fondo del mueble."
+    },
+    "intermedia": {
+     "talla": "500 × 475 × 375",
+     "piezas": 23,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "700 × 750 × 500",
+     "piezas": 23,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "HB02",
+   "suNombre": "2 gavetas",
+   "pagina": 42,
+   "grupo": "Alcoba",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Mesa de noche de 2 cajones",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "500 × 600 × 400",
+     "piezas": 17,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "300 × 200 × 250",
+     "rechaza": "No cabe un riel de cajón: el más corto es de 250 mm y quedan 187. Aumente el fondo del mueble."
+    },
+    "intermedia": {
+     "talla": "500 × 475 × 375",
+     "piezas": 17,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "700 × 750 × 500",
+     "piezas": 17,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "HB06",
+   "suNombre": "6 gavetas en 2 columnas",
+   "pagina": 43,
+   "grupo": "Alcoba",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Cómoda de 6 cajones",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "1200 × 850 × 480",
+     "piezas": 42,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "800 × 600 × 300",
+     "rechaza": "No cabe un riel de cajón en el espacio 1: el más corto es de 250 mm y quedan 237. Aumente el fondo del mueble."
+    },
+    "intermedia": {
+     "talla": "1300 × 900 × 450",
+     "piezas": 42,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1800 × 1200 × 600",
+     "piezas": 42,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones en el espacio 1 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+      "Los cajones en el espacio 2 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "HB07",
+   "suNombre": "3 gavetas en columna",
+   "pagina": 43,
+   "grupo": "Alcoba",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Cómoda de 3 cajones",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "1200 × 850 × 480",
+     "piezas": 23,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    },
+    "minima": {
+     "talla": "300 × 600 × 300",
+     "rechaza": "No cabe un riel de cajón: el más corto es de 250 mm y quedan 237. Aumente el fondo del mueble."
+    },
+    "intermedia": {
+     "talla": "1050 × 900 × 450",
+     "piezas": 23,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    },
+    "maxima": {
+     "talla": "1800 × 1200 × 600",
+     "piezas": 23,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "HB04",
+   "suNombre": "Gaveta + nicho abierto",
+   "pagina": 44,
+   "grupo": "Alcoba",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Mesa de noche con nicho",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "500 × 600 × 400",
+     "piezas": 12,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "300 × 200 × 250",
+     "rechaza": "Los 2 niveles no caben: por dentro hay 164 mm de alto y alguno queda de menos de 60. Baje el alto de alguno o quite uno."
+    },
+    "intermedia": {
+     "talla": "500 × 475 × 375",
+     "piezas": 12,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "700 × 750 × 500",
+     "piezas": 12,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "HB01",
+   "suNombre": "Gaveta + puerta",
+   "pagina": 44,
+   "grupo": "Alcoba",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Mesa de noche con puerta",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "500 × 600 × 400",
+     "piezas": 14,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "300 × 200 × 250",
+     "rechaza": "Los 2 niveles no caben: por dentro hay 164 mm de alto y alguno queda de menos de 60. Baje el alto de alguno o quite uno."
+    },
+    "intermedia": {
+     "talla": "500 × 475 × 375",
+     "piezas": 14,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "700 × 750 × 500",
+     "piezas": 14,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "La puerta de este mueble, nivel 1 mide 696 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "HB08",
+   "suNombre": "Gavetas | puerta",
+   "pagina": 45,
+   "grupo": "Alcoba",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Cómoda con cajones y puerta",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "1200 × 850 × 480",
+     "piezas": 26,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "800 × 600 × 300",
+     "rechaza": "No cabe un riel de cajón en el espacio 1: el más corto es de 250 mm y quedan 237. Aumente el fondo del mueble."
+    },
+    "intermedia": {
+     "talla": "1300 × 900 × 450",
+     "piezas": 26,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "La puerta en el espacio 2 mide 646 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    },
+    "maxima": {
+     "talla": "1800 × 1200 × 600",
+     "piezas": 26,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones en el espacio 1 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+      "La puerta en el espacio 2 mide 896 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "HB05",
+   "suNombre": "Abierta con entrepaño",
+   "pagina": 45,
+   "grupo": "Alcoba",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Mesa de noche abierta",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "500 × 600 × 400",
+     "piezas": 6,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "300 × 200 × 250",
+     "piezas": 6,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Entre dos entrepaños quedan solo 73 mm."
+     ]
+    },
+    "intermedia": {
+     "talla": "500 × 475 × 375",
+     "piezas": 6,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "700 × 750 × 500",
+     "piezas": 6,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "HB09",
+   "suNombre": "Cama con gaveta por cada lado",
+   "pagina": 46,
+   "grupo": "Alcoba",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Cama con cajón",
+   "estaba": false,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "970 × 350 × 1460",
+     "piezas": 11,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    },
+    "minima": {
+     "talla": "300 × 200 × 300",
+     "rechaza": "No cabe un riel de cajón: el más corto es de 250 mm y quedan 237. Aumente el fondo del mueble."
+    },
+    "intermedia": {
+     "talla": "1200 × 1350 × 1200",
+     "piezas": 11,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    },
+    "maxima": {
+     "talla": "2100 × 2500 × 2100",
+     "piezas": 11,
+     "herrajes": 3,
+     "fuera": 8,
+     "fallas": [],
+     "avisos": [
+      "Los cajones miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "HB10",
+   "suNombre": "Cama baúl",
+   "pagina": 46,
+   "grupo": "Alcoba",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Cama baúl",
+   "estaba": false,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "1500 × 350 × 1460",
+     "piezas": 5,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "1500 × 200 × 300",
+     "piezas": 5,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "1800 × 1350 × 1200",
+     "piezas": 5,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "2100 × 2500 × 2100",
+     "piezas": 5,
+     "herrajes": 1,
+     "fuera": 5,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "TV01",
+   "suNombre": "Puertas",
+   "pagina": 47,
+   "grupo": "TV",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Mueble de TV con puertas",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 500 × 400",
+     "piezas": 8,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "200 × 300 × 300",
+     "rechaza": "Las puertas quedarían de 96 × 296 mm: son muy pequeñas."
+    },
+    "intermedia": {
+     "talla": "1300 × 1325 × 400",
+     "piezas": 8,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 1264 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+      "La puerta mide 646 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    },
+    "maxima": {
+     "talla": "2400 × 2350 × 500",
+     "piezas": 8,
+     "herrajes": 4,
+     "fuera": 1,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 2364 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+      "La puerta mide 1196 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "TV08",
+   "suNombre": "Nicho abierto",
+   "pagina": 47,
+   "grupo": "TV",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Mueble de TV abierto",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 500 × 400",
+     "piezas": 6,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "200 × 300 × 300",
+     "piezas": 6,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "1300 × 1325 × 400",
+     "piezas": 6,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 1264 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    },
+    "maxima": {
+     "talla": "2400 × 2350 × 500",
+     "piezas": 6,
+     "herrajes": 2,
+     "fuera": 1,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 2364 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "TV02",
+   "suNombre": "2 gavetas",
+   "pagina": 48,
+   "grupo": "TV",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Mueble de TV con 2 cajones",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 500 × 400",
+     "piezas": 17,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "200 × 300 × 300",
+     "rechaza": "No cabe un riel de cajón: el más corto es de 250 mm y quedan 237. Aumente el fondo del mueble."
+    },
+    "intermedia": {
+     "talla": "1300 × 1325 × 400",
+     "piezas": 17,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    },
+    "maxima": {
+     "talla": "2400 × 2350 × 500",
+     "piezas": 17,
+     "herrajes": 3,
+     "fuera": 3,
+     "fallas": [],
+     "avisos": [
+      "Los cajones miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "TV03",
+   "suNombre": "Gaveta + nicho",
+   "pagina": 48,
+   "grupo": "TV",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Mueble de TV con cajón y nicho",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 500 × 400",
+     "piezas": 12,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "200 × 300 × 300",
+     "rechaza": "No cabe un riel de cajón de este mueble, nivel 1: el más corto es de 250 mm y quedan 237. Aumente el fondo del mueble."
+    },
+    "intermedia": {
+     "talla": "1300 × 1325 × 400",
+     "piezas": 12,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones de este mueble, nivel 1 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    },
+    "maxima": {
+     "talla": "2400 × 2350 × 500",
+     "piezas": 12,
+     "herrajes": 3,
+     "fuera": 2,
+     "fallas": [],
+     "avisos": [
+      "Los cajones de este mueble, nivel 1 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "TV04",
+   "suNombre": "Puerta | nicho | puerta",
+   "pagina": 49,
+   "grupo": "TV",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Puerta, nicho y puerta",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "1200 × 500 × 400",
+     "piezas": 12,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "1200 × 300 × 300",
+     "piezas": 12,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "1800 × 1325 × 400",
+     "piezas": 12,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "2400 × 2350 × 500",
+     "piezas": 12,
+     "herrajes": 4,
+     "fuera": 1,
+     "fallas": [],
+     "avisos": [
+      "La puerta en el espacio 1 mide 799 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "La puerta en el espacio 3 mide 799 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "TV06",
+   "suNombre": "Gavetas | nicho",
+   "pagina": 49,
+   "grupo": "TV",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Cajones y nicho",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "900 × 500 × 400",
+     "piezas": 19,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "900 × 300 × 300",
+     "rechaza": "No cabe un riel de cajón en el espacio 1: el más corto es de 250 mm y quedan 237. Aumente el fondo del mueble."
+    },
+    "intermedia": {
+     "talla": "1650 × 1325 × 400",
+     "piezas": 19,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "2400 × 2350 × 500",
+     "piezas": 19,
+     "herrajes": 4,
+     "fuera": 1,
+     "fallas": [],
+     "avisos": [
+      "Los cajones en el espacio 1 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+      "Los entrepaños en el espacio 2 tienen 1173 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "BA01",
+   "suNombre": "Lavamanos con puertas",
+   "pagina": 50,
+   "grupo": "Baño",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Mueble de baño",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 500 × 450",
+     "piezas": 9,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "300 × 300 × 300",
+     "piezas": 9,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Las puertas de 146 mm son muy angostas."
+     ]
+    },
+    "intermedia": {
+     "talla": "1050 × 600 × 450",
+     "piezas": 9,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1800 × 900 × 600",
+     "piezas": 9,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "La puerta mide 896 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "BA02",
+   "suNombre": "Lavamanos con 2 gavetas",
+   "pagina": 50,
+   "grupo": "Baño",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Lavamanos con 2 cajones",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 500 × 450",
+     "piezas": 19,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "300 × 300 × 300",
+     "rechaza": "No cabe un riel de cajón: el más corto es de 250 mm y quedan 219. Aumente el fondo del mueble."
+    },
+    "intermedia": {
+     "talla": "1050 × 600 × 450",
+     "piezas": 19,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    },
+    "maxima": {
+     "talla": "1800 × 900 × 600",
+     "piezas": 19,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "BA03",
+   "suNombre": "Gaveta + puertas",
+   "pagina": 51,
+   "grupo": "Baño",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Lavamanos con cajón y puertas",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 500 × 450",
+     "piezas": 16,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "300 × 300 × 300",
+     "rechaza": "El frente fijo no deja sitio para la puerta de este mueble, nivel 1."
+    },
+    "intermedia": {
+     "talla": "1050 × 600 × 450",
+     "piezas": 16,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones de este mueble, nivel 2 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    },
+    "maxima": {
+     "talla": "1800 × 900 × 600",
+     "piezas": 16,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "La puerta de este mueble, nivel 1 mide 896 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "Los cajones de este mueble, nivel 2 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "BA04",
+   "suNombre": "Doble lavamanos",
+   "pagina": 51,
+   "grupo": "Baño",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Doble lavamanos",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "1000 × 500 × 450",
+     "piezas": 10,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "1000 × 300 × 300",
+     "piezas": 10,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "1400 × 600 × 450",
+     "piezas": 10,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "La puerta en el espacio 1 mide 696 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "La puerta en el espacio 2 mide 696 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    },
+    "maxima": {
+     "talla": "1800 × 900 × 600",
+     "piezas": 10,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "La puerta en el espacio 1 mide 896 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "La puerta en el espacio 2 mide 896 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "BA06",
+   "suNombre": "Gavetero",
+   "pagina": 52,
+   "grupo": "Baño",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Cajonero de baño",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 500 × 450",
+     "piezas": 25,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "300 × 300 × 300",
+     "rechaza": "No cabe un riel de cajón: el más corto es de 250 mm y quedan 219. Aumente el fondo del mueble."
+    },
+    "intermedia": {
+     "talla": "1050 × 600 × 450",
+     "piezas": 25,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    },
+    "maxima": {
+     "talla": "1800 × 900 × 600",
+     "piezas": 25,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "BA07",
+   "suNombre": "Abierto para toallas",
+   "pagina": 52,
+   "grupo": "Baño",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Abierto para toallas",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 500 × 450",
+     "piezas": 8,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "300 × 300 × 300",
+     "piezas": 8,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "1050 × 600 × 450",
+     "piezas": 8,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 1014 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    },
+    "maxima": {
+     "talla": "1800 × 900 × 600",
+     "piezas": 8,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 1764 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "BA08",
+   "suNombre": "Puertas | gavetas",
+   "pagina": 53,
+   "grupo": "Baño",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Lavamanos con puerta y cajones",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 500 × 450",
+     "piezas": 27,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "800 × 300 × 300",
+     "rechaza": "No cabe un riel de cajón en el espacio 2: el más corto es de 250 mm y quedan 219. Aumente el fondo del mueble."
+    },
+    "intermedia": {
+     "talla": "1300 × 600 × 450",
+     "piezas": 27,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "La puerta en el espacio 1 mide 646 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    },
+    "maxima": {
+     "talla": "1800 × 900 × 600",
+     "piezas": 27,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "La puerta en el espacio 1 mide 896 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "Los cajones en el espacio 2 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "BI01",
+   "suNombre": "Biblioteca abierta",
+   "pagina": 54,
+   "grupo": "Biblioteca",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Librero",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 2000 × 400",
+     "piezas": 10,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "300 × 300 × 200",
+     "piezas": 10,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Entre dos entrepaños quedan solo 29 mm."
+     ]
+    },
+    "intermedia": {
+     "talla": "1350 × 1450 × 450",
+     "piezas": 10,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 1314 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    },
+    "maxima": {
+     "talla": "2400 × 2600 × 700",
+     "piezas": 10,
+     "herrajes": 1,
+     "fuera": 3,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 2364 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "BI02",
+   "suNombre": "Biblioteca + puertas abajo",
+   "pagina": 54,
+   "grupo": "Biblioteca",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Biblioteca con puertas abajo",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 2000 × 400",
+     "piezas": 11,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "300 × 1200 × 200",
+     "piezas": 11,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Las puertas de este mueble, nivel 1 de 146 mm son muy angostas.",
+      "Entre dos entrepaños de este mueble, nivel 2 quedan solo 73 mm."
+     ]
+    },
+    "intermedia": {
+     "talla": "1350 × 1900 × 450",
+     "piezas": 11,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "La puerta de este mueble, nivel 1 mide 671 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "Los entrepaños de este mueble, nivel 2 tienen 1314 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    },
+    "maxima": {
+     "talla": "2400 × 2600 × 700",
+     "piezas": 11,
+     "herrajes": 3,
+     "fuera": 3,
+     "fallas": [],
+     "avisos": [
+      "La puerta de este mueble, nivel 1 mide 1196 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+      "Los entrepaños de este mueble, nivel 2 tienen 2364 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "BI07",
+   "suNombre": "Despensa / alacena",
+   "pagina": 55,
+   "grupo": "Biblioteca",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Despensa o alacena",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 2000 × 400",
+     "piezas": 12,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "300 × 300 × 200",
+     "piezas": 12,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Entre dos entrepaños quedan solo 29 mm.",
+      "Las puertas de 146 mm son muy angostas."
+     ]
+    },
+    "intermedia": {
+     "talla": "1350 × 1450 × 450",
+     "piezas": 12,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 1314 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+      "La puerta mide 671 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    },
+    "maxima": {
+     "talla": "2400 × 2600 × 700",
+     "piezas": 12,
+     "herrajes": 3,
+     "fuera": 5,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 2364 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+      "La puerta mide 1196 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "BI08",
+   "suNombre": "Zapatero con puertas",
+   "pagina": 55,
+   "grupo": "Biblioteca",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Zapatero con puertas",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 2000 × 400",
+     "piezas": 16,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "300 × 300 × 200",
+     "piezas": 16,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Entre dos entrepaños quedan solo 10,2 mm.",
+      "Las puertas de 146 mm son muy angostas."
+     ]
+    },
+    "intermedia": {
+     "talla": "1350 × 1450 × 450",
+     "piezas": 16,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 1314 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+      "La puerta mide 671 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    },
+    "maxima": {
+     "talla": "2400 × 2600 × 700",
+     "piezas": 16,
+     "herrajes": 3,
+     "fuera": 5,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 2364 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+      "La puerta mide 1196 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "BI06",
+   "suNombre": "Escobero / aseo",
+   "pagina": 56,
+   "grupo": "Biblioteca",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Escobero",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 2000 × 400",
+     "piezas": 7,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "La puerta mide 796 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    },
+    "minima": {
+     "talla": "300 × 300 × 200",
+     "rechaza": "Los entrepaños se montan entre ellos o se salen: el espacio tiene 264 mm de alto. Corrija las alturas o use «repartir parejo»."
+    },
+    "intermedia": {
+     "talla": "1350 × 1450 × 450",
+     "rechaza": "Los entrepaños se montan entre ellos o se salen: el espacio tiene 1414 mm de alto. Corrija las alturas o use «repartir parejo»."
+    },
+    "maxima": {
+     "talla": "2400 × 2600 × 700",
+     "piezas": 7,
+     "herrajes": 3,
+     "fuera": 4,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños tienen 2364 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+      "La puerta mide 2396 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "BI05",
+   "suNombre": "Gavetas abajo + abierto",
+   "pagina": 56,
+   "grupo": "Biblioteca",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Biblioteca con cajones abajo",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 2000 × 400",
+     "piezas": 27,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "300 × 1000 × 200",
+     "rechaza": "No cabe un riel de cajón de este mueble, nivel 1: el más corto es de 250 mm y quedan 137. Aumente el fondo del mueble."
+    },
+    "intermedia": {
+     "talla": "1350 × 1800 × 450",
+     "piezas": 27,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones de este mueble, nivel 1 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+      "Los entrepaños de este mueble, nivel 2 tienen 1314 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    },
+    "maxima": {
+     "talla": "2400 × 2600 × 700",
+     "piezas": 27,
+     "herrajes": 3,
+     "fuera": 6,
+     "fallas": [],
+     "avisos": [
+      "Los cajones de este mueble, nivel 1 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+      "Los entrepaños de este mueble, nivel 2 tienen 2364 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "BI09",
+   "suNombre": "Gavetero",
+   "pagina": 57,
+   "grupo": "Biblioteca",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Cajonero",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 2000 × 400",
+     "piezas": 18,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "300 × 300 × 200",
+     "rechaza": "Los 2 niveles no caben: por dentro hay 264 mm de alto y alguno queda de menos de 60. Baje el alto de alguno o quite uno."
+    },
+    "intermedia": {
+     "talla": "1350 × 1450 × 450",
+     "piezas": 18,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones de este mueble, nivel 1 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    },
+    "maxima": {
+     "talla": "2400 × 2600 × 700",
+     "piezas": 18,
+     "herrajes": 2,
+     "fuera": 5,
+     "fallas": [],
+     "avisos": [
+      "Los cajones de este mueble, nivel 1 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    }
+   }
+  },
+  {
+   "codigo": "BI04",
+   "suNombre": "Abierto | puertas",
+   "pagina": 57,
+   "grupo": "Biblioteca",
+   "marcas": [],
+   "clase": "receta",
+   "nombre": "Abierta y con puerta",
+   "estaba": true,
+   "version": 2,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 2000 × 400",
+     "piezas": 17,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "800 × 300 × 200",
+     "piezas": 17,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Entre dos entrepaños en el espacio 1 quedan solo 29 mm.",
+      "Entre dos entrepaños en el espacio 2 quedan solo 29 mm."
+     ]
+    },
+    "intermedia": {
+     "talla": "1600 × 1450 × 450",
+     "piezas": 17,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "La puerta en el espacio 2 mide 796 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    },
+    "maxima": {
+     "talla": "2400 × 2600 × 700",
+     "piezas": 17,
+     "herrajes": 3,
+     "fuera": 5,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños en el espacio 1 tienen 1173 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+      "Los entrepaños en el espacio 2 tienen 1173 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+      "La puerta en el espacio 2 mide 1196 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+     ]
+    }
+   }
+  }
+ ],
+ "ampliacion": [
+  {
+   "codigo": "AM01",
+   "rango": {
+    "ancho": [
+     300,
+     1200
+    ],
+    "alto": [
+     700,
+     1000
+    ],
+    "fondo": [
+     450,
+     700
+    ]
+   },
+   "nombre": "Cajonera de tres altos",
+   "estaba": false,
+   "version": "2.1",
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 900 × 560",
+     "piezas": 23,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "300 × 720 × 450",
+     "piezas": 23,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "750 × 870 × 575",
+     "piezas": 23,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 23,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    }
+   },
+   "familia": "MI03",
+   "referencia": {
+    "tipo": "UA",
+    "pagina": 3
+   },
+   "opciones": "Bandeja de cubiertos: sí o no",
+   "geometria": "Los frentes guardan la proporción 285 : 285 : 141 en todo alto. Cada caja mide 53 menos que su sitio.",
+   "herrajes": "3 pares de riel; gola L y dos golas C"
+  },
+  {
+   "codigo": "AM02",
+   "rango": {
+    "ancho": [
+     300,
+     1200
+    ],
+    "alto": [
+     700,
+     1000
+    ],
+    "fondo": [
+     450,
+     700
+    ]
+   },
+   "nombre": "Cajonera de dos bajitos y uno hondo",
+   "estaba": false,
+   "version": "2.1",
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 900 × 560",
+     "piezas": 23,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "300 × 720 × 450",
+     "piezas": 23,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "750 × 870 × 575",
+     "piezas": 23,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 23,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    }
+   },
+   "familia": "MI03",
+   "referencia": {
+    "tipo": "UD2SA",
+    "pagina": 3
+   },
+   "opciones": "Bandeja de cubiertos: sí o no",
+   "geometria": "Frentes en proporción 357 : 177 : 177.",
+   "herrajes": "3 pares de riel; gola L y dos golas C"
+  },
+  {
+   "codigo": "AM03",
+   "rango": {
+    "ancho": [
+     300,
+     1200
+    ],
+    "alto": [
+     800,
+     1000
+    ],
+    "fondo": [
+     450,
+     700
+    ]
+   },
+   "nombre": "Cajonera de tres bajitos y uno hondo",
+   "estaba": false,
+   "version": "2.1",
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 900 × 560",
+     "piezas": 29,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "300 × 820 × 450",
+     "piezas": 29,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "750 × 920 × 575",
+     "piezas": 29,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 29,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    }
+   },
+   "familia": "MI03",
+   "referencia": {
+    "tipo": "U3SA",
+    "pagina": 3
+   },
+   "opciones": "Bandeja de cubiertos: sí o no",
+   "geometria": "Frentes en proporción 285 : 141 : 141 : 141. Empieza en 800 de alto: más bajito, la caja queda muy pequeña.",
+   "herrajes": "4 pares de riel; gola L y tres golas C"
+  },
+  {
+   "codigo": "AM04",
+   "rango": {
+    "ancho": [
+     600,
+     1200
+    ],
+    "alto": [
+     700,
+     1000
+    ],
+    "fondo": [
+     450,
+     700
+    ]
+   },
+   "nombre": "Cajón corrido y dos puertas",
+   "estaba": false,
+   "version": "2.1",
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 900 × 560",
+     "piezas": 15,
+     "herrajes": 9,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "600 × 720 × 450",
+     "piezas": 15,
+     "herrajes": 9,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "900 × 870 × 575",
+     "piezas": 15,
+     "herrajes": 9,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones de este mueble, nivel 2 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 15,
+     "herrajes": 9,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los entrepaños de este mueble, nivel 1 tienen 1164 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical.",
+      "Los cajones de este mueble, nivel 2 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    }
+   },
+   "familia": "MI04",
+   "referencia": {
+    "tipo": "USG",
+    "pagina": 3
+   },
+   "opciones": "Entrepaños; bandeja de cubiertos",
+   "geometria": "Como MI04, con dos puertas de A/2 − 4.",
+   "herrajes": "1 par de riel; 4 bisagras; gola L y gola C"
+  },
+  {
+   "codigo": "AM05",
+   "rango": {
+    "ancho": [
+     800,
+     1200
+    ],
+    "alto": [
+     700,
+     1000
+    ],
+    "fondo": [
+     450,
+     700
+    ]
+   },
+   "nombre": "Dos cajones y dos puertas",
+   "estaba": false,
+   "version": "2.1",
+   "tamanos": {
+    "dibujo": {
+     "talla": "900 × 900 × 560",
+     "piezas": 24,
+     "herrajes": 9,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "800 × 720 × 450",
+     "piezas": 24,
+     "herrajes": 9,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "1000 × 870 × 575",
+     "piezas": 24,
+     "herrajes": 9,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 24,
+     "herrajes": 9,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   },
+   "familia": "MI04",
+   "referencia": {
+    "tipo": "US",
+    "pagina": 3
+   },
+   "opciones": "Entrepaños de cada lado; bandeja de cubiertos",
+   "geometria": "División H − 118 al centro; cada lado como MI04.",
+   "herrajes": "2 pares de riel; 4 bisagras; gola L y dos golas C"
+  },
+  {
+   "codigo": "AM06",
+   "rango": {
+    "ancho": [
+     800,
+     1200
+    ],
+    "alto": [
+     700,
+     1000
+    ],
+    "fondo": [
+     520,
+     700
+    ]
+   },
+   "nombre": "Lavaplatos con frente fijo",
+   "estaba": false,
+   "version": "2.1",
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 900 × 560",
+     "piezas": 8,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "800 × 720 × 520",
+     "piezas": 8,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "1000 × 870 × 610",
+     "piezas": 8,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 8,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   },
+   "familia": "MI05",
+   "referencia": {
+    "tipo": "SPU",
+    "pagina": 4
+   },
+   "opciones": "Lavaplatos de su ficha",
+   "geometria": "Frente fijo de 141 y puertas debajo; sin entrepaño, por la tubería.",
+   "herrajes": "4 bisagras; gola L y gola C"
+  },
+  {
+   "codigo": "AM07",
+   "rango": {
+    "ancho": [
+     600,
+     1200
+    ],
+    "alto": [
+     700,
+     1000
+    ],
+    "fondo": [
+     520,
+     700
+    ]
+   },
+   "nombre": "Estufa con dos cajones hondos",
+   "estaba": false,
+   "version": "2.1",
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 900 × 560",
+     "piezas": 17,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "600 × 720 × 520",
+     "piezas": 17,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "900 × 870 × 610",
+     "piezas": 17,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 17,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    }
+   },
+   "familia": "MI15",
+   "referencia": {
+    "tipo": "KD2A",
+    "pagina": 4
+   },
+   "opciones": "Estufa de su ficha",
+   "geometria": "Como MI15; el cajón de arriba baja lo que ocupa la estufa.",
+   "herrajes": "2 pares de riel; gola L y gola C",
+   "confirmar": "El aire que pide la estufa por debajo, en su ficha"
+  },
+  {
+   "codigo": "AM08",
+   "rango": {
+    "ancho": [
+     600,
+     1200
+    ],
+    "alto": [
+     800,
+     1000
+    ],
+    "fondo": [
+     520,
+     700
+    ]
+   },
+   "nombre": "Estufa con tres cajones",
+   "estaba": false,
+   "version": "2.1",
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 900 × 560",
+     "piezas": 23,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "600 × 820 × 520",
+     "piezas": 23,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "900 × 920 × 610",
+     "piezas": 23,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    },
+    "maxima": {
+     "talla": "1200 × 1020 × 700",
+     "piezas": 23,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    }
+   },
+   "familia": "MI03",
+   "referencia": {
+    "tipo": "KS2A",
+    "pagina": 4
+   },
+   "opciones": "Estufa de su ficha",
+   "geometria": "Nobilia usa 141 arriba. Aquí es 177: con la estufa del taller, un frente de 141 no deja caja que sirva.",
+   "herrajes": "3 pares de riel; gola L y dos golas C",
+   "confirmar": "El aire que pide la estufa por debajo, en su ficha"
+  },
+  {
+   "codigo": "AM09",
+   "rango": {
+    "ancho": [
+     450,
+     600
+    ],
+    "alto": [
+     700,
+     1000
+    ],
+    "fondo": [
+     450,
+     700
+    ]
+   },
+   "nombre": "Frente para lavavajillas",
+   "estaba": false,
+   "version": "2.1",
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 900 × 560",
+     "piezas": 2,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "450 × 720 × 450",
+     "piezas": 2,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "525 × 870 × 575",
+     "piezas": 2,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "600 × 1020 × 700",
+     "piezas": 2,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   },
+   "familia": "MI06",
+   "referencia": {
+    "tipo": "GSBD",
+    "pagina": 4
+   },
+   "opciones": "Para equipo de 45 o de 60",
+   "geometria": "Un frente H − 152 × A − 4 y su zócalo; el hueco no lleva caja.",
+   "herrajes": "Los del equipo; sin tornillería propia",
+   "confirmar": "Alto y peso de frente, tornillos y zócalo que admite el equipo"
+  },
+  {
+   "codigo": "AM10",
+   "rango": {
+    "ancho": [
+     600,
+     750
+    ],
+    "alto": [
+     700,
+     1000
+    ],
+    "fondo": [
+     600,
+     750
+    ]
+   },
+   "nombre": "Rincón cerrado de dos paredes",
+   "estaba": false,
+   "version": "2.1",
+   "tamanos": {
+    "dibujo": {
+     "talla": "650 × 900 × 650",
+     "piezas": 6,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "600 × 720 × 600",
+     "piezas": 6,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "675 × 870 × 675",
+     "piezas": 6,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "750 × 1020 × 750",
+     "piezas": 6,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   },
+   "familia": "TR07",
+   "referencia": {
+    "tipo": "UPE",
+    "pagina": 4
+   },
+   "opciones": "Medida por cada pared",
+   "geometria": "Dos rellenos en ángulo de 72 vistos, con listón y zócalo por cada lado. Los muebles vecinos arrancan donde termina.",
+   "herrajes": "Tornillos",
+   "confirmar": "Los 72 alcanzan sin manija saliente; con manija, mida cuánto sale"
+  },
+  {
+   "codigo": "AM11",
+   "rango": {
+    "ancho": [
+     600,
+     1000
+    ],
+    "alto": [
+     2000,
+     2500
+    ],
+    "fondo": [
+     450,
+     650
+    ]
+   },
+   "nombre": "Torre de horno con tres cajones",
+   "estaba": false,
+   "version": "2.1",
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 2200 × 580",
+     "piezas": 32,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "600 × 2000 × 450",
+     "piezas": 32,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Horno eléctrico de empotrar, 60 (Teka): pide 548 mm de fondo y hay 426. Quite el trasero o aumente el fondo."
+     ]
+    },
+    "intermedia": {
+     "talla": "800 × 2250 × 550",
+     "piezas": 33,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Horno eléctrico de empotrar, 60 (Teka): pide 548 mm de fondo y hay 526. Quite el trasero o aumente el fondo."
+     ]
+    },
+    "maxima": {
+     "talla": "1000 × 2500 × 650",
+     "piezas": 33,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones de este mueble, nivel 1 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+      "Los entrepaños de este mueble, nivel 3 tienen 964 mm de luz y con tablero de 18 se pueden colgar. Ponga una división vertical."
+     ]
+    }
+   },
+   "familia": "TL02",
+   "referencia": {
+    "tipo": "GOS2A",
+    "pagina": 11
+   },
+   "opciones": "Horno de su ficha",
+   "geometria": "Banco de 700 con frentes 285 : 285 : 141; lo demás como TL02.",
+   "herrajes": "3 pares de riel; 4 golas C",
+   "confirmar": "Ventilación del horno"
+  },
+  {
+   "codigo": "AM12",
+   "rango": {
+    "ancho": [
+     600,
+     1000
+    ],
+    "alto": [
+     1600,
+     1750
+    ],
+    "fondo": [
+     450,
+     650
+    ]
+   },
+   "nombre": "Media torre de horno",
+   "estaba": false,
+   "version": "2.1",
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 1612 × 580",
+     "piezas": 25,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "600 × 1600 × 450",
+     "piezas": 25,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Horno eléctrico de empotrar, 60 (Teka): pide 548 mm de fondo y hay 426. Quite el trasero o aumente el fondo."
+     ]
+    },
+    "intermedia": {
+     "talla": "800 × 1675 × 550",
+     "piezas": 26,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Horno eléctrico de empotrar, 60 (Teka): pide 548 mm de fondo y hay 526. Quite el trasero o aumente el fondo."
+     ]
+    },
+    "maxima": {
+     "talla": "1000 × 1750 × 650",
+     "piezas": 26,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Los cajones de este mueble, nivel 1 miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+     ]
+    }
+   },
+   "familia": "TL02",
+   "referencia": {
+    "tipo": "GOS",
+    "pagina": 9
+   },
+   "opciones": "Horno de su ficha",
+   "geometria": "Como TL02, con 1512 de caja más el zócalo de 100.",
+   "herrajes": "2 pares de riel; 4 bisagras; 3 golas C",
+   "confirmar": "Ventilación del horno"
+  },
+  {
+   "codigo": "AM13",
+   "rango": {
+    "ancho": [
+     450,
+     600
+    ],
+    "alto": [
+     1600,
+     2500
+    ],
+    "fondo": [
+     450,
+     650
+    ]
+   },
+   "nombre": "Despensa con cajones adentro",
+   "estaba": false,
+   "version": "2.1",
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 2200 × 580",
+     "piezas": 44,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "450 × 1600 × 450",
+     "piezas": 44,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "525 × 2050 × 550",
+     "piezas": 44,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "600 × 2500 × 650",
+     "piezas": 44,
+     "herrajes": 5,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   },
+   "familia": "TL06",
+   "referencia": {
+    "tipo": "HI",
+    "pagina": 10
+   },
+   "opciones": "Cuántos cajones y repisas",
+   "geometria": "Banco de 800 metido 80 por las bisagras, como ME07; puerta entera como TL06.",
+   "herrajes": "4 pares de riel; bisagras de la puerta; expulsores"
+  },
+  {
+   "codigo": "AM14",
+   "rango": {
+    "ancho": [
+     600,
+     630
+    ],
+    "alto": [
+     720,
+     900
+    ],
+    "fondo": [
+     440,
+     620
+    ]
+   },
+   "nombre": "Alto para microondas",
+   "estaba": false,
+   "version": "2.1",
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 792 × 450",
+     "piezas": 11,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "600 × 720 × 440",
+     "piezas": 11,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "615 × 810 × 530",
+     "piezas": 13,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "630 × 900 × 620",
+     "piezas": 13,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   },
+   "familia": "MS13",
+   "referencia": {
+    "tipo": "WM",
+    "pagina": 25
+   },
+   "opciones": "Microondas de su ficha",
+   "geometria": "Caja de alto con nicho de 420, como el de TL03, y puertas encima.",
+   "herrajes": "4 bisagras; cuelgue para alto",
+   "confirmar": "Peso del mueble cargado, ventilación y toma eléctrica"
+  },
+  {
+   "codigo": "AM15",
+   "rango": {
+    "ancho": [
+     150,
+     200
+    ],
+    "alto": [
+     600,
+     1100
+    ],
+    "fondo": [
+     250,
+     620
+    ]
+   },
+   "nombre": "Botellero abierto",
+   "estaba": false,
+   "version": "2.1",
+   "tamanos": {
+    "dibujo": {
+     "talla": "150 × 700 × 320",
+     "piezas": 12,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "150 × 600 × 250",
+     "piezas": 12,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": [
+      "Entre dos entrepaños quedan solo 98,4 mm."
+     ]
+    },
+    "intermedia": {
+     "talla": "175 × 850 × 435",
+     "piezas": 12,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "200 × 1100 × 620",
+     "piezas": 12,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   },
+   "familia": "MS04",
+   "referencia": {
+    "tipo": "WR 15",
+    "pagina": 23
+   },
+   "opciones": "Cuántas repisas",
+   "geometria": "Alto abierto con repisas de F − 24.",
+   "herrajes": "Soportes de entrepaño; cuelgue para alto"
+  },
+  {
+   "codigo": "AM16",
+   "rango": {
+    "ancho": [
+     250,
+     1800
+    ],
+    "alto": [
+     700,
+     1000
+    ],
+    "fondo": [
+     18,
+     18
+    ]
+   },
+   "nombre": "Panel de espalda para isla",
+   "estaba": false,
+   "version": "2.1",
+   "tamanos": {
+    "dibujo": {
+     "talla": "1200 × 880 × 18",
+     "piezas": 1,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "250 × 700 × 18",
+     "piezas": 1,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "1025 × 850 × 18",
+     "piezas": 1,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1800 × 1000 × 18",
+     "piezas": 1,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   },
+   "familia": "TR05",
+   "referencia": {
+    "tipo": "RK",
+    "pagina": 4
+   },
+   "opciones": "Material de frente",
+   "geometria": "Un tablero A × H con canto en los cuatro lados. Para en 1800: es lo que da una lámina con la veta parada.",
+   "herrajes": "Tornillos desde adentro"
+  },
+  {
+   "codigo": "AM17",
+   "rango": {
+    "ancho": [
+     250,
+     1200
+    ],
+    "alto": [
+     18,
+     25
+    ],
+    "fondo": [
+     150,
+     300
+    ]
+   },
+   "nombre": "Repisa de pared",
+   "estaba": false,
+   "version": "2.1",
+   "tamanos": {
+    "dibujo": {
+     "talla": "900 × 18 × 250",
+     "piezas": 1,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "250 × 18 × 150",
+     "piezas": 1,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "725 × 22 × 225",
+     "piezas": 1,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1200 × 25 × 300",
+     "piezas": 1,
+     "herrajes": 1,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   },
+   "familia": "MS04",
+   "referencia": {
+    "tipo": "Wall shelf",
+    "pagina": 8
+   },
+   "opciones": "Material de frente",
+   "geometria": "Un tablero A × F con canto en los cuatro lados. Nobilia llega a 2580; aquí para en 1200, porque no hay ficha del soporte.",
+   "herrajes": "Soporte oculto",
+   "confirmar": "Peso que aguantan el soporte y la pared"
+  },
+  {
+   "codigo": "AM18",
+   "rango": {
+    "ancho": [
+     18,
+     18
+    ],
+    "alto": [
+     1600,
+     2400
+    ],
+    "fondo": [
+     650,
+     900
+    ]
+   },
+   "nombre": "Costado hondo para nevera",
+   "estaba": false,
+   "version": "2.1",
+   "tamanos": {
+    "dibujo": {
+     "talla": "18 × 2100 × 732",
+     "piezas": 1,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "18 × 1600 × 650",
+     "piezas": 1,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "18 × 2000 × 775",
+     "piezas": 1,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "18 × 2400 × 900",
+     "piezas": 1,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   },
+   "familia": "TR06",
+   "referencia": {
+    "tipo": "UWR",
+    "pagina": 8
+   },
+   "opciones": "Material de frente",
+   "geometria": "Como TR06, pero de 650 a 900 de fondo; TR06 para en 650. Hasta 2400 de alto: es lo que da la lámina parada.",
+   "herrajes": "Tornillos",
+   "confirmar": "El fondo sale de los proyectos evaluados (732 y 742), no de Nobilia. Cómo se amarra al muro y al puente, y el aire que pide la nevera"
+  },
+  {
+   "codigo": "AM19",
+   "rango": {
+    "ancho": [
+     30,
+     100
+    ],
+    "alto": [
+     1600,
+     2400
+    ],
+    "fondo": [
+     650,
+     900
+    ]
+   },
+   "nombre": "Relleno hondo de torre",
+   "estaba": false,
+   "version": "2.1",
+   "tamanos": {
+    "dibujo": {
+     "talla": "50 × 2100 × 732",
+     "piezas": 3,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "30 × 1600 × 650",
+     "piezas": 3,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "65 × 2000 × 775",
+     "piezas": 3,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "100 × 2400 × 900",
+     "piezas": 3,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   },
+   "familia": "TR07",
+   "referencia": {
+    "tipo": "HPK20-1",
+    "pagina": 11
+   },
+   "opciones": "Material de frente",
+   "geometria": "Como TR07 de torre, pero de 650 a 900 de fondo.",
+   "herrajes": "Tornillos",
+   "confirmar": "El desnivel del muro en la visita"
+  }
+ ],
+ "otros": [
+  {
+   "codigo": "",
+   "clave": "closet",
+   "nombre": "Clóset",
+   "estaba": true,
+   "version": 1,
+   "tamanos": {
+    "dibujo": {
+     "talla": "1600 × 2400 × 600",
+     "piezas": 33,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "1600 × 2400 × 600",
+     "piezas": 33,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "1600 × 2400 × 600",
+     "piezas": 33,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1600 × 2400 × 600",
+     "piezas": 33,
+     "herrajes": 7,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "",
+   "clave": "escritorio",
+   "nombre": "Escritorio",
+   "estaba": true,
+   "version": 1,
+   "tamanos": {
+    "dibujo": {
+     "talla": "1400 × 750 × 600",
+     "piezas": 26,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "1400 × 750 × 600",
+     "piezas": 26,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "1400 × 750 × 600",
+     "piezas": 26,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1400 × 750 × 600",
+     "piezas": 26,
+     "herrajes": 2,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "",
+   "clave": "tv",
+   "nombre": "Mueble de TV",
+   "estaba": true,
+   "version": 1,
+   "tamanos": {
+    "dibujo": {
+     "talla": "1800 × 500 × 400",
+     "piezas": 24,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "1800 × 500 × 400",
+     "piezas": 24,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "1800 × 500 × 400",
+     "piezas": 24,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "1800 × 500 × 400",
+     "piezas": 24,
+     "herrajes": 6,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "TL04",
+   "clave": "nevecon",
+   "nombre": "Nevecón",
+   "estaba": true,
+   "version": 1,
+   "tamanos": {
+    "dibujo": {
+     "talla": "910 × 1790 × 750",
+     "piezas": 0,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "910 × 1790 × 750",
+     "piezas": 0,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "910 × 1790 × 750",
+     "piezas": 0,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "910 × 1790 × 750",
+     "piezas": 0,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "",
+   "clave": "campana",
+   "nombre": "Campana de 60",
+   "estaba": true,
+   "version": 1,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 650 × 500",
+     "piezas": 0,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "600 × 650 × 500",
+     "piezas": 0,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "600 × 650 × 500",
+     "piezas": 0,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "600 × 650 × 500",
+     "piezas": 0,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "",
+   "clave": "campana_90",
+   "nombre": "Campana de 90",
+   "estaba": true,
+   "version": 1,
+   "tamanos": {
+    "dibujo": {
+     "talla": "900 × 650 × 500",
+     "piezas": 0,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "900 × 650 × 500",
+     "piezas": 0,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "900 × 650 × 500",
+     "piezas": 0,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "900 × 650 × 500",
+     "piezas": 0,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "",
+   "clave": "campana_slim",
+   "nombre": "Campana bajo alacena",
+   "estaba": true,
+   "version": 1,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 150 × 500",
+     "piezas": 0,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "600 × 150 × 500",
+     "piezas": 0,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "600 × 150 × 500",
+     "piezas": 0,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "600 × 150 × 500",
+     "piezas": 0,
+     "herrajes": 0,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "MI08",
+   "clave": "bajo_estufa_cajones",
+   "nombre": "Bajo de estufa con cajones",
+   "estaba": true,
+   "version": 1,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 900 × 560",
+     "piezas": 19,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "800 × 900 × 560",
+     "piezas": 19,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "800 × 900 × 560",
+     "piezas": 19,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "800 × 900 × 560",
+     "piezas": 19,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "CF01",
+   "clave": "condimentero",
+   "nombre": "Condimentero",
+   "estaba": true,
+   "version": 1,
+   "tamanos": {
+    "dibujo": {
+     "talla": "200 × 900 × 560",
+     "piezas": 8,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "200 × 900 × 560",
+     "piezas": 8,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "200 × 900 × 560",
+     "piezas": 8,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "200 × 900 × 560",
+     "piezas": 8,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "MS05",
+   "clave": "alto_vidrio",
+   "nombre": "Alto con puertas de vidrio",
+   "estaba": true,
+   "version": 1,
+   "tamanos": {
+    "dibujo": {
+     "talla": "800 × 700 × 320",
+     "piezas": 7,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "800 × 700 × 320",
+     "piezas": 7,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "800 × 700 × 320",
+     "piezas": 7,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "800 × 700 × 320",
+     "piezas": 7,
+     "herrajes": 4,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "",
+   "clave": "bano_torre",
+   "nombre": "Torre de baño",
+   "estaba": true,
+   "version": 1,
+   "tamanos": {
+    "dibujo": {
+     "talla": "400 × 1800 × 350",
+     "piezas": 11,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "400 × 1800 × 350",
+     "piezas": 11,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "400 × 1800 × 350",
+     "piezas": 11,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "400 × 1800 × 350",
+     "piezas": 11,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  },
+  {
+   "codigo": "",
+   "clave": "bano_alto",
+   "nombre": "Alto de baño",
+   "estaba": true,
+   "version": 1,
+   "tamanos": {
+    "dibujo": {
+     "talla": "600 × 700 × 200",
+     "piezas": 10,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "minima": {
+     "talla": "600 × 700 × 200",
+     "piezas": 10,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "intermedia": {
+     "talla": "600 × 700 × 200",
+     "piezas": 10,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    },
+    "maxima": {
+     "talla": "600 × 700 × 200",
+     "piezas": 10,
+     "herrajes": 3,
+     "fuera": 0,
+     "fallas": [],
+     "avisos": []
+    }
+   }
+  }
+ ]
+}

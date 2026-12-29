@@ -1,0 +1,237 @@
+{
+ "version": 4,
+ "id": "my3co8rgyxzlot",
+ "nombre": "Confirmar",
+ "cliente": {
+  "nombre": "",
+  "telefono": "",
+  "direccion": ""
+ },
+ "notas": "",
+ "ambiente": {
+  "entrante": null,
+  "aberturas": [],
+  "obstaculos": [],
+  "puntos": [],
+  "ancho": 4000,
+  "fondo": 3000,
+  "alto": 2500
+ },
+ "modulos": [
+  {
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "espesor": 18,
+   "espesorFrente": 18,
+   "apoyo": "patas",
+   "zocalo": 0,
+   "retiroZocalo": 50,
+   "caja": "tapas",
+   "techo": "tapa",
+   "cubierta": "ninguna",
+   "espesorCubierta": 20,
+   "vueloCubierta": 20,
+   "trasero": "embutido",
+   "espesorTrasero": 18,
+   "fondoCajon": "grueso",
+   "materialCaja": "blanco",
+   "materialFrente": "rovere",
+   "vetaFrente": "vertical",
+   "apertura": "manija",
+   "holguras": {
+    "borde": 2,
+    "junta": 4,
+    "rielLado": 13.5,
+    "rielFondo": 27,
+    "entrepanoLado": 0,
+    "entrepanoRetiro": 0
+   },
+   "reglas": {
+    "ranura": 6,
+    "amarre": 100,
+    "apoyoCada": 900,
+    "tuboBajoTablero": 60,
+    "cajaBajoFrente": 30,
+    "cajaSobreFrente": 20,
+    "luzEntrepano": null,
+    "anchoPuertaMax": 600,
+    "anchoCajonMax": 800
+   },
+   "rango": {
+    "ancho": [
+     300,
+     700
+    ],
+    "alto": [
+     200,
+     750
+    ],
+    "fondo": [
+     250,
+     500
+    ]
+   },
+   "tipo": "librero",
+   "nombre": "Mesa de noche de 3 cajones",
+   "alto": 600,
+   "fondo": 400,
+   "zonas": [
+    {
+     "ancho": null,
+     "hueco": false,
+     "niveles": [
+      {
+       "alto": null,
+       "contenido": "cajones",
+       "puertas": 2,
+       "bisagra": "izq",
+       "cajones": 3,
+       "reparto": "iguales",
+       "entrepanos": 0,
+       "posiciones": null,
+       "tubo": false
+      }
+     ]
+    }
+   ],
+   "linea": "mueble",
+   "ancho": 500,
+   "id": "m0",
+   "codigo": "M1",
+   "familia": {
+    "id": "base:noche_3",
+    "version": 2,
+    "nombre": "Mesa de noche de 3 cajones"
+   }
+  },
+  {
+   "x": 1800,
+   "y": 0,
+   "z": 0,
+   "giro": 0,
+   "espesor": 18,
+   "espesorFrente": 18,
+   "apoyo": "patas",
+   "zocalo": 100,
+   "retiroZocalo": 50,
+   "caja": "costados",
+   "techo": "amarres",
+   "cubierta": "piedra",
+   "espesorCubierta": 20,
+   "vueloCubierta": 20,
+   "trasero": "ninguno",
+   "espesorTrasero": 6,
+   "fondoCajon": "grueso",
+   "materialCaja": "blanco",
+   "materialFrente": "rovere",
+   "vetaFrente": "vertical",
+   "apertura": "gola",
+   "holguras": {
+    "borde": 2,
+    "junta": 4,
+    "rielLado": 13.5,
+    "rielFondo": 27,
+    "entrepanoLado": 0,
+    "entrepanoRetiro": 0
+   },
+   "reglas": {
+    "ranura": 6,
+    "amarre": 100,
+    "apoyoCada": 900,
+    "tuboBajoTablero": 60,
+    "cajaBajoFrente": 30,
+    "cajaSobreFrente": 20,
+    "luzEntrepano": null,
+    "anchoPuertaMax": 600,
+    "anchoCajonMax": 800
+   },
+   "rango": {
+    "ancho": [
+     150,
+     1200
+    ],
+    "alto": [
+     700,
+     1000
+    ],
+    "fondo": [
+     450,
+     700
+    ]
+   },
+   "tipo": "base",
+   "nombre": "Cajonera",
+   "alto": 900,
+   "fondo": 560,
+   "zonas": [
+    {
+     "ancho": null,
+     "hueco": false,
+     "niveles": [
+      {
+       "alto": null,
+       "contenido": "cajones",
+       "puertas": 2,
+       "bisagra": "izq",
+       "cajones": 3,
+       "reparto": "iguales",
+       "entrepanos": 0,
+       "posiciones": null,
+       "tubo": false
+      }
+     ]
+    }
+   ],
+   "linea": "bajo",
+   "ancho": 600,
+   "id": "m1",
+   "codigo": "M2",
+   "familia": {
+    "id": "base:cajonera",
+    "version": 2,
+    "nombre": "Cajonera"
+   }
+  }
+ ],
+ "familias": [],
+ "acabados": [],
+ "vistas": [],
+ "taller": null,
+ "propuesta": {
+  "presentacion": "",
+  "condiciones": "",
+  "validez": 15,
+  "imagenes": [
+   "general"
+  ],
+  "planos": null,
+  "precio": true,
+  "tecnico": true
+ },
+ "ajustes": {
+  "laminaLargo": 2440,
+  "laminaAncho": 1830,
+  "refilado": 20,
+  "cantoCaja": 0.45,
+  "cantoFrente": 1,
+  "sierra": 4,
+  "girar": {},
+  "cobrar": "area",
+  "desperdicio": 15
+ },
+ "precios": {
+  "laminas": {},
+  "cantoCajaMetro": 0,
+  "cantoFrenteMetro": 0,
+  "accesorios": {},
+  "manoObraModulo": 0,
+  "manoObraFija": 0,
+  "extras": [],
+  "margen": 30
+ },
+ "aprobado": null,
+ "creado": "2026-12-25T18:54:54.556Z",
+ "modificado": "2026-12-25T18:54:54.556Z"
+}

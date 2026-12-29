@@ -1,0 +1,78 @@
+Item;Descripcion;Largo_mm;Ancho_mm;Espesor_mm;Canto_A;Canto_B;Canto_C;Canto_D;Corte_largo_mm;Corte_ancho_mm;Ranura;Perforaciones_bisagra;Lado_bisagra;Canto;Tipo_Canto;Cantidad;Veta;Labrado;Tablero
+1;Base;800;320;18;0,45;0,45;0,45;0,45;799,1;319,1;Si;;;4 bordes (perímetro completo);flexible;2;Sin veta;;Blanco Nube
+2;Base;764;560;18;0,45;0,45;0;0;764;559,1;No;;;2 bordes — el frontal y el trasero; las puntas quedan tapadas por los costados;flexible;1;Sin veta;;Blanco Nube RH
+3;Base;600;320;18;0,45;0,45;0,45;0,45;599,1;319,1;Si;;;4 bordes (perímetro completo);flexible;2;A lo largo de L;;Rovere
+4;Base;600;320;18;0,45;0,45;0,45;0,45;599,1;319,1;Si;;;4 bordes (perímetro completo);flexible;2;Sin veta;;Blanco Nube
+5;Base;564;560;18;0,45;0,45;0;0;564;559,1;No;;;2 bordes — el frontal y el trasero; las puntas quedan tapadas por los costados;flexible;2;Sin veta;;Blanco Nube
+6;Base;450;320;18;0,45;0,45;0,45;0,45;449,1;319,1;Si;;;4 bordes (perímetro completo);flexible;4;Sin veta;;Blanco Nube
+7;Base;414;560;18;0,45;0,45;0;0;414;559,1;No;;;2 bordes — el frontal y el trasero; las puntas quedan tapadas por los costados;flexible;2;Sin veta;;Blanco Nube
+8;Contrafrente Cajón;501;184;18;0;0;0;0;501;184;No;;;Sin canto (queda oculto dentro del mueble);;3;Sin veta;;Blanco Nube
+9;Entrepaño;564;296;18;0,45;0;0;0;564;295,6;No;;;1 borde — el frontal (el que queda a la vista);flexible;1;A lo largo de L;;Rovere
+10;Entrepaño;414;542;18;0,45;0;0;0;414;541,6;No;;;1 borde — el frontal (el que queda a la vista);flexible;2;Sin veta;;Blanco Nube
+11;Entrepaño;414;296;18;0,45;0;0;0;414;295,6;No;;;1 borde — el frontal (el que queda a la vista);flexible;2;Sin veta;;Blanco Nube
+12;Fondo Cajón (macizo);501;414;18;0;0;0;0;501;414;No;;;Sin canto (queda oculto dentro del mueble);;3;Sin veta;;Blanco Nube
+13;Frente de Cajón;223;596;18;1;1;1;1;221;594;No;;;4 bordes (perímetro completo);rígido;3;A lo largo de L;;Rovere
+14;Lateral;780;560;18;0,45;0,45;0;0;780;559,1;No;;;2 bordes — el frontal y el trasero (los que quedan a la vista); arriba y abajo van capturados entre base y tapa;flexible;2;Sin veta;;Blanco Nube
+15;Lateral;780;560;18;0,45;0,45;0;0;780;559,1;No;;;2 bordes — el frontal y el trasero (los que quedan a la vista); arriba y abajo van capturados entre base y tapa;flexible;6;Sin veta;;Blanco Nube
+16;Lateral;780;560;18;0,45;0,45;0;0;780;559,1;No;;;2 bordes — el frontal y el trasero (los que quedan a la vista); arriba y abajo van capturados entre base y tapa;flexible;2;Sin veta;;Blanco Nube RH
+17;Lateral;664;320;18;0,45;0,45;0;0;664;319,1;Si;;;2 bordes — el frontal y el trasero (los que quedan a la vista); arriba y abajo van capturados entre base y tapa;flexible;8;Sin veta;;Blanco Nube
+18;Lateral;664;320;18;0,45;0,45;0;0;664;319,1;Si;;;2 bordes — el frontal y el trasero (los que quedan a la vista); arriba y abajo van capturados entre base y tapa;flexible;2;A lo largo de L;;Rovere
+19;Lateral Cajón;184;450;18;0,45;0;0;0;184;449,6;No;;;1 borde — el frontal (visible al abrir el cajón);flexible;6;Sin veta;;Blanco Nube
+20;Listón de fijación del relleno;780;60;18;0;0;0;0;780;60;No;;;Sin canto (queda oculto dentro del mueble);;2;Sin veta;;Blanco Nube
+21;Listón de fijación del relleno;700;60;18;0;0;0;0;700;60;No;;;Sin canto (queda oculto dentro del mueble);;2;Sin veta;;Blanco Nube
+22;Perfil Gola Intermedio C (aluminio);564;74;26;0;0;0;0;564;74;No;;;aluminio — sin canto;flexible;2;Sin veta;;Perfil de aluminio
+23;Perfil Gola Superior J (aluminio);764;72;26;0;0;0;0;764;72;No;;;aluminio — sin canto;flexible;1;Sin veta;;Perfil de aluminio
+24;Perfil Gola Superior J (aluminio);564;72;26;0;0;0;0;564;72;No;;;aluminio — sin canto;flexible;2;Sin veta;;Perfil de aluminio
+25;Perfil Gola Superior J (aluminio);414;72;26;0;0;0;0;414;72;No;;;aluminio — sin canto;flexible;2;Sin veta;;Perfil de aluminio
+26;Puerta Der;728;396;18;1;1;1;1;726;394;No;2;Derecho;4 bordes (perímetro completo);rígido;1;A lo largo de L;;Rovere
+27;Puerta Der;728;296;18;1;1;1;1;726;294;No;2;Derecho;4 bordes (perímetro completo);rígido;1;A lo largo de L;;Rovere
+28;Puerta Der;710;396;18;1;1;1;1;708;394;No;2;Derecho;4 bordes (perímetro completo);rígido;1;A lo largo de L;;Rovere
+29;Puerta Der;710;296;18;1;1;1;1;708;294;No;2;Derecho;4 bordes (perímetro completo);rígido;1;A lo largo de L;;Rovere
+30;Puerta Izq;728;446;18;1;1;1;1;726;444;No;2;Izquierdo;4 bordes (perímetro completo);rígido;2;A lo largo de L;;Rovere
+31;Puerta Izq;728;396;18;1;1;1;1;726;394;No;2;Izquierdo;4 bordes (perímetro completo);rígido;1;A lo largo de L;;Rovere
+32;Puerta Izq;728;296;18;1;1;1;1;726;294;No;2;Izquierdo;4 bordes (perímetro completo);rígido;1;A lo largo de L;;Rovere
+33;Puerta Izq;710;446;18;1;1;1;1;708;444;No;2;Izquierdo;4 bordes (perímetro completo);rígido;2;A lo largo de L;;Rovere
+34;Puerta Izq;710;396;18;1;1;1;1;708;394;No;2;Izquierdo;4 bordes (perímetro completo);rígido;1;A lo largo de L;;Rovere
+35;Puerta Izq;710;296;18;1;1;1;1;708;294;No;2;Izquierdo;4 bordes (perímetro completo);rígido;1;A lo largo de L;;Rovere
+36;Refuerzo Trasero;764;100;18;0;0;0;0;764;100;No;;;Sin canto (queda oculto dentro del mueble);;1;Sin veta;;Blanco Nube RH
+37;Refuerzo Trasero;564;100;18;0;0;0;0;564;100;No;;;Sin canto (queda oculto dentro del mueble);;2;Sin veta;;Blanco Nube
+38;Refuerzo Trasero;414;100;18;0;0;0;0;414;100;No;;;Sin canto (queda oculto dentro del mueble);;2;Sin veta;;Blanco Nube
+39;Refuerzo Trasero (inferior);764;100;18;0;0;0;0;764;100;No;;;Sin canto (queda oculto dentro del mueble);;1;Sin veta;;Blanco Nube
+40;Refuerzo Trasero (inferior);564;100;18;0;0;0;0;564;100;No;;;Sin canto (queda oculto dentro del mueble);;1;A lo largo de L;;Rovere
+41;Refuerzo Trasero (inferior);564;100;18;0;0;0;0;564;100;No;;;Sin canto (queda oculto dentro del mueble);;1;Sin veta;;Blanco Nube
+42;Refuerzo Trasero (inferior);414;100;18;0;0;0;0;414;100;No;;;Sin canto (queda oculto dentro del mueble);;2;Sin veta;;Blanco Nube
+43;Refuerzo Trasero (medio);764;100;18;0;0;0;0;764;100;No;;;Sin canto (queda oculto dentro del mueble);;1;Sin veta;;Blanco Nube
+44;Refuerzo Trasero (medio);564;100;18;0;0;0;0;564;100;No;;;Sin canto (queda oculto dentro del mueble);;1;A lo largo de L;;Rovere
+45;Refuerzo Trasero (medio);564;100;18;0;0;0;0;564;100;No;;;Sin canto (queda oculto dentro del mueble);;1;Sin veta;;Blanco Nube
+46;Refuerzo Trasero (medio);414;100;18;0;0;0;0;414;100;No;;;Sin canto (queda oculto dentro del mueble);;2;Sin veta;;Blanco Nube
+47;Refuerzo Trasero (superior);764;100;18;0;0;0;0;764;100;No;;;Sin canto (queda oculto dentro del mueble);;1;Sin veta;;Blanco Nube
+48;Refuerzo Trasero (superior);564;100;18;0;0;0;0;564;100;No;;;Sin canto (queda oculto dentro del mueble);;1;A lo largo de L;;Rovere
+49;Refuerzo Trasero (superior);564;100;18;0;0;0;0;564;100;No;;;Sin canto (queda oculto dentro del mueble);;1;Sin veta;;Blanco Nube
+50;Refuerzo Trasero (superior);414;100;18;0;0;0;0;414;100;No;;;Sin canto (queda oculto dentro del mueble);;2;Sin veta;;Blanco Nube
+51;Relleno (filler) contra pared;780;50;18;0;0;0;0;780;50;No;;;Sin canto — se ajusta (escriba) contra el muro;flexible;2;A lo largo de L;;Rovere
+52;Relleno (filler) contra pared;700;50;18;0;0;0;0;700;50;No;;;Sin canto — se ajusta (escriba) contra el muro;flexible;2;A lo largo de L;;Rovere
+53;Respaldo;776;676;6;0;0;0;0;776;676;No;;;Sin canto (queda oculto dentro del mueble);;1;Sin veta;;Blanco Nube
+54;Respaldo;676;426;6;0;0;0;0;676;426;No;;;Sin canto (queda oculto dentro del mueble);;2;Sin veta;;Blanco Nube
+55;Respaldo;676;576;6;0;0;0;0;676;576;No;;;Sin canto (queda oculto dentro del mueble);;1;A lo largo de L;;Rovere
+56;Respaldo;676;576;6;0;0;0;0;676;576;No;;;Sin canto (queda oculto dentro del mueble);;1;Sin veta;;Blanco Nube
+57;Testero;501;184;18;0;0;0;0;501;184;No;;;Sin canto (queda oculto dentro del mueble);;3;Sin veta;;Blanco Nube
+58;Zócalo (corrido);1500;100;18;0,45;0;0;0;1500;99,6;No;;;1 borde — el superior;flexible;2;Sin veta;;Blanco Nube
+
+Herrajes;Especificacion;;;;;;;;;;;;;;;Cantidad
+Bisagra recta;Copa 35 mm · tapa todo el costado · HBM554-01 cierre lento;;;;;;;;;;;;;;;24
+Riel telescópico;45 cm · HRE126 o HRE320 de carga pesada;;;;;;;;;;;;;;;3
+Perfil gola L;aluminio · bajo el mesón · PERALM64N;;;;;;;;;;;;;;;2,72 m
+Perfil gola C;aluminio · entre dos frentes · PERALM63N;;;;;;;;;;;;;;;1,13 m
+Escuadra de gola;una en cada punta del perfil L · FIMFM65 / FIMFM65L;;;;;;;;;;;;;;;10
+Fijación de gola;para el perfil L · FIMFM65-1;;;;;;;;;;;;;;;10
+Pata;Regulable;;;;;;;;;;;;;;;22
+Herraje de cuelgue para alto (par);;;;;;;;;;;;;;;;5
+CF04 bandeja de escurrido para el platero — referencia pendiente;;;;;;;;;;;;;;;;1
+Platero escurridor 764 mm (2 niveles + bandeja);;;;;;;;;;;;;;;;1
+Mesón cuarzo blanco 2 cm (metros lineales);;;;;;;;;;;;;;;;3
+Haceb · Lavaplatos de sobreponer 1 poza con escurridor 80, escurridor a la derecha — recorte en el mesón 77 × 47 cm (equipo);;;;;;;;;;;;;;;;1
+Grifería (equipo);;;;;;;;;;;;;;;;1
+Haceb · Cubierta a gas 4 puestos 60 — recorte en el mesón 57 × 47,2 cm (equipo);;;;;;;;;;;;;;;;1
+Teka · Campana integrada (telescópica) de 60 cm (equipo);;;;;;;;;;;;;;;;1
+Tornillos para aglomerado 1½″;uniones y soportes (aprox.);;;;;;;;;;;;;;;258
+Soportes de entrepaño;uniones y soportes (aprox.);;;;;;;;;;;;;;;20

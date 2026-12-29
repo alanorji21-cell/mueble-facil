@@ -1,0 +1,1335 @@
+{
+ "codigo": "CLN-M",
+ "webgl": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+ "registro": [
+  {
+   "tipo": "no se pudo",
+   "texto": "Registrar el punto de gas (A=210 / H=60): no existe ese tipo de punto. Quedó en las notas."
+  },
+  {
+   "tipo": "no se pudo",
+   "texto": "Decir cómo abre la ventana (corrediza, proyectante o hacia adentro): la aplicación solo lo pregunta en las puertas."
+  },
+  {
+   "tipo": "prueba",
+   "texto": "Poza de 80 en el mueble de 80 → El lavaplatos no cabe: el recorte es de 770 mm y por dentro hay 764. Ensanche el mueble. | Punto de agua detrás de «A2 Lavaplatos», a 500 mm del piso. Verifique que no choque con cajones ni entrepaños. | Desagüe detrás de «A2 Lavaplatos», a 400 mm del piso. Verifique que no choque con cajones ni entrepaños."
+  },
+  {
+   "tipo": "cambio",
+   "texto": "A2: la poza de 80 cm no cabe en el mueble de 80. Se dejó la de 79 cm (dos pozas) para poder seguir. INCUMPLE lo pedido."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "A2 Lavaplatos: Punto de agua detrás de «A2 Lavaplatos», a 500 mm del piso. Verifique que no choque con cajones ni entrepaños."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "A2 Lavaplatos: Desagüe detrás de «A2 Lavaplatos», a 400 mm del piso. Verifique que no choque con cajones ni entrepaños."
+  },
+  {
+   "tipo": "rechazo",
+   "texto": "A4 Especiero 10 · Ancho = 100 mm: «100» no sirve. Va de 150 a 4000 mm. Sigue en 200."
+  },
+  {
+   "tipo": "cambio",
+   "texto": "A4: el especiero extraíble de 10 cm no se puede hacer (mínimo 15 cm). Se puso un relleno de 10 cm para que la línea cierre en 335 cm. INCUMPLE: el especiero falta."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "A6 Nevera Haceb BM 382: Toma eléctrica detrás de «A6 Nevera Haceb BM 382», a 1200 mm del piso. Deje cómo llegar a ella."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "a4 Alto de campana: Toma eléctrica detrás de «a4 Alto de campana», a 1900 mm del piso. Deje cómo llegar a ella."
+  },
+  {
+   "tipo": "no se pudo",
+   "texto": "a1 con esquina redondeada R20: no hay piezas curvas. Salió un alto abierto recto."
+  },
+  {
+   "tipo": "no se pudo",
+   "texto": "Mesón de madera: la cubierta de tablero toma siempre el color de las puertas (Agave) y se corta en un pedazo por mueble. No se puede escoger madera ni pedir una sola pieza, sellado o reborde."
+  },
+  {
+   "tipo": "no se pudo",
+   "texto": "Decir hacia dónde abre la nevera: no hay bisagra ni barrido de la puerta."
+  },
+  {
+   "tipo": "prueba",
+   "texto": "Campana corrida a la ventana (A=120) → «a4 Campana Kala 60» tapa parte de la ventana de «Pared del fondo»."
+  },
+  {
+   "tipo": "prueba",
+   "texto": "Alto a1 ensanchado a 80 cm (invade la ventana 30 cm) → «a1 Alto abierto» tapa parte de la ventana de «Pared del fondo»."
+  },
+  {
+   "tipo": "prueba",
+   "texto": "Nevera corrida contra la columna (A=275) → «A6 Lateral derecho nevera» y «A6 Nevera Haceb BM 382» se montan uno sobre otro. | «A6 Nevera Haceb BM 382» se cruza con «Columna existente»."
+  },
+  {
+   "tipo": "prueba",
+   "texto": "Grifería de 26 cm sobre el mesón con la ventana a 20 cm → la aplicación no dice nada"
+  }
+ ],
+ "consola": [],
+ "finales": [
+  {
+   "mueble": "A1 Botellero",
+   "avisos": [],
+   "notas": [
+    "Kit extraíble de botellero: compre el herraje antes de cortar y confirme el ancho libre (114 mm)."
+   ]
+  },
+  {
+   "mueble": "A2 Lavaplatos",
+   "avisos": [
+    "Punto de agua detrás de «A2 Lavaplatos», a 500 mm del piso. Verifique que no choque con cajones ni entrepaños.",
+    "Desagüe detrás de «A2 Lavaplatos», a 400 mm del piso. Verifique que no choque con cajones ni entrepaños."
+   ],
+   "notas": [
+    "Mesón: recorte de 760 de ancho × 420 de fondo, a 65 de la pared y con el centro a 400 del borde izquierdo del mueble (Lavaplatos de submontar, 2 pozas (Teka)).",
+    "Lavaplatos de submontar, 2 pozas (Teka): medidas de referencia. Confírmelas con la ficha del fabricante antes de cortar."
+   ]
+  },
+  {
+   "mueble": "A3 Gavetero 75",
+   "avisos": [],
+   "notas": []
+  },
+  {
+   "mueble": "A4 Relleno en lugar del especiero",
+   "avisos": [],
+   "notas": [
+    "El relleno se ajusta en obra: el canto va del lado de la puerta y el otro lado se recorta contra la pared."
+   ]
+  },
+  {
+   "mueble": "A5 Cocción",
+   "avisos": [],
+   "notas": [
+    "El recorte de la estufa pasa 3 mm sobre los tableros de los lados: rebájelos arriba 60 mm.",
+    "Mesón: recorte de 570 de ancho × 472 de fondo, a 69 de la pared y con el centro a 300 del borde izquierdo del mueble (Estufa a gas de 4 puestos, 60 (Haceb))."
+   ]
+  },
+  {
+   "mueble": "A6 Lateral izquierdo nevera",
+   "avisos": [],
+   "notas": []
+  },
+  {
+   "mueble": "A6 Lateral derecho nevera",
+   "avisos": [],
+   "notas": []
+  },
+  {
+   "mueble": "A6 Nevera Haceb BM 382",
+   "avisos": [],
+   "notas": [
+    "Nevera: medidas de referencia. Confírmelas con la ficha del fabricante antes de cortar."
+   ]
+  },
+  {
+   "mueble": "a6 Puente sobre nevera",
+   "avisos": [],
+   "notas": []
+  },
+  {
+   "mueble": "a1 Alto abierto",
+   "avisos": [],
+   "notas": []
+  },
+  {
+   "mueble": "a4 Alto de campana",
+   "avisos": [
+    "Toma eléctrica detrás de «a4 Alto de campana», a 1900 mm del piso. Deje cómo llegar a ella."
+   ],
+   "notas": []
+  },
+  {
+   "mueble": "a4 Campana Kala 60",
+   "avisos": [],
+   "notas": [
+    "Campana bajo alacena, 60 (Haceb): medidas de referencia. Confírmelas con la ficha del fabricante antes de cortar."
+   ]
+  }
+ ],
+ "barra": [],
+ "cuarto": [
+  "Punto de agua detrás de «A2 Lavaplatos», a 500 mm del piso. Verifique que no choque con cajones ni entrepaños.",
+  "Desagüe detrás de «A2 Lavaplatos», a 400 mm del piso. Verifique que no choque con cajones ni entrepaños.",
+  "Toma eléctrica detrás de «a4 Alto de campana», a 1900 mm del piso. Deje cómo llegar a ella."
+ ],
+ "reabre": true,
+ "difImportar": [],
+ "herrajes": [
+  [
+   "Bisagra recta",
+   "16 und"
+  ],
+  [
+   "Cubierta de piedra",
+   "0,06 m²"
+  ],
+  [
+   "Kit extraíble de botellero para 114 mm",
+   "1 und"
+  ],
+  [
+   "Manija",
+   "12 und"
+  ],
+  [
+   "Pata niveladora",
+   "16 und"
+  ],
+  [
+   "Riel para cajón de 500 mm",
+   "3 par"
+  ],
+  [
+   "Soporte de entrepaño",
+   "8 und"
+  ]
+ ],
+ "material": [
+  [
+   "Agave",
+   "20 mm",
+   "1,38 m²",
+   "0,4"
+  ],
+  [
+   "Agave",
+   "18 mm",
+   "7,18 m²",
+   "1,8"
+  ],
+  [
+   "Blanco Nevado",
+   "18 mm",
+   "0,05 m²",
+   "0"
+  ],
+  [
+   "Blanco Nube",
+   "18 mm",
+   "7,27 m²",
+   "1,9"
+  ],
+  [
+   "Blanco Nube RH",
+   "18 mm",
+   "1,48 m²",
+   "0,4"
+  ],
+  [
+   "Agave",
+   "6 mm",
+   "0,37 m²",
+   "0,1"
+  ],
+  [
+   "Blanco Nube",
+   "6 mm",
+   "2,51 m²",
+   "0,6"
+  ],
+  [
+   "Canto delgado (0,4 mm)",
+   "",
+   "32,9 m",
+   ""
+  ],
+  [
+   "Canto grueso (1 mm)",
+   "",
+   "39,3 m",
+   ""
+  ]
+ ],
+ "porMueble": [
+  "M1-08",
+  "M1-04",
+  "M1-09",
+  "M1-01 M1-02",
+  "M1-03",
+  "M1-06 M1-07",
+  "M1-05",
+  "M2-07",
+  "M2-04",
+  "M2-09 M2-10",
+  "M2-01 M2-02",
+  "M2-03",
+  "M2-05 M2-06",
+  "M2-08",
+  "M3-08",
+  "M3-04",
+  "M3-14 M3-20",
+  "M3-26",
+  "M3-01 M3-02",
+  "M3-03",
+  "M3-06 M3-07",
+  "M3-09 M3-10 M3-15 M3-16",
+  "M3-21 M3-22",
+  "M3-12 M3-18",
+  "M3-24",
+  "M3-11 M3-17",
+  "M3-23",
+  "M3-05",
+  "M3-13 M3-19 M3-25",
+  "M4-03",
+  "M4-01",
+  "M4-02",
+  "M5-08",
+  "M5-04",
+  "M5-10 M5-11",
+  "M5-01 M5-02",
+  "M5-03",
+  "M5-06 M5-07",
+  "M5-09",
+  "M5-05",
+  "M6-01",
+  "M7-01",
+  "M9-07 M9-08",
+  "M9-01 M9-02",
+  "M9-03",
+  "M9-05",
+  "M9-06",
+  "M9-04",
+  "M10-01 M10-02",
+  "M10-03",
+  "M10-05",
+  "M10-07",
+  "M10-06",
+  "M10-04",
+  "M11-07 M11-08",
+  "M11-01 M11-02",
+  "M11-03",
+  "M11-05",
+  "M11-06",
+  "M11-04"
+ ],
+ "piezas": [
+  [
+   "M1-01",
+   "Costado",
+   "780 × 560",
+   "780 × 559,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M1-02",
+   "Costado",
+   "780 × 560",
+   "780 × 559,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M1-03",
+   "Base",
+   "114 × 560",
+   "114 × 559,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M1-04",
+   "Zócalo",
+   "150 × 100",
+   "150 × 99",
+   "18",
+   "Agave",
+   "arriba"
+  ],
+  [
+   "M1-05",
+   "Trasero",
+   "756 × 126",
+   "756 × 126",
+   "6",
+   "Blanco Nube",
+   "Sin canto"
+  ],
+  [
+   "M1-06",
+   "Amarre superior",
+   "114 × 80",
+   "114 × 79,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M1-07",
+   "Amarre superior",
+   "114 × 80",
+   "114 × 79,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M1-08",
+   "Cubierta",
+   "150 × 600",
+   "148 × 599",
+   "20",
+   "Agave",
+   "frente, derecho, izquierdo"
+  ],
+  [
+   "M1-09",
+   "Frente del extraíble",
+   "776 × 146",
+   "774 × 144",
+   "18",
+   "Agave",
+   "Los 4 lados"
+  ],
+  [
+   "M2-01",
+   "Costado",
+   "780 × 560",
+   "780 × 559,6",
+   "18",
+   "Blanco Nube RH",
+   "frente"
+  ],
+  [
+   "M2-02",
+   "Costado",
+   "780 × 560",
+   "780 × 559,6",
+   "18",
+   "Blanco Nube RH",
+   "frente"
+  ],
+  [
+   "M2-03",
+   "Base",
+   "764 × 560",
+   "764 × 559,6",
+   "18",
+   "Blanco Nube RH",
+   "frente"
+  ],
+  [
+   "M2-04",
+   "Zócalo",
+   "800 × 100",
+   "800 × 99",
+   "18",
+   "Agave",
+   "arriba"
+  ],
+  [
+   "M2-05",
+   "Amarre superior parado",
+   "764 × 80",
+   "764 × 79,6",
+   "18",
+   "Blanco Nube RH",
+   "arriba"
+  ],
+  [
+   "M2-06",
+   "Amarre superior parado",
+   "764 × 80",
+   "764 × 79,6",
+   "18",
+   "Blanco Nube RH",
+   "arriba"
+  ],
+  [
+   "M2-07",
+   "Cubierta",
+   "800 × 600",
+   "798 × 599",
+   "20",
+   "Agave",
+   "frente, derecho, izquierdo"
+  ],
+  [
+   "M2-08",
+   "Refuerzo trasero",
+   "764 × 80",
+   "764 × 79,6",
+   "18",
+   "Blanco Nube RH",
+   "arriba"
+  ],
+  [
+   "M2-09",
+   "Puerta",
+   "776 × 396,5",
+   "774 × 394,5",
+   "18",
+   "Agave",
+   "Los 4 lados"
+  ],
+  [
+   "M2-10",
+   "Puerta",
+   "776 × 396,5",
+   "774 × 394,5",
+   "18",
+   "Agave",
+   "Los 4 lados"
+  ],
+  [
+   "M3-01",
+   "Costado",
+   "780 × 560",
+   "780 × 559,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M3-02",
+   "Costado",
+   "780 × 560",
+   "780 × 559,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M3-03",
+   "Base",
+   "714 × 560",
+   "714 × 559,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M3-04",
+   "Zócalo",
+   "750 × 100",
+   "750 × 99",
+   "18",
+   "Agave",
+   "arriba"
+  ],
+  [
+   "M3-05",
+   "Trasero",
+   "756 × 726",
+   "756 × 726",
+   "6",
+   "Blanco Nube",
+   "Sin canto"
+  ],
+  [
+   "M3-06",
+   "Amarre superior",
+   "714 × 80",
+   "714 × 79,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M3-07",
+   "Amarre superior",
+   "714 × 80",
+   "714 × 79,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M3-08",
+   "Cubierta",
+   "750 × 600",
+   "748 × 599",
+   "20",
+   "Agave",
+   "frente, derecho, izquierdo"
+  ],
+  [
+   "M3-09",
+   "Cajón: costado",
+   "500 × 258",
+   "500 × 257,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M3-10",
+   "Cajón: costado",
+   "500 × 258",
+   "500 × 257,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M3-11",
+   "Cajón: frente interior",
+   "651 × 258",
+   "651 × 257,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M3-12",
+   "Cajón: espaldar",
+   "651 × 258",
+   "651 × 257,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M3-13",
+   "Cajón: fondo",
+   "663 × 476",
+   "663 × 476",
+   "6",
+   "Blanco Nube",
+   "Sin canto"
+  ],
+  [
+   "M3-14",
+   "Frente de cajón",
+   "308 × 746",
+   "306 × 744",
+   "18",
+   "Agave",
+   "Los 4 lados"
+  ],
+  [
+   "M3-15",
+   "Cajón: costado",
+   "500 × 258",
+   "500 × 257,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M3-16",
+   "Cajón: costado",
+   "500 × 258",
+   "500 × 257,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M3-17",
+   "Cajón: frente interior",
+   "651 × 258",
+   "651 × 257,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M3-18",
+   "Cajón: espaldar",
+   "651 × 258",
+   "651 × 257,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M3-19",
+   "Cajón: fondo",
+   "663 × 476",
+   "663 × 476",
+   "6",
+   "Blanco Nube",
+   "Sin canto"
+  ],
+  [
+   "M3-20",
+   "Frente de cajón",
+   "308 × 746",
+   "306 × 744",
+   "18",
+   "Agave",
+   "Los 4 lados"
+  ],
+  [
+   "M3-21",
+   "Cajón: costado",
+   "500 × 104",
+   "500 × 103,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M3-22",
+   "Cajón: costado",
+   "500 × 104",
+   "500 × 103,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M3-23",
+   "Cajón: frente interior",
+   "651 × 104",
+   "651 × 103,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M3-24",
+   "Cajón: espaldar",
+   "651 × 104",
+   "651 × 103,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M3-25",
+   "Cajón: fondo",
+   "663 × 476",
+   "663 × 476",
+   "6",
+   "Blanco Nube",
+   "Sin canto"
+  ],
+  [
+   "M3-26",
+   "Frente de cajón",
+   "154 × 746",
+   "152 × 744",
+   "18",
+   "Agave",
+   "Los 4 lados"
+  ],
+  [
+   "M4-01",
+   "Relleno",
+   "776 × 100",
+   "776 × 99",
+   "18",
+   "Agave",
+   "derecho"
+  ],
+  [
+   "M4-02",
+   "Listón del relleno",
+   "776 × 60",
+   "776 × 60",
+   "18",
+   "Blanco Nevado",
+   "Sin canto"
+  ],
+  [
+   "M4-03",
+   "Zócalo",
+   "100 × 100",
+   "100 × 99",
+   "18",
+   "Agave",
+   "arriba"
+  ],
+  [
+   "M5-01",
+   "Costado",
+   "780 × 560",
+   "780 × 559,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M5-02",
+   "Costado",
+   "780 × 560",
+   "780 × 559,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M5-03",
+   "Base",
+   "564 × 560",
+   "564 × 559,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M5-04",
+   "Zócalo",
+   "600 × 100",
+   "600 × 99",
+   "18",
+   "Agave",
+   "arriba"
+  ],
+  [
+   "M5-05",
+   "Trasero",
+   "756 × 576",
+   "756 × 576",
+   "6",
+   "Blanco Nube",
+   "Sin canto"
+  ],
+  [
+   "M5-06",
+   "Amarre superior parado",
+   "564 × 80",
+   "564 × 79,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M5-07",
+   "Amarre superior parado",
+   "564 × 80",
+   "564 × 79,6",
+   "18",
+   "Blanco Nube",
+   "arriba"
+  ],
+  [
+   "M5-08",
+   "Cubierta",
+   "600 × 600",
+   "598 × 599",
+   "20",
+   "Agave",
+   "frente, derecho, izquierdo"
+  ],
+  [
+   "M5-09",
+   "Entrepaño",
+   "564 × 516",
+   "564 × 515,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M5-10",
+   "Puerta",
+   "776 × 296,5",
+   "774 × 294,5",
+   "18",
+   "Agave",
+   "Los 4 lados"
+  ],
+  [
+   "M5-11",
+   "Puerta",
+   "776 × 296,5",
+   "774 × 294,5",
+   "18",
+   "Agave",
+   "Los 4 lados"
+  ],
+  [
+   "M6-01",
+   "Panel lateral",
+   "2400 × 750",
+   "2399 × 749",
+   "18",
+   "Agave",
+   "frente, arriba"
+  ],
+  [
+   "M7-01",
+   "Panel lateral",
+   "2400 × 750",
+   "2399 × 749",
+   "18",
+   "Agave",
+   "frente, arriba"
+  ],
+  [
+   "M9-01",
+   "Costado",
+   "364 × 600",
+   "364 × 599,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M9-02",
+   "Costado",
+   "364 × 600",
+   "364 × 599,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M9-03",
+   "Base",
+   "614 × 600",
+   "613,2 × 599,6",
+   "18",
+   "Blanco Nube",
+   "frente, derecho, izquierdo"
+  ],
+  [
+   "M9-04",
+   "Trasero",
+   "376 × 590",
+   "376 × 590",
+   "6",
+   "Blanco Nube",
+   "Sin canto"
+  ],
+  [
+   "M9-05",
+   "Tapa",
+   "614 × 600",
+   "613,2 × 599,6",
+   "18",
+   "Blanco Nube",
+   "frente, derecho, izquierdo"
+  ],
+  [
+   "M9-06",
+   "Refuerzo para colgar",
+   "578 × 80",
+   "578 × 80",
+   "18",
+   "Blanco Nube",
+   "Sin canto"
+  ],
+  [
+   "M9-07",
+   "Puerta",
+   "396 × 303,5",
+   "394 × 301,5",
+   "18",
+   "Agave",
+   "Los 4 lados"
+  ],
+  [
+   "M9-08",
+   "Puerta",
+   "396 × 303,5",
+   "394 × 301,5",
+   "18",
+   "Agave",
+   "Los 4 lados"
+  ],
+  [
+   "M10-01",
+   "Costado",
+   "764 × 320",
+   "764 × 319,6",
+   "18",
+   "Agave",
+   "frente"
+  ],
+  [
+   "M10-02",
+   "Costado",
+   "764 × 320",
+   "764 × 319,6",
+   "18",
+   "Agave",
+   "frente"
+  ],
+  [
+   "M10-03",
+   "Base",
+   "500 × 320",
+   "499,2 × 319,6",
+   "18",
+   "Agave",
+   "frente, derecho, izquierdo"
+  ],
+  [
+   "M10-04",
+   "Trasero",
+   "776 × 476",
+   "776 × 476",
+   "6",
+   "Agave",
+   "Sin canto"
+  ],
+  [
+   "M10-05",
+   "Tapa",
+   "500 × 320",
+   "499,2 × 319,6",
+   "18",
+   "Agave",
+   "frente, derecho, izquierdo"
+  ],
+  [
+   "M10-06",
+   "Refuerzo para colgar",
+   "464 × 80",
+   "464 × 80",
+   "18",
+   "Agave",
+   "Sin canto"
+  ],
+  [
+   "M10-07",
+   "Entrepaño",
+   "464 × 276",
+   "464 × 275,6",
+   "18",
+   "Agave",
+   "frente"
+  ],
+  [
+   "M11-01",
+   "Costado",
+   "444 × 320",
+   "444 × 319,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M11-02",
+   "Costado",
+   "444 × 320",
+   "444 × 319,6",
+   "18",
+   "Blanco Nube",
+   "frente"
+  ],
+  [
+   "M11-03",
+   "Base",
+   "600 × 320",
+   "599,2 × 319,6",
+   "18",
+   "Blanco Nube",
+   "frente, derecho, izquierdo"
+  ],
+  [
+   "M11-04",
+   "Trasero",
+   "456 × 576",
+   "456 × 576",
+   "6",
+   "Blanco Nube",
+   "Sin canto"
+  ],
+  [
+   "M11-05",
+   "Tapa",
+   "600 × 320",
+   "599,2 × 319,6",
+   "18",
+   "Blanco Nube",
+   "frente, derecho, izquierdo"
+  ],
+  [
+   "M11-06",
+   "Refuerzo para colgar",
+   "564 × 80",
+   "564 × 80",
+   "18",
+   "Blanco Nube",
+   "Sin canto"
+  ],
+  [
+   "M11-07",
+   "Puerta",
+   "476 × 296,5",
+   "474 × 294,5",
+   "18",
+   "Agave",
+   "Los 4 lados"
+  ],
+  [
+   "M11-08",
+   "Puerta",
+   "476 × 296,5",
+   "474 × 294,5",
+   "18",
+   "Agave",
+   "Los 4 lados"
+  ]
+ ],
+ "planBien": true,
+ "plan": [
+  "M2-07",
+  "M3-08",
+  "M5-08",
+  "M1-08",
+  "M6-01",
+  "M7-01",
+  "M9-08",
+  "M5-10",
+  "M5-11",
+  "M10-07",
+  "M3-14",
+  "M3-20",
+  "M3-26",
+  "M2-09",
+  "M2-10",
+  "M10-01",
+  "M10-02",
+  "M10-03",
+  "M10-05",
+  "M9-07",
+  "M11-07",
+  "M11-08",
+  "M1-09",
+  "M2-04",
+  "M4-01",
+  "M3-04",
+  "M5-04",
+  "M1-04",
+  "M4-03",
+  "M10-06",
+  "M4-02",
+  "M1-01",
+  "M1-02",
+  "M5-01",
+  "M5-02",
+  "M3-01",
+  "M3-02",
+  "M3-03",
+  "M9-03",
+  "M9-05",
+  "M3-23",
+  "M3-24",
+  "M9-06",
+  "M11-06",
+  "M5-06",
+  "M5-07",
+  "M1-06",
+  "M1-07",
+  "M5-03",
+  "M5-09",
+  "M9-01",
+  "M9-02",
+  "M11-03",
+  "M11-05",
+  "M3-11",
+  "M3-12",
+  "M3-17",
+  "M3-18",
+  "M11-01",
+  "M11-02",
+  "M3-09",
+  "M3-10",
+  "M3-15",
+  "M3-16",
+  "M1-03",
+  "M3-06",
+  "M3-07",
+  "M3-21",
+  "M3-22",
+  "M2-01",
+  "M2-02",
+  "M2-03",
+  "M2-05",
+  "M2-06",
+  "M2-08",
+  "M10-04",
+  "M3-05",
+  "M9-04",
+  "M5-05",
+  "M11-04",
+  "M3-13",
+  "M3-19",
+  "M3-25",
+  "M1-05"
+ ],
+ "fuera": [],
+ "laminas": [
+  "Agave de 20 mm: 1 lámina",
+  "Agave de 18 mm: 2 láminas",
+  "Blanco Nevado de 18 mm: 1 lámina",
+  "Blanco Nube de 18 mm: 2 láminas",
+  "Blanco Nube RH de 18 mm: 1 lámina",
+  "Agave de 6 mm: 1 lámina",
+  "Blanco Nube de 6 mm: 1 lámina"
+ ],
+ "sinPrecio": [
+  "Agave de 20 mm",
+  "Agave de 18 mm",
+  "Blanco Nevado de 18 mm",
+  "Blanco Nube de 18 mm",
+  "Blanco Nube RH de 18 mm",
+  "Agave de 6 mm",
+  "Blanco Nube de 6 mm",
+  "Canto delgado",
+  "Canto grueso",
+  "Bisagra recta",
+  "Cubierta de piedra",
+  "Kit extraíble de botellero para 114 mm",
+  "Manija",
+  "Pata niveladora",
+  "Riel para cajón de 500 mm",
+  "Soporte de entrepaño",
+  "Mano de obra"
+ ],
+ "cot": {
+  "renglones": [
+   {
+    "cantidad": "0,36 láminas",
+    "nombre": "Agave de 20 mm",
+    "precio": "280.000",
+    "total": "$ 99.516"
+   },
+   {
+    "cantidad": "1,85 láminas",
+    "nombre": "Agave de 18 mm",
+    "precio": "280.000",
+    "total": "$ 517.603"
+   },
+   {
+    "cantidad": "0,01 láminas",
+    "nombre": "Blanco Nevado de 18 mm",
+    "precio": "280.000",
+    "total": "$ 3.358"
+   },
+   {
+    "cantidad": "1,87 láminas",
+    "nombre": "Blanco Nube de 18 mm",
+    "precio": "280.000",
+    "total": "$ 524.582"
+   },
+   {
+    "cantidad": "0,38 láminas",
+    "nombre": "Blanco Nube RH de 18 mm",
+    "precio": "280.000",
+    "total": "$ 107.074"
+   },
+   {
+    "cantidad": "0,1 láminas",
+    "nombre": "Agave de 6 mm",
+    "precio": "280.000",
+    "total": "$ 26.637"
+   },
+   {
+    "cantidad": "0,65 láminas",
+    "nombre": "Blanco Nube de 6 mm",
+    "precio": "280.000",
+    "total": "$ 181.064"
+   },
+   {
+    "cantidad": "32,94 m",
+    "nombre": "Canto delgado",
+    "precio": "1.500",
+    "total": "$ 49.407"
+   },
+   {
+    "cantidad": "39,3 m",
+    "nombre": "Canto grueso",
+    "precio": "2.500",
+    "total": "$ 98.260"
+   },
+   {
+    "cantidad": "16 und",
+    "nombre": "Bisagra recta",
+    "precio": "9.000",
+    "total": "$ 144.000"
+   },
+   {
+    "cantidad": "0,06 m²",
+    "nombre": "Cubierta de piedra",
+    "precio": "650.000",
+    "total": "$ 37.700"
+   },
+   {
+    "cantidad": "1 und",
+    "nombre": "Kit extraíble de botellero para 114 mm",
+    "precio": "180.000",
+    "total": "$ 180.000"
+   },
+   {
+    "cantidad": "12 und",
+    "nombre": "Manija",
+    "precio": "12.000",
+    "total": "$ 144.000"
+   },
+   {
+    "cantidad": "16 und",
+    "nombre": "Pata niveladora",
+    "precio": "2.500",
+    "total": "$ 40.000"
+   },
+   {
+    "cantidad": "3 par",
+    "nombre": "Riel para cajón de 500 mm",
+    "precio": "45.000",
+    "total": "$ 135.000"
+   },
+   {
+    "cantidad": "8 und",
+    "nombre": "Soporte de entrepaño",
+    "precio": "500",
+    "total": "$ 4.000"
+   },
+   {
+    "cantidad": "10 módulos",
+    "nombre": "Mano de obra por módulo",
+    "precio": "120.000",
+    "total": "$ 1.200.000"
+   },
+   {
+    "cantidad": "1",
+    "nombre": "Mano de obra general",
+    "precio": "500.000",
+    "total": "$ 500.000"
+   }
+  ],
+  "resumen": [
+   [
+    "Tableros",
+    "$ 1.459.833"
+   ],
+   [
+    "Canto",
+    "$ 147.667"
+   ],
+   [
+    "Herrajes y accesorios",
+    "$ 684.700"
+   ],
+   [
+    "Mano de obra",
+    "$ 1.700.000"
+   ],
+   [
+    "Otros costos",
+    "$ 0"
+   ],
+   [
+    "Costo",
+    "$ 3.992.200"
+   ],
+   [
+    "Ganancia",
+    "$ 1.197.660"
+   ],
+   [
+    "Valor estimado",
+    "$ 5.189.860"
+   ]
+  ],
+  "avisos": []
+ },
+ "avisosCorte": [],
+ "avisosEntrega": []
+}

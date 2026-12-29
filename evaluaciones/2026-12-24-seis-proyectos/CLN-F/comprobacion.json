@@ -1,0 +1,169 @@
+{
+ "codigo": "CLN-F",
+ "pruebas": [
+  {
+   "ok": true,
+   "prueba": "Piezas del modelo = lista (102 / 102), sin códigos repetidos",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Cada pieza una vez en el CSV",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Cada pieza una vez en la pantalla",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Una etiqueta por pieza",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Cada pieza está en la carpeta del taller",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Cada pieza una vez en el plan de corte (dibujo en pantalla)",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Medida de cada pieza = la del modelo; corte = terminado menos cantos",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Plan de corte: 102 piezas puestas sin montarse, con sierra, veta y cortes de lado a lado (lámina 2440 × 1830)",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Todas las piezas salen de la lámina",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Ninguna pieza atraviesa otra dentro de su mueble",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Ningún mueble atraviesa a otro",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Nada cruza columnas, vigas ni obstáculos",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Puertas y cajones abren sin chocar",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Cuentas de la cotización y valor de la propuesta",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Cerrar y abrir no cambia nada",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Importar el JSON en un navegador limpio da lo mismo",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Sin errores internos del navegador",
+   "detalle": [],
+   "cuantos": 0
+  }
+ ],
+ "uso": {
+  "tubos": [],
+  "entrepanos": [
+   "A4 Cocción: Entrepaño 564 × 516, a 481",
+   "A5 Base 40: Entrepaño 364 × 516, a 481",
+   "a3 Abierto: Entrepaño 414 × 276, a 1791",
+   "a5 Alto 40: Entrepaño 364 × 276, a 1791"
+  ],
+  "puertas": [
+   "a1 Puente sobre nevera: 303.5 × 396, borde de abajo a 2002, 1.6 kg",
+   "a1 Puente sobre nevera: 303.5 × 396, borde de abajo a 2002, 1.6 kg",
+   "A2 Lavaplatos: 396.5 × 776, borde de abajo a 102, 4 kg",
+   "A2 Lavaplatos: 396.5 × 776, borde de abajo a 102, 4 kg",
+   "A4 Cocción: 296.5 × 776, borde de abajo a 102, 3 kg",
+   "A4 Cocción: 296.5 × 776, borde de abajo a 102, 3 kg",
+   "A5 Base 40: 396 × 776, borde de abajo a 102, 4 kg",
+   "a2 Platero: 396.5 × 796, borde de abajo a 1402, 4.1 kg",
+   "a2 Platero: 396.5 × 796, borde de abajo a 1402, 4.1 kg",
+   "a4 Alto de campana: 296.5 × 476, borde de abajo a 1722, 1.8 kg",
+   "a4 Alto de campana: 296.5 × 476, borde de abajo a 1722, 1.8 kg",
+   "a5 Alto 40: 396 × 796, borde de abajo a 1402, 4.1 kg"
+  ],
+  "equipos": [
+   "A1 Nevera Haceb BM 382: {\"tipo\":\"nevera\",\"nombre\":\"Nevera\",\"caja\":{\"x\":0,\"y\":0,\"z\":0,\"dx\":600,\"dy\":1950,\"dz\":685}}",
+   "A2 Lavaplatos: {\"tipo\":\"lavaplatos\",\"nombre\":\"Lavaplatos de submontar, 1 poza (Teka)\",\"caja\":{\"x\":130,\"y\":900,\"z\":50,\"dx\":540,\"dy\":12,\"dz\":440}}",
+   "A4 Cocción: {\"tipo\":\"cubierta\",\"nombre\":\"Estufa a gas de 4 puestos, 60 (Haceb)\",\"caja\":{\"x\":0,\"y\":900,\"z\":50,\"dx\":600,\"dy\":12,\"dz\":510}}",
+   "a2 Platero: {\"tipo\":\"platero\",\"nombre\":\"Platero\",\"caja\":{\"x\":23,\"y\":78,\"z\":29,\"dx\":754,\"dy\":220,\"dz\":256},\"tapado\":true}",
+   "a4 Campana Kala 60: {\"tipo\":\"campana\",\"nombre\":\"Campana bajo alacena, 60 (Haceb)\",\"caja\":{\"x\":0,\"y\":0,\"z\":0,\"dx\":600,\"dy\":150,\"dz\":455}}"
+  ],
+  "izar": []
+ },
+ "puertas": 12,
+ "herrajes": [
+  [
+   "Bisagra recta",
+   "24 und"
+  ],
+  [
+   "Cubierta de piedra",
+   "1,38 m²"
+  ],
+  [
+   "Manija",
+   "15 und"
+  ],
+  [
+   "Pata niveladora",
+   "16 und"
+  ],
+  [
+   "Platero con bandeja para 764 mm",
+   "1 und"
+  ],
+  [
+   "Riel para cajón de 500 mm",
+   "3 par"
+  ],
+  [
+   "Soporte de entrepaño",
+   "16 und"
+  ]
+ ]
+}

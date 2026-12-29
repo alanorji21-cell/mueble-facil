@@ -1,0 +1,17 @@
+{
+  "personalizado-5.3.0": {
+    "version": "5.3.0",
+    "sha256 del HTML que lo generó": "4a0569fc0477d4b3530ff10e2171b4dd6c3b05de669fe1c788ab8befb43d2f99",
+    "sha256 del proyecto": "ff8ad0cdb5620bb5bc70f29d04790de19a53195d5aeee456e95d5233e8a64dea"
+  },
+  "personalizado-con-frentes-5.3.0": {
+    "version": "5.3.0",
+    "sha256 del HTML que lo generó": "4a0569fc0477d4b3530ff10e2171b4dd6c3b05de669fe1c788ab8befb43d2f99",
+    "sha256 del proyecto": "c30c0b00f1a047565a0b7a7b5cf253624dc1f26980778b00e4cbb02ac9fd2f8b"
+  },
+  "biblioteca-5.2.6": {
+    "version": "5.2.6",
+    "sha256 del HTML que lo generó": "72d9959ecc8f690d4be56cca1f0528f64df686b8d50d9197bca811859389b72a",
+    "sha256 del proyecto": "87a0052f59aa419eaeb49cdcbed009501cf84a1c988c917b7d186bc0074cba5d"
+  }
+}
