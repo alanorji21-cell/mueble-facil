@@ -1,0 +1,1619 @@
+{
+ "huella": "2nw7u1wd9k47",
+ "entregado": {
+  "piezas": "18ce44b360ba683fe9e3",
+  "avisos": [
+   "M1-08 «Entrepaño 08». Recorte rectangular de 120 a lo ancho × 80 en fondo, a 200 del borde derecho y a 0 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+   "M1-08 «Entrepaño 08». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio."
+  ],
+  "csv": "8590327cc6ca061f3648",
+  "pasos": "564ab338842e1d06d1ff",
+  "costo": "f9f516dd11ea6ae77d8f"
+ },
+ "azar": {
+  "1": {
+   "piezas": "411c32898fb77aee051c",
+   "avisos": [
+    "La puerta de «Puertas 06» mide 716,5 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "«Zócalo»: el recorte deja una tira de 9 mm, más angosta que el grueso del tablero (18): se parte. Llévelo hasta el borde o déjele más material.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "135512a6c98ff8c7fa52",
+   "pasos": "8c8ecd7ba38e87951065",
+   "costo": "4718de7e27708a8913be"
+  },
+  "2": {
+   "piezas": "b9746574b7367e65262b",
+   "avisos": [
+    "«División 09» se une a «Entrepaño 06», que es móvil. Póngalo fijo.",
+    "«División 09» sobresale 20 mm por delante de «Entrepaño 06».",
+    "«Entrepaño 06» tiene 1565 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 07» tiene 1565 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "La puerta de «Puertas 08» mide 796,5 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "«Tapa»: el recorte deja una tira de 1 mm, más angosta que el grueso del tablero (18): se parte. Llévelo hasta el borde o déjele más material.",
+    "«Entrepaño 07»: el recorte deja una tira de 12 mm, más angosta que el grueso del tablero (18): se parte. Llévelo hasta el borde o déjele más material.",
+    "M1-02 «Costado derecho». Recorte rectangular de 195 en fondo × 27 en alto, a 0 del borde de atrás y a 0 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-02 «Costado derecho». El recorte quita parte de la unión con M1-04 «Tapa»: revise tornillos, soportes y ranura en ese sitio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "e266e966e6755a5c1377",
+   "pasos": "23a21d25af477d963ef9",
+   "costo": "6532b4430870ac10f0fd"
+  },
+  "3": {
+   "piezas": "8cd41ce04c49ebe4c467",
+   "avisos": [
+    "«División 07» se une a «Entrepaño 06», que es móvil. Póngalo fijo.",
+    "«División 07» sobresale 20 mm por delante de «Entrepaño 06».",
+    "«Entrepaño 06» tiene 1550 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 08» tiene 1550 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "Entre «Entrepaño 06» y «Entrepaño 08» quedan 80 mm de alto, y el espacio necesita al menos 100.",
+    "Entre «Entrepaño 08» y «Tapa» quedan 79 mm de alto, y el espacio necesita al menos 100.",
+    "«División 07»: el recorte deja una tira de 4 mm, más angosta que el grueso del tablero (15): se parte. Llévelo hasta el borde o déjele más material.",
+    "M1-02 «Costado derecho». Recorte rectangular de 144 en fondo × 72 en alto, a 95 del borde de atrás y a 0 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-02 «Costado derecho». El recorte quita parte de la unión con M1-04 «Tapa»: revise tornillos, soportes y ranura en ese sitio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "fdb124bb5ff702575a86",
+   "pasos": "a206c935c0b1a1a4bed8",
+   "costo": "d4fe73c9adf945c4c248"
+  },
+  "4": {
+   "piezas": "623a6821afe87ceb897b",
+   "avisos": [
+    "Los cajones de «Cajones 08» miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio."
+   ],
+   "csv": "0cbf866cd459bbad52d7",
+   "pasos": "46529a19d6f476811649",
+   "costo": "dab2a6144a52e32e0b52"
+  },
+  "5": {
+   "piezas": "f08f1ca0817fb788b3b3",
+   "avisos": [
+    "«Entrepaño 08» tiene 1499 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "La puerta de «Puertas 07» mide 763,5 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 181 en fondo × 72 en alto, a 0 del borde de adelante y a 0 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-04 «Tapa»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-05 «Trasero». Recorte rectangular de 64 a lo ancho × 35 en alto, a 0 del borde derecho y a 94 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-05 «Trasero». El recorte quita parte de la unión con M1-02 «Costado»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "cfb50a74322ac14de63d",
+   "pasos": "0450ee1c92121120430b",
+   "costo": "b20f5beca5ed610a1389"
+  },
+  "6": {
+   "piezas": "d0973a81a64c25a513b8",
+   "avisos": [
+    "«Trasero»: el recorte se sale de la pieza: necesita 200 × 361 mm desde esa esquina y la pieza mide 1287 × 322.",
+    "M1-03 «Base». Recorte rectangular de 134 a lo ancho × 107 en fondo, a 0 del borde derecho y a 91 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-02 «Costado»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "fdd352e46714860aef02",
+   "pasos": "0da221c459b4fd32c2d5",
+   "costo": "419aa5720d71d0f66a51"
+  },
+  "7": {
+   "piezas": "0bfa600c9fe3ee91e736",
+   "avisos": [
+    "Entre «Base» y «Entrepaño 08» quedan 87 mm de alto, y el espacio necesita al menos 100.",
+    "Entre «Entrepaño 08» y «Entrepaño 07» quedan 87 mm de alto, y el espacio necesita al menos 100.",
+    "Entre «Entrepaño 07» y «Entrepaño 09» quedan 87 mm de alto, y el espacio necesita al menos 100.",
+    "Entre «Entrepaño 09» y «Tapa» quedan 87 mm de alto, y el espacio necesita al menos 100.",
+    "M1-03 «Base». Recorte rectangular de 73 a lo ancho × 196 en fondo, a 0 del borde derecho y a 59 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-02 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-06 «Zócalo»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-04 «Tapa». Recorte rectangular de 157 a lo ancho × 33 en fondo, a 0 del borde derecho y a 58 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-04 «Tapa». El recorte quita parte de la unión con M1-02 «Costado»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "eb8d866f6cd517486b5c",
+   "pasos": "7d788278e2e3eb6f0e85",
+   "costo": "73ecf99ecc3ea5cb0230"
+  },
+  "8": {
+   "piezas": "385a477464ec568cbe9b",
+   "avisos": [
+    "«Zócalo»: el recorte se sale de la pieza: necesita 303 × 239 mm desde esa esquina y la pieza mide 698 × 80.",
+    "«Entrepaño 08» y «Cajones 07» quedan en el mismo sitio. Mueva uno de los dos.",
+    "«Entrepaño 09» y «Cajones 07» quedan en el mismo sitio. Mueva uno de los dos.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 145 en fondo × 36 en alto, a 0 del borde de adelante y a 32 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-06 «Zócalo»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-02 «Costado derecho». Recorte rectangular de 102 en fondo × 85 en alto, a 89 del borde de atrás y a 0 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-02 «Costado derecho». El recorte quita parte de la unión con M1-04 «Tapa»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "d71c0708ffecab54ad25",
+   "pasos": "d2865cac36832cf76815",
+   "costo": "82a75eee03c5cffed09c"
+  },
+  "9": {
+   "piezas": "5f8fa79bbc9def6ccdb1",
+   "avisos": [
+    "«División 07» se une a «Entrepaño 06», que es móvil. Póngalo fijo.",
+    "«División 07» sobresale 20 mm por delante de «Entrepaño 06».",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "9faeddf08f006f88f53b",
+   "pasos": "b25312fb5568031ba2f1",
+   "costo": "bcda113bf8543e8ea6a6"
+  },
+  "10": {
+   "piezas": "6fd37ec3c4caddf7c188",
+   "avisos": [
+    "«División 08» se une a «Entrepaño 07», que es móvil. Póngalo fijo.",
+    "«División 09» se une a «Entrepaño 07», que es móvil. Póngalo fijo.",
+    "«División 08» sobresale 20 mm por delante de «Entrepaño 07».",
+    "«División 09» sobresale 20 mm por delante de «Entrepaño 07».",
+    "«Entrepaño 07» tiene 1217 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "M1-03 «Base». Recorte rectangular de 188 a lo ancho × 48 en fondo, a 89 del borde izquierdo y a 58 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "78a2b6c99774186a8fe2",
+   "pasos": "b94e94c6e3f8a5a2ce93",
+   "costo": "b2fb31279c2cb4b6523f"
+  },
+  "11": {
+   "piezas": "daab3333bbdfe352e3f7",
+   "avisos": [
+    "M1-07 «Entrepaño 07». Recorte rectangular de 127 a lo ancho × 124 en fondo, a 0 del borde izquierdo y a 0 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-07 «Entrepaño 07». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "b143a2896d9f9cc477c4",
+   "pasos": "25d12abc08d55b9b19ca",
+   "costo": "87a922fc0979bf6b60cb"
+  },
+  "12": {
+   "piezas": "68e198e78cdce29fc13a",
+   "avisos": [
+    "M1-04 «Tapa». Recorte rectangular de 164 a lo ancho × 200 en fondo, a 103 del borde derecho y a 130 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-05 «Trasero». Recorte rectangular de 92 a lo ancho × 30 en alto, a 0 del borde izquierdo y a 0 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-05 «Trasero». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-05 «Trasero». El recorte quita parte de la unión con M1-04 «Tapa»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "41dead32a3c27c5a6e15",
+   "pasos": "d28d5fbb3f089eb2e6bb",
+   "costo": "2bd0f4e15faa1739e6e8"
+  },
+  "13": {
+   "piezas": "a7930cf77dfaf4db58c1",
+   "avisos": [
+    "M1-07 «División 07». Recorte rectangular de 98 en fondo × 138 en alto, a 115 del borde de adelante y a 25 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "c95760ab79a95481e012",
+   "pasos": "bcf195c435cca2efd250",
+   "costo": "db9efe0e9f82cd3f3fe5"
+  },
+  "14": {
+   "piezas": "e61c86fa92d98125dd38",
+   "avisos": [
+    "«Puertas 07» y «Cajones 09» quedan en el mismo sitio. Mueva uno de los dos.",
+    "M1-03 «Base». Recorte rectangular de 32 a lo ancho × 136 en fondo, a 0 del borde derecho y a 85 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-02 «Costado»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "1dd6654e53d2d4352ed5",
+   "pasos": "1a2623d525f218486c4a",
+   "costo": "14c37892033146a2f70f"
+  },
+  "15": {
+   "piezas": "df9c364709056362b472",
+   "avisos": [
+    "«División 09» se une a «Entrepaño 08», que es móvil. Póngalo fijo.",
+    "«División 09» sobresale 20 mm por delante de «Entrepaño 08».",
+    "«Entrepaño 08» tiene 827 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 10» tiene 827 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "Los cajones de «Cajones 07» miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+    "«Entrepaño 08» y «Cajones 07» quedan en el mismo sitio. Mueva uno de los dos.",
+    "«División 09» y «Cajones 07» quedan en el mismo sitio. Mueva uno de los dos.",
+    "«Entrepaño 10» y «Cajones 07» quedan en el mismo sitio. Mueva uno de los dos.",
+    "M1-03 «Base». Recorte rectangular de 174 a lo ancho × 84 en fondo, a 0 del borde derecho y a 190 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-02 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-04 «Tapa». Recorte rectangular de 127 a lo ancho × 85 en fondo, a 0 del borde izquierdo y a 0 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-04 «Tapa». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-04 «Tapa». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-08 «Entrepaño 08». Recorte rectangular de 150 a lo ancho × 130 en fondo, a 0 del borde derecho y a 19 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-08 «Entrepaño 08». El recorte quita parte de la unión con M1-02 «Costado»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "5cbf7a6161a112abf8ef",
+   "pasos": "32b77b315295e856612f",
+   "costo": "005fbd4a8928f88e2e65"
+  },
+  "16": {
+   "piezas": "04b75ef5b56104a2549b",
+   "avisos": [
+    "Los cajones de «Cajones 07» miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+    "«Zócalo»: el recorte se sale de la pieza: necesita 136 × 243 mm desde esa esquina y la pieza mide 1417 × 80.",
+    "M1-02 «Costado derecho». Recorte rectangular de 172 en fondo × 81 en alto, a 0 del borde de adelante y a 84 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-02 «Costado derecho». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-05 «Trasero». Recorte rectangular de 166 a lo ancho × 164 en alto, a 130 del borde derecho y a 96 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "0b604921c5e295137d36",
+   "pasos": "28cfecce0fb1d5f1cf90",
+   "costo": "ac2f58af188bfba6630a"
+  },
+  "17": {
+   "piezas": "5ba5faeb9db32b45234c",
+   "avisos": [
+    "«Entrepaño 07» tiene 1486 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 08» tiene 1486 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 09» tiene 1486 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "La puerta de «Puertas 10» mide 754 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "M1-03 «Base». Recorte rectangular de 141 a lo ancho × 120 en fondo, a 0 del borde izquierdo y a 97 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-07 «Entrepaño 07». Recorte rectangular de 28 a lo ancho × 61 en fondo, a 0 del borde izquierdo y a 127 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-07 «Entrepaño 07». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-09 «Entrepaño 09». Recorte rectangular de 151 a lo ancho × 36 en fondo, a 22 del borde derecho y a 0 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-09 «Entrepaño 09». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "33f30bbbb81b12402ee4",
+   "pasos": "f933a10e1f54f0c8d5c1",
+   "costo": "5d5ad2c8e21b1bdf6288"
+  },
+  "18": {
+   "piezas": "ec79f0a6e76c281c32b3",
+   "avisos": [
+    "«División 08» se une a «Entrepaño 07», que es móvil. Póngalo fijo.",
+    "«División 08» sobresale 20 mm por delante de «Entrepaño 07».",
+    "«Entrepaño 07» tiene 1067 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "M1-04 «Tapa». Recorte rectangular de 108 a lo ancho × 40 en fondo, a 18 del borde izquierdo y a 139 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-07 «Entrepaño 07». Recorte rectangular de 70 a lo ancho × 75 en fondo, a 0 del borde derecho y a 41 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-07 «Entrepaño 07». El recorte quita parte de la unión con M1-02 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "3b2970edc2ecef0799d6",
+   "pasos": "493db9d68af0a3e4d1db",
+   "costo": "bfaf868bd409ea2b17f4"
+  },
+  "19": {
+   "piezas": "d9aab0cfea9055a5f353",
+   "avisos": [
+    "M1-03 «Base». Recorte rectangular de 111 a lo ancho × 149 en fondo, a 80 del borde izquierdo y a 0 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-05 «Zócalo»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-07 «Entrepaño 07». Recorte rectangular de 69 a lo ancho × 193 en fondo, a 0 del borde izquierdo y a 33 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-07 «Entrepaño 07». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "396dab8d9a1f2cca872b",
+   "pasos": "e78c94167ee737be643d",
+   "costo": "cbc5119aa2eba62b834b"
+  },
+  "20": {
+   "piezas": "b091cbf0e83d81272c31",
+   "avisos": [
+    "La puerta de «Puertas 07» mide 810,5 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "M1-03 «Base». Recorte rectangular de 76 a lo ancho × 46 en fondo, a 0 del borde izquierdo y a 42 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-05 «Trasero». Recorte rectangular de 75 a lo ancho × 54 en alto, a 183 del borde izquierdo y a 180 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "bf325afe5f2f8c788b76",
+   "pasos": "c099299ef5689575fba8",
+   "costo": "3a987e2444878efe2cbd"
+  },
+  "21": {
+   "piezas": "35961e89df7ac3adf89b",
+   "avisos": [
+    "«División 10» se une a «Entrepaño 08», que es móvil. Póngalo fijo.",
+    "«División 10» sobresale 20 mm por delante de «Entrepaño 08».",
+    "«Entrepaño 08» tiene 1118 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 09» tiene 1118 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "Los cajones de «Cajones 07» miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+    "«Zócalo»: el recorte se sale de la pieza: necesita 260 × 89 mm desde esa esquina y la pieza mide 1118 × 80.",
+    "«Entrepaño 08» y «Cajones 07» quedan en el mismo sitio. Mueva uno de los dos.",
+    "«Entrepaño 09» y «Cajones 07» quedan en el mismo sitio. Mueva uno de los dos.",
+    "«División 10» y «Cajones 07» quedan en el mismo sitio. Mueva uno de los dos.",
+    "M1-04 «Tapa». Recorte rectangular de 62 a lo ancho × 119 en fondo, a 111 del borde derecho y a 0 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-04 «Tapa». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "55730742ed992162fd80",
+   "pasos": "2cbfa202048a23c12e59",
+   "costo": "17fb73435379051d3893"
+  },
+  "22": {
+   "piezas": "c7630499a694c4730c3d",
+   "avisos": [
+    "«División 09» se une a «Entrepaño 07», que es móvil. Póngalo fijo.",
+    "«División 10» se une a «Entrepaño 07», que es móvil. Póngalo fijo.",
+    "«División 09» sobresale 20 mm por delante de «Entrepaño 07».",
+    "«División 10» sobresale 20 mm por delante de «Entrepaño 07».",
+    "«Entrepaño 07» tiene 1403 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "La puerta de «Puertas 08» mide 712,5 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "«Zócalo»: el recorte deja una tira de 13 mm, más angosta que el grueso del tablero (15): se parte. Llévelo hasta el borde o déjele más material.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 161 en fondo × 140 en alto, a 31 del borde de atrás y a 45 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-03 «Base». Recorte rectangular de 51 a lo ancho × 67 en fondo, a 0 del borde derecho y a 0 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-02 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-05 «Trasero». Recorte rectangular de 88 a lo ancho × 42 en alto, a 0 del borde izquierdo y a 0 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-05 «Trasero». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-05 «Trasero». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-09 «División 09». Recorte rectangular de 69 en fondo × 97 en alto, a 91 del borde de atrás y a 0 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-09 «División 09». El recorte quita parte de la unión con M1-07 «Entrepaño»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "68ae897c7399fe46506c",
+   "pasos": "16fdc34e71ffa1da8948",
+   "costo": "c396418687d93afd3722"
+  },
+  "23": {
+   "piezas": "bf03ec5ed577a9b9841f",
+   "avisos": [
+    "«Zócalo»: el recorte se sale de la pieza: necesita 125 × 143 mm desde esa esquina y la pieza mide 609 × 80.",
+    "M1-02 «Costado derecho». Recorte rectangular de 153 en fondo × 30 en alto, a 17 del borde de adelante y a 0 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-02 «Costado derecho». El recorte quita parte de la unión con M1-06 «Zócalo»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "8b49a58f80ab7180b762",
+   "pasos": "febd04a9a04ee9bd7250",
+   "costo": "4d79a5289f76240aa404"
+  },
+  "24": {
+   "piezas": "944dd9dec168626c42d1",
+   "avisos": [
+    "«Entrepaño 07» tiene 968 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Zócalo»: el recorte se sale de la pieza: necesita 150 × 344 mm desde esa esquina y la pieza mide 968 × 80."
+   ],
+   "csv": "e73cb53c7e7dd6ff9022",
+   "pasos": "3ca9f7e0faa64c3af69a",
+   "costo": "9c744baa9339a7a8b76b"
+  },
+  "25": {
+   "piezas": "b81fff02e5bfc63d162f",
+   "avisos": [
+    "«Entrepaño 07» tiene 1361 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "M1-04 «Tapa». Recorte rectangular de 91 a lo ancho × 102 en fondo, a 35 del borde izquierdo y a 0 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "0e7b8ee85ae370fd1192",
+   "pasos": "7f25320bbe5cd5035f96",
+   "costo": "c3215c8d2c821d206632"
+  },
+  "26": {
+   "piezas": "794ebb16ee1cd1a50966",
+   "avisos": [
+    "Los cajones de «Cajones 06» miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+    "M1-03 «Base». Recorte rectangular de 144 a lo ancho × 34 en fondo, a 0 del borde derecho y a 133 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-02 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "6253b6f97105ea4662a1",
+   "pasos": "a918853a7d0cff929076",
+   "costo": "122b7b94a41856be604b"
+  },
+  "27": {
+   "piezas": "48dd2387bd828979d73e",
+   "avisos": [
+    "«División 07» se une a «Entrepaño 06», que es móvil. Póngalo fijo.",
+    "«División 07» sobresale 20 mm por delante de «Entrepaño 06».",
+    "«Entrepaño 06» tiene 1075 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«División 07»: el recorte se sale de la pieza: necesita 164 × 341 mm desde esa esquina y la pieza mide 288 × 163.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "5c1bd7b8ecce6a7ed94d",
+   "pasos": "06b2e7c70b4ed7149891",
+   "costo": "0c4ee316ced9beea89c0"
+  },
+  "28": {
+   "piezas": "e14f29ba290f50bd4a1c",
+   "avisos": [
+    "«División 08» se une a «Entrepaño 07», que es móvil. Póngalo fijo.",
+    "«División 08» sobresale 20 mm por delante de «Entrepaño 07».",
+    "«Entrepaño 07» tiene 1107 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "«Zócalo»: el recorte se sale de la pieza: necesita 52 × 124 mm desde esa esquina y la pieza mide 1107 × 80."
+   ],
+   "csv": "54aa4f35bfae4869abf9",
+   "pasos": "89b91ac1daf5aca3c884",
+   "costo": "bf6f2fc507ee757c71c8"
+  },
+  "29": {
+   "piezas": "8d80d7b636a5b28ba3c6",
+   "avisos": [
+    "«Entrepaño 07» tiene 786 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 08» tiene 786 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Costado izquierdo»: el recorte deja una tira de 1 mm, más angosta que el grueso del tablero (15): se parte. Llévelo hasta el borde o déjele más material.",
+    "M1-02 «Costado derecho». Recorte rectangular de 71 en fondo × 35 en alto, a 0 del borde de adelante y a 0 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-02 «Costado derecho». El recorte quita parte de la unión con M1-04 «Tapa»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-03 «Base». Recorte rectangular de 76 a lo ancho × 179 en fondo, a 0 del borde derecho y a 63 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-02 «Costado»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "618521f6c9968c3c30e4",
+   "pasos": "23aac7a9c6c95f012266",
+   "costo": "3618a3dea77397aa4df8"
+  },
+  "30": {
+   "piezas": "17c44319ea542fdec7fb",
+   "avisos": [
+    "«Entrepaño 08» tiene 1762 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "Los cajones de «Cajones 07» miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+    "«Entrepaño 08» y «Cajones 07» quedan en el mismo sitio. Mueva uno de los dos."
+   ],
+   "csv": "3768a32f305d65bf837e",
+   "pasos": "a4643b58020b182bc5a2",
+   "costo": "f6e2a4c163589b35ab53"
+  },
+  "31": {
+   "piezas": "6083161c673842b1e929",
+   "avisos": [],
+   "csv": "527cb0b3d1eff74ed1d5",
+   "pasos": "7b6bf05a2803559bedb3",
+   "costo": "2febdd646e18f56b0c17"
+  },
+  "32": {
+   "piezas": "cd8c72ac22c2e04fa5d4",
+   "avisos": [
+    "«Zócalo»: el recorte se sale de la pieza: necesita 158 × 261 mm desde esa esquina y la pieza mide 1045 × 80.",
+    "M1-03 «Base». Recorte rectangular de 138 a lo ancho × 126 en fondo, a 0 del borde izquierdo y a 0 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-06 «Zócalo»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-07 «División 07». Recorte rectangular de 29 en fondo × 27 en alto, a 180 del borde de atrás y a 165 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-08 «Entrepaño 08». Recorte rectangular de 183 a lo ancho × 135 en fondo, a 0 del borde izquierdo y a 140 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-08 «Entrepaño 08». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "465b81d051f23f0bb654",
+   "pasos": "74be7444270d1b20e4ea",
+   "costo": "3ef5845f435a1c4edc70"
+  },
+  "33": {
+   "piezas": "4e6a0aff9633fb3c9766",
+   "avisos": [
+    "«Entrepaño 07» tiene 1296 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 08» tiene 1296 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "La puerta de «Puertas 09» mide 659 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "M1-03 «Base». Recorte rectangular de 69 a lo ancho × 171 en fondo, a 126 del borde derecho y a 0 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-06 «Zócalo»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-04 «Tapa». Recorte rectangular de 96 a lo ancho × 143 en fondo, a 111 del borde derecho y a 166 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "760f5c4b3cef68672ec1",
+   "pasos": "33987ac09adc107bae11",
+   "costo": "4784844f7443f7bcfa3a"
+  },
+  "34": {
+   "piezas": "e9aa83b30a0d37d7c8db",
+   "avisos": [
+    "«Entrepaño 07» tiene 1380 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 09» tiene 1380 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 10» tiene 1380 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "La puerta de «Puertas 08» mide 701 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "M1-03 «Base». Recorte rectangular de 55 a lo ancho × 62 en fondo, a 102 del borde izquierdo y a 0 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-04 «Tapa». Recorte rectangular de 86 a lo ancho × 144 en fondo, a 100 del borde derecho y a 0 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-04 «Tapa». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "eefca78eba931ac1a144",
+   "pasos": "76de6f8d0fc9d636300d",
+   "costo": "4a7011c68fa48cf2ff2e"
+  },
+  "35": {
+   "piezas": "1ef7e350ac0acf994d2f",
+   "avisos": [
+    "«Zócalo»: el recorte se sale de la pieza: necesita 122 × 139 mm desde esa esquina y la pieza mide 475 × 80.",
+    "M1-02 «Costado derecho». Recorte rectangular de 157 en fondo × 61 en alto, a 0 del borde de adelante y a 0 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-02 «Costado derecho». El recorte quita parte de la unión con M1-04 «Tapa»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-05 «Trasero». Recorte rectangular de 61 a lo ancho × 199 en alto, a 94 del borde izquierdo y a 37 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "849406bcca02aa1106d8",
+   "pasos": "068281f3ed572c6f8aae",
+   "costo": "be764135bc463743cb85"
+  },
+  "36": {
+   "piezas": "a2e6b1a629f0755ab63c",
+   "avisos": [
+    "«Entrepaño 06» tiene 1904 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 08» tiene 1904 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "La puerta de «Puertas 07» mide 963 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "M1-03 «Base». Recorte rectangular de 192 a lo ancho × 199 en fondo, a 176 del borde derecho y a 0 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-04 «Tapa». Recorte rectangular de 116 a lo ancho × 25 en fondo, a 50 del borde izquierdo y a 0 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-05 «Zócalo». Recorte rectangular de 56 a lo ancho × 28 en alto, a 0 del borde derecho y a 33 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-05 «Zócalo». El recorte quita parte de la unión con M1-02 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "13556761bc1186517028",
+   "pasos": "e8b813c01f4215bce84d",
+   "costo": "f160bad237273e756cc3"
+  },
+  "37": {
+   "piezas": "68505706090e039a01a2",
+   "avisos": [
+    "No cabe un riel de cajón de «Cajones 08»: el más corto es de 250 mm y quedan 239. Aumente el fondo del mueble.",
+    "«Zócalo»: el recorte se sale de la pieza: necesita 124 × 195 mm desde esa esquina y la pieza mide 1238 × 80.",
+    "M1-04 «Tapa». Recorte rectangular de 155 a lo ancho × 40 en fondo, a 177 del borde derecho y a 45 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "935c082ca8afea5450f0",
+   "pasos": "a72480303ed32e30056c",
+   "costo": "3b2ba8003d7b4b97cc7c"
+  },
+  "38": {
+   "piezas": "c8b56e35f97743ea9b4c",
+   "avisos": [
+    "«División 07» se une a «Entrepaño 06», que es móvil. Póngalo fijo.",
+    "«División 07» sobresale 20 mm por delante de «Entrepaño 06».",
+    "«Entrepaño 06» tiene 1545 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "M1-04 «Tapa». Recorte rectangular de 193 a lo ancho × 129 en fondo, a 95 del borde derecho y a 22 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "d3ed227aff4932e391c3",
+   "pasos": "0f98129c65bf7eb0c6a0",
+   "costo": "1687bc1676b8f4f178b3"
+  },
+  "39": {
+   "piezas": "920e9883ac01dd5eb037",
+   "avisos": [
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "8be63822ea0ff865ec8e",
+   "pasos": "86677c964035c3f8e646",
+   "costo": "06c552a43d23d7bb8786"
+  },
+  "40": {
+   "piezas": "1bf14102909de2e69106",
+   "avisos": [
+    "La puerta de «Puertas 07» mide 725,5 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "«Puertas 07» y «Cajones 10» quedan en el mismo sitio. Mueva uno de los dos.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 83 en fondo × 194 en alto, a 0 del borde de atrás y a 0 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-09 «División 09». Recorte rectangular de 197 en fondo × 27 en alto, a 0 del borde de adelante y a 144 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "fb5d8fc6b63c7d39ba0e",
+   "pasos": "7b63e04f5535f3dbfab5",
+   "costo": "a00a6756cafa14ad6f2a"
+  },
+  "41": {
+   "piezas": "ffe72769b54a1ed6a33f",
+   "avisos": [
+    "«División 08» se une a «Entrepaño 07», que es móvil. Póngalo fijo.",
+    "«División 08» sobresale 20 mm por delante de «Entrepaño 07».",
+    "«Entrepaño 07» tiene 1741 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "Los cajones de «Cajones 06» miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+    "«Entrepaño 07» y «Cajones 06» quedan en el mismo sitio. Mueva uno de los dos.",
+    "«División 08» y «Cajones 06» quedan en el mismo sitio. Mueva uno de los dos.",
+    "M1-08 «División 08». Recorte rectangular de 59 en fondo × 89 en alto, a 0 del borde de atrás y a 53 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "3af6db65d6f7cbb54195",
+   "pasos": "a91883973eac5917ed31",
+   "costo": "dac15e9e288a0c2ee35f"
+  },
+  "42": {
+   "piezas": "4a389319194d51b72923",
+   "avisos": [
+    "«Entrepaño 07» tiene 1366 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "La puerta de «Puertas 08» mide 697 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "«Zócalo»: el recorte se sale de la pieza: necesita 29 × 120 mm desde esa esquina y la pieza mide 1366 × 80.",
+    "M1-02 «Costado derecho». Recorte rectangular de 130 en fondo × 21 en alto, a 0 del borde de adelante y a 100 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-05 «Trasero». Recorte rectangular de 115 a lo ancho × 25 en alto, a 0 del borde derecho y a 37 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-05 «Trasero». El recorte quita parte de la unión con M1-02 «Costado»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "57c76fb6980bc167b4db",
+   "pasos": "45d6af1653881f91345e",
+   "costo": "c7cc45f270138a22784e"
+  },
+  "43": {
+   "piezas": "5cfac016c020af267e33",
+   "avisos": [
+    "Los cajones de «Cajones 09» miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+    "«División 10» y «Cajones 09» quedan en el mismo sitio. Mueva uno de los dos.",
+    "M1-04 «Tapa». Recorte rectangular de 63 a lo ancho × 30 en fondo, a 73 del borde izquierdo y a 140 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "5477dfafa557c82813bd",
+   "pasos": "adc3d0896aec86211b50",
+   "costo": "d1cf819bc24730384f87"
+  },
+  "44": {
+   "piezas": "c700a7ae17013d09605c",
+   "avisos": [
+    "«Entrepaño 07» tiene 1718 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 08» tiene 1718 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "La puerta de «Puertas 09» mide 873 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "M1-03 «Base». Recorte rectangular de 113 a lo ancho × 113 en fondo, a 0 del borde derecho y a 83 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-02 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-07 «Entrepaño 07». Recorte rectangular de 68 a lo ancho × 55 en fondo, a 83 del borde izquierdo y a 87 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "bd9a9b1cd6ebfda7a9f3",
+   "pasos": "bebf9fa979c136c69aae",
+   "costo": "d7afbfff91992c77c5d9"
+  },
+  "45": {
+   "piezas": "8ea880b19c5b1916f13f",
+   "avisos": [
+    "M1-05 «Trasero». Recorte rectangular de 92 a lo ancho × 173 en alto, a 126 del borde derecho y a 51 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "922cdd1770b746a29e90",
+   "pasos": "3c976f4a01b0fc8fbcb9",
+   "costo": "14382f338cf0ffdb22e5"
+  },
+  "46": {
+   "piezas": "2827382bf952144d7049",
+   "avisos": [
+    "M1-04 «Tapa». Recorte rectangular de 27 a lo ancho × 70 en fondo, a 42 del borde derecho y a 0 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "e6f152a26a2898012ce4",
+   "pasos": "59317641d8389c95973b",
+   "costo": "0feb45964953d2a7adbe"
+  },
+  "47": {
+   "piezas": "2bc4983a0393cc39ce92",
+   "avisos": [
+    "«División 09» se une a «Entrepaño 08», que es móvil. Póngalo fijo.",
+    "«División 09» sobresale 20 mm por delante de «Entrepaño 08».",
+    "«Entrepaño 08» tiene 1408 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 10» tiene 1408 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "La puerta de «Puertas 07» mide 718 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 69 en fondo × 147 en alto, a 44 del borde de atrás y a 96 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-04 «Tapa». Recorte rectangular de 165 a lo ancho × 200 en fondo, a 156 del borde derecho y a 0 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-05 «Trasero». Recorte rectangular de 57 a lo ancho × 78 en alto, a 0 del borde izquierdo y a 65 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-05 «Trasero». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-10 «Entrepaño 10». Recorte rectangular de 78 a lo ancho × 176 en fondo, a 0 del borde izquierdo y a 0 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-10 «Entrepaño 10». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-10 «Entrepaño 10». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "6215ca3ebf70d2e0ba09",
+   "pasos": "679cf5aa314db4f9ceef",
+   "costo": "7d16bdd4447c54cf7730"
+  },
+  "48": {
+   "piezas": "7d16065d85a6619e63ce",
+   "avisos": [
+    "«Entrepaño 08» tiene 862 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "M1-02 «Costado derecho». Recorte rectangular de 59 en fondo × 57 en alto, a 0 del borde de adelante y a 166 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-04 «Tapa». Recorte rectangular de 78 a lo ancho × 72 en fondo, a 0 del borde izquierdo y a 0 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-04 «Tapa». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "328e19b942d9ea031f28",
+   "pasos": "ac820fccc8e09f29ec1f",
+   "costo": "3fc0d600f0fe89a91996"
+  },
+  "49": {
+   "piezas": "225b9806246af9ab00d1",
+   "avisos": [
+    "«Entrepaño 07» tiene 1031 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 176 en fondo × 88 en alto, a 133 del borde de atrás y a 0 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-04 «Tapa»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "f8e1bbb4ca38207e79f7",
+   "pasos": "46709d8cf0dbb060122d",
+   "costo": "80da61439e5449493667"
+  },
+  "50": {
+   "piezas": "d400b4a73476bd441134",
+   "avisos": [
+    "«Costado izquierdo»: el recorte deja una tira de 10 mm, más angosta que el grueso del tablero (15): se parte. Llévelo hasta el borde o déjele más material.",
+    "«Entrepaño 10» y «Cajones 09» quedan en el mismo sitio. Mueva uno de los dos.",
+    "M1-10 «Entrepaño 10». Recorte rectangular de 74 a lo ancho × 133 en fondo, a 55 del borde izquierdo y a 0 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-10 «Entrepaño 10». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "b584d47f62ed8eff7416",
+   "pasos": "63e860965cd40dd9e2ee",
+   "costo": "e8520133f2e220e0f81a"
+  },
+  "51": {
+   "piezas": "5f3551bf18dcfad2dd99",
+   "avisos": [
+    "Entre «Base» y «Entrepaño 08» quedan 96 mm de alto, y el espacio necesita al menos 100.",
+    "Entre «Entrepaño 08» y «Entrepaño 07» quedan 96 mm de alto, y el espacio necesita al menos 100.",
+    "«Zócalo»: el recorte se sale de la pieza: necesita 133 × 204 mm desde esa esquina y la pieza mide 691 × 80.",
+    "M1-08 «Entrepaño 08». Recorte rectangular de 188 a lo ancho × 161 en fondo, a 86 del borde derecho y a 0 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "d27460e8e1dd4ee5d21b",
+   "pasos": "6b39eda41eb5273ada9c",
+   "costo": "dd5e9c30fb9518cbfaa5"
+  },
+  "52": {
+   "piezas": "8b87d1580054f7b28421",
+   "avisos": [
+    "3 cajones no caben en 292 mm de alto de «Cajones 09». Quite cajones o deles más alto.",
+    "«Zócalo»: el recorte se sale de la pieza: necesita 138 × 137 mm desde esa esquina y la pieza mide 785 × 80.",
+    "M1-07 «División 07». Recorte rectangular de 99 en fondo × 148 en alto, a 180 del borde de adelante y a 58 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-07 «División 07». El recorte quita parte de la unión con M1-08 «Entrepaño»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "b8ceefb987b3e103d50c",
+   "pasos": "bb8a7f530034be5944e7",
+   "costo": "9f6e766b611e8c0c2308"
+  },
+  "53": {
+   "piezas": "65e220cd5d58359e3b86",
+   "avisos": [
+    "«Entrepaño 09»: el recorte deja una tira de 10 mm, más angosta que el grueso del tablero (18): se parte. Llévelo hasta el borde o déjele más material."
+   ],
+   "csv": "681c2970fc220f4ff2d4",
+   "pasos": "08eeca61a03e2412afe7",
+   "costo": "4c0f0c8e39b091f00ffd"
+  },
+  "54": {
+   "piezas": "c5c4424e233d00610124",
+   "avisos": [
+    "«Entrepaño 07» tiene 858 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 09» tiene 858 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 143 en fondo × 133 en alto, a 0 del borde de adelante y a 182 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "ce3cb349f01af2b6f3c2",
+   "pasos": "344a26c13adea0a7def7",
+   "costo": "82cdb5f5b48d3316a371"
+  },
+  "55": {
+   "piezas": "bfc0ebe6fb2c0dad0357",
+   "avisos": [
+    "«Entrepaño 07» tiene 1133 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 08» tiene 1133 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "«Zócalo»: el recorte se sale de la pieza: necesita 257 × 197 mm desde esa esquina y la pieza mide 1133 × 80.",
+    "M1-02 «Costado derecho». Recorte rectangular de 73 en fondo × 34 en alto, a 0 del borde de adelante y a 0 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-02 «Costado derecho». El recorte quita parte de la unión con M1-06 «Zócalo»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-03 «Base». Recorte rectangular de 143 a lo ancho × 63 en fondo, a 0 del borde izquierdo y a 0 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-04 «Tapa». Recorte rectangular de 81 a lo ancho × 189 en fondo, a 146 del borde izquierdo y a 0 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-04 «Tapa». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "b5386304c317242d7963",
+   "pasos": "d23b24359a13059b3b22",
+   "costo": "4b7210df56ffee4df7b3"
+  },
+  "56": {
+   "piezas": "5e4baccac0bbfa6b5796",
+   "avisos": [
+    "«Tapa»: el recorte deja una tira de 14 mm, más angosta que el grueso del tablero (15): se parte. Llévelo hasta el borde o déjele más material.",
+    "«Entrepaño 08» y «Cajones 07» quedan en el mismo sitio. Mueva uno de los dos.",
+    "M1-02 «Costado derecho». Recorte rectangular de 108 en fondo × 62 en alto, a 0 del borde de atrás y a 45 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-02 «Costado derecho». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-03 «Base». Recorte rectangular de 136 a lo ancho × 153 en fondo, a 190 del borde derecho y a 0 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-06 «Zócalo»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-05 «Trasero». Recorte rectangular de 122 a lo ancho × 32 en alto, a 95 del borde derecho y a 39 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "e864819e19938caad653",
+   "pasos": "f553cade2f3a42145921",
+   "costo": "996ced9a8765821e6eb6"
+  },
+  "57": {
+   "piezas": "67474b072fd4025121ba",
+   "avisos": [
+    "«Entrepaño 07» tiene 1570 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 08» tiene 1570 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 09» tiene 1570 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "M1-05 «Trasero». Recorte rectangular de 198 a lo ancho × 151 en alto, a 0 del borde derecho y a 136 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-05 «Trasero». El recorte quita parte de la unión con M1-02 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-05 «Trasero». El recorte quita parte de la unión con M1-09 «Entrepaño»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-07 «Entrepaño 07». Recorte rectangular de 126 a lo ancho × 164 en fondo, a 43 del borde izquierdo y a 0 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-08 «Entrepaño 08». Recorte rectangular de 95 a lo ancho × 61 en fondo, a 0 del borde izquierdo y a 0 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-08 «Entrepaño 08». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "bee2a7172810c0281f56",
+   "pasos": "9b17ca23f02d050e9ba7",
+   "costo": "51471b3fff5c26593f9e"
+  },
+  "58": {
+   "piezas": "aeeec7ab215bbd50a349",
+   "avisos": [
+    "«Entrepaño 06» tiene 1220 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "La puerta de «Puertas 07» mide 621 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "M1-04 «Tapa». Recorte rectangular de 111 a lo ancho × 191 en fondo, a 0 del borde izquierdo y a 0 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-04 «Tapa». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "83b5a8d2ea7d4a870ca5",
+   "pasos": "874147166b36859927d4",
+   "costo": "0c77e1d7ca96f78b0c39"
+  },
+  "59": {
+   "piezas": "2db4494825fd635e6ca0",
+   "avisos": [
+    "«División 09» se une a «Entrepaño 07», que es móvil. Póngalo fijo.",
+    "«División 09» sobresale 20 mm por delante de «Entrepaño 07».",
+    "«Entrepaño 07» tiene 1063 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 08» tiene 1063 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 123 en fondo × 144 en alto, a 117 del borde de adelante y a 0 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-05 «Trasero». Recorte rectangular de 117 a lo ancho × 161 en alto, a 0 del borde izquierdo y a 101 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-05 «Trasero». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-09 «División 09». Recorte rectangular de 65 en fondo × 86 en alto, a 26 del borde de atrás y a 138 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "caca0000b47eab1788f4",
+   "pasos": "e11d2e369b263600efb5",
+   "costo": "f41527c912b0ecae9d5c"
+  },
+  "60": {
+   "piezas": "b712d5ed2f4fcb221d08",
+   "avisos": [
+    "Los cajones de «Cajones 07» miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 138 en fondo × 98 en alto, a 76 del borde de adelante y a 0 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "1d67f2ec6c5004edbe46",
+   "pasos": "2ddad1c49005f266d5cc",
+   "costo": "01264a065910a7400e6a"
+  },
+  "61": {
+   "piezas": "5594cd64676c1eb26b1a",
+   "avisos": [
+    "«Entrepaño 07» tiene 1286 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 08» tiene 1286 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical."
+   ],
+   "csv": "fd71872098ee42b1c0a5",
+   "pasos": "209f79ba25e879f1a3b1",
+   "costo": "19d8f71607103b32ccfd"
+  },
+  "62": {
+   "piezas": "628e2352fa90b779822e",
+   "avisos": [
+    "Los cajones de «Cajones 07» miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+    "«Zócalo»: el recorte se sale de la pieza: necesita 180 × 191 mm desde esa esquina y la pieza mide 1591 × 80."
+   ],
+   "csv": "6e5832ff75ba99c27366",
+   "pasos": "f8ecf490317624e62c76",
+   "costo": "67c92ab7292d4b186198"
+  },
+  "63": {
+   "piezas": "aeb77249ea10341d06f8",
+   "avisos": [
+    "«Entrepaño 07» tiene 830 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 09» tiene 830 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 159 en fondo × 43 en alto, a 0 del borde de atrás y a 67 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-02 «Costado derecho». Recorte rectangular de 111 en fondo × 187 en alto, a 0 del borde de adelante y a 0 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-02 «Costado derecho». El recorte quita parte de la unión con M1-04 «Tapa»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "296ee0812f2b78c376e2",
+   "pasos": "09c8e672d5ed0a9dd50a",
+   "costo": "c49373915a6b06d7f546"
+  },
+  "64": {
+   "piezas": "cbfa56c7cc5946393d44",
+   "avisos": [
+    "«Entrepaño 07» tiene 1739 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "La puerta de «Puertas 06» mide 880,5 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "M1-02 «Costado derecho». Recorte rectangular de 109 en fondo × 189 en alto, a 0 del borde de adelante y a 117 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "7f4f04e4c343e33d36c5",
+   "pasos": "5fe7148109c865377dc3",
+   "costo": "b1b276d3a0613219a915"
+  },
+  "65": {
+   "piezas": "89dec8732b81af7baf7d",
+   "avisos": [
+    "M1-02 «Costado derecho». Recorte rectangular de 154 en fondo × 174 en alto, a 0 del borde de atrás y a 184 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-02 «Costado derecho». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "a3fbd792cff9ebe8ae75",
+   "pasos": "ceb37a496dbd7f427fa8",
+   "costo": "1d18ed6bfa89c0f782c0"
+  },
+  "66": {
+   "piezas": "bdc48a38a5eb3e5f0071",
+   "avisos": [
+    "«Zócalo»: el recorte se sale de la pieza: necesita 141 × 312 mm desde esa esquina y la pieza mide 682 × 80.",
+    "«Entrepaño 10»: el recorte se sale de la pieza: necesita 188 × 212 mm desde esa esquina y la pieza mide 157 × 337.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 87 en fondo × 136 en alto, a 0 del borde de atrás y a 171 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-10 «Entrepaño»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-03 «Base». Recorte rectangular de 104 a lo ancho × 70 en fondo, a 0 del borde izquierdo y a 0 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-06 «Zócalo»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-08 «División 08». Recorte rectangular de 105 en fondo × 89 en alto, a 0 del borde de adelante y a 101 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-08 «División 08». El recorte quita parte de la unión con M1-10 «Entrepaño»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "00c45e845eed549ce599",
+   "pasos": "bd1fe4b12a69a17ffa71",
+   "costo": "4a7b45d033b69858b416"
+  },
+  "67": {
+   "piezas": "4d67f559ba2743fc8428",
+   "avisos": [
+    "«División 10» se une a «Entrepaño 07», que es móvil. Póngalo fijo.",
+    "«División 10» sobresale 20 mm por delante de «Entrepaño 07».",
+    "«Entrepaño 07» tiene 1943 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 08» tiene 1943 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "La puerta de «Puertas 09» mide 982,5 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "M1-05 «Trasero». Recorte rectangular de 89 a lo ancho × 35 en alto, a 0 del borde izquierdo y a 106 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-05 «Trasero». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-08 «Entrepaño 08». Recorte rectangular de 158 a lo ancho × 166 en fondo, a 0 del borde derecho y a 55 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-08 «Entrepaño 08». El recorte quita parte de la unión con M1-02 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-10 «División 10». Recorte rectangular de 30 en fondo × 196 en alto, a 180 del borde de atrás y a 164 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "e7d3da0b83733850c530",
+   "pasos": "5d263b53d8f1fc22c448",
+   "costo": "a0d9ee587a284ad3a320"
+  },
+  "68": {
+   "piezas": "8f859d403ef81eaf2dfd",
+   "avisos": [
+    "«Entrepaño 07» tiene 1010 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "M1-03 «Base». Recorte rectangular de 67 a lo ancho × 173 en fondo, a 0 del borde derecho y a 0 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-02 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-06 «Zócalo»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "678671956fe9a0184895",
+   "pasos": "d8e69e71e0f766e4335d",
+   "costo": "008511954798a46ab54d"
+  },
+  "69": {
+   "piezas": "5624bd5b4fd6897806af",
+   "avisos": [
+    "La puerta de «Puertas 06» mide 843,5 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "Los cajones de «Cajones 08» miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+    "«Puertas 06» y «Cajones 08» quedan en el mismo sitio. Mueva uno de los dos.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "6a3fb77516de60caa7eb",
+   "pasos": "43f871f43daacda72012",
+   "costo": "9c629e037e67e9fd5862"
+  },
+  "70": {
+   "piezas": "acc41bd8405c2fd40226",
+   "avisos": [
+    "M1-04 «Tapa». Recorte rectangular de 145 a lo ancho × 47 en fondo, a 17 del borde izquierdo y a 0 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-06 «División 06». Recorte rectangular de 189 en fondo × 102 en alto, a 50 del borde de adelante y a 0 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-06 «División 06». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "9e0dfa5b2c55bb724eac",
+   "pasos": "95bcea4a36104bb33bbe",
+   "costo": "d334870742c8c0dd156c"
+  },
+  "71": {
+   "piezas": "f7c85adea07f3dd8207f",
+   "avisos": [],
+   "csv": "12d01837c90ea68e8711",
+   "pasos": "4f1691ac999bdb4908be",
+   "costo": "d6ad998645260f8f8543"
+  },
+  "72": {
+   "piezas": "8f387f67418b357f58f8",
+   "avisos": [
+    "M1-04 «Tapa». Recorte rectangular de 135 a lo ancho × 97 en fondo, a 0 del borde izquierdo y a 97 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-04 «Tapa». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-05 «Trasero». Recorte rectangular de 161 a lo ancho × 177 en alto, a 0 del borde derecho y a 0 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-05 «Trasero». El recorte quita parte de la unión con M1-02 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-05 «Trasero». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "834b573a5435ab926760",
+   "pasos": "5198f80dc225b44c1e6f",
+   "costo": "a0c2cb4677f7e4c4b8ac"
+  },
+  "73": {
+   "piezas": "c57df81701e9a7636da7",
+   "avisos": [
+    "«Entrepaño 06» tiene 1591 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Costado izquierdo»: el recorte se lleva toda la unión con M1-05 «Zócalo», que queda sin apoyo. Muévalo o hágalo más pequeño.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 129 en fondo × 92 en alto, a 25 del borde de adelante y a 0 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-02 «Costado derecho». Recorte rectangular de 172 en fondo × 124 en alto, a 34 del borde de atrás y a 0 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-02 «Costado derecho». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-04 «Tapa». Recorte rectangular de 114 a lo ancho × 146 en fondo, a 0 del borde derecho y a 194 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-04 «Tapa». El recorte quita parte de la unión con M1-02 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "a85acf65a12d20be5c66",
+   "pasos": "8b2106c24307924dbf75",
+   "costo": "ac30c547f1a1fb45dc19"
+  },
+  "74": {
+   "piezas": "addd9345fe4c494fab35",
+   "avisos": [
+    "«División 08» y «Cajones 07» quedan en el mismo sitio. Mueva uno de los dos.",
+    "M1-06 «Zócalo». Recorte rectangular de 138 a lo ancho × 49 en alto, a 53 del borde izquierdo y a 0 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "3eb5b6b784210a662347",
+   "pasos": "94b7b646a7697c362be9",
+   "costo": "bdb997a4f144e3ad4da0"
+  },
+  "75": {
+   "piezas": "5cae641fea41168c1313",
+   "avisos": [
+    "Los cajones de «Cajones 07» miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+    "«División 08» y «Cajones 07» quedan en el mismo sitio. Mueva uno de los dos.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 168 en fondo × 149 en alto, a 158 del borde de atrás y a 0 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-02 «Costado derecho». Recorte rectangular de 43 en fondo × 39 en alto, a 110 del borde de adelante y a 0 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-02 «Costado derecho». El recorte quita parte de la unión con M1-04 «Tapa»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-03 «Base». Recorte rectangular de 33 a lo ancho × 126 en fondo, a 0 del borde derecho y a 0 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-02 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-06 «Zócalo»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-04 «Tapa». Recorte rectangular de 139 a lo ancho × 110 en fondo, a 199 del borde izquierdo y a 0 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-04 «Tapa». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "92a443931a2bdf776222",
+   "pasos": "5c23dbf68e24e8bac554",
+   "costo": "d021835bf143ba567020"
+  },
+  "76": {
+   "piezas": "5da11f6d1c4835fe31b8",
+   "avisos": [
+    "«Entrepaño 06» tiene 1143 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 07» tiene 1143 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "M1-04 «Tapa». Recorte rectangular de 76 a lo ancho × 107 en fondo, a 108 del borde derecho y a 0 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-07 «Entrepaño 07». Recorte rectangular de 85 a lo ancho × 131 en fondo, a 171 del borde derecho y a 0 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "fd9b90335fd657b0415a",
+   "pasos": "e299155d10d9b5c6f2a6",
+   "costo": "3179cfebb9d56bf6ae3f"
+  },
+  "77": {
+   "piezas": "a46e599f01982c67ae4c",
+   "avisos": [
+    "Los cajones de «Cajones 07» miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+    "«División 08»: el recorte deja una tira de 2 mm, más angosta que el grueso del tablero (15): se parte. Llévelo hasta el borde o déjele más material.",
+    "«División 08» y «Cajones 07» quedan en el mismo sitio. Mueva uno de los dos.",
+    "«División 09» y «Cajones 07» quedan en el mismo sitio. Mueva uno de los dos.",
+    "M1-06 «Zócalo». Recorte rectangular de 72 a lo ancho × 65 en alto, a 83 del borde izquierdo y a 0 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "476e66ddec84eea5cecf",
+   "pasos": "dd6640feb4c74d276304",
+   "costo": "340cedfd81f7a3789403"
+  },
+  "78": {
+   "piezas": "2d47559c4a89ea576ef4",
+   "avisos": [
+    "«Entrepaño 06» tiene 1268 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 07» tiene 1268 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 08» tiene 1268 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 09» tiene 1268 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "Entre «Base» y «Entrepaño 09» quedan 92 mm de alto, y el espacio necesita al menos 100.",
+    "Entre «Entrepaño 09» y «Entrepaño 07» quedan 91 mm de alto, y el espacio necesita al menos 100.",
+    "«Zócalo»: el recorte se sale de la pieza: necesita 242 × 272 mm desde esa esquina y la pieza mide 1268 × 80.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 97 en fondo × 155 en alto, a 0 del borde de atrás y a 0 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-04 «Tapa»: revise tornillos, soportes y ranura en ese sitio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "45738d869ad32defe238",
+   "pasos": "591693149c43b6648024",
+   "costo": "c69c00f46b6ebc43325a"
+  },
+  "79": {
+   "piezas": "49266d1b8c773a0fdabc",
+   "avisos": [
+    "«División 06»: el recorte deja una tira de 10 mm, más angosta que el grueso del tablero (15): se parte. Llévelo hasta el borde o déjele más material.",
+    "M1-03 «Base». Recorte rectangular de 96 a lo ancho × 196 en fondo, a 49 del borde izquierdo y a 142 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-07 «División vertical»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-05 «Zócalo». Recorte rectangular de 196 a lo ancho × 32 en alto, a 181 del borde derecho y a 0 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "372c4da536ed8c7d0ca7",
+   "pasos": "69e55f3c40faa43c33f9",
+   "costo": "934588703798560025a2"
+  },
+  "80": {
+   "piezas": "a0f1c9f98fa038a9a185",
+   "avisos": [
+    "«Entrepaño 08» tiene 816 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "La puerta de «Puertas 06» mide 834,5 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "«Puertas 06» y «Puertas 09» quedan en el mismo sitio. Mueva uno de los dos.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 68 en fondo × 102 en alto, a 103 del borde de adelante y a 0 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "dd7b00cc255ad9a442e8",
+   "pasos": "46e00a6ae6366f762790",
+   "costo": "9089d0801b49dee448cf"
+  },
+  "81": {
+   "piezas": "5950724ae6c40c07cb66",
+   "avisos": [
+    "Los cajones de «Cajones 07» miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+    "«Tapa»: el recorte deja una tira de 16 mm, más angosta que el grueso del tablero (18): se parte. Llévelo hasta el borde o déjele más material.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 130 en fondo × 46 en alto, a 35 del borde de atrás y a 188 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». Recorte rectangular de 141 a lo ancho × 103 en fondo, a 0 del borde izquierdo y a 173 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "647669d0e565042b26cd",
+   "pasos": "38949d7c49be9aa7fda7",
+   "costo": "1f5c33998f951adb6571"
+  },
+  "82": {
+   "piezas": "c96361695e6c895a6f01",
+   "avisos": [
+    "«Entrepaño 08» tiene 1600 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "Los cajones de «Cajones 07» miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+    "«Entrepaño 08» y «Cajones 07» quedan en el mismo sitio. Mueva uno de los dos.",
+    "M1-08 «Entrepaño 08». Recorte rectangular de 113 a lo ancho × 182 en fondo, a 0 del borde derecho y a 32 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-08 «Entrepaño 08». El recorte quita parte de la unión con M1-02 «Costado»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "8b60383c253da641f9d4",
+   "pasos": "54337e459f90941f5c31",
+   "costo": "02dcb840834aeeea98f4"
+  },
+  "83": {
+   "piezas": "f5baaf96f70fa82f5859",
+   "avisos": [
+    "«Entrepaño 06» tiene 1523 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 07» tiene 1523 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "«Zócalo»: el recorte se sale de la pieza: necesita 157 × 172 mm desde esa esquina y la pieza mide 1523 × 80.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 162 en fondo × 147 en alto, a 168 del borde de adelante y a 0 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-04 «Tapa»: revise tornillos, soportes y ranura en ese sitio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "a94b60f5fabf99e5aaff",
+   "pasos": "76d235f1be5802c2d0eb",
+   "costo": "2f9a277d5219387df801"
+  },
+  "84": {
+   "piezas": "7a7d35faab5a3ffad3b3",
+   "avisos": [
+    "«Entrepaño 06» tiene 1151 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "a370ee2e0061a92340e4",
+   "pasos": "2be6f5d8118bbd37038d",
+   "costo": "bdfc4b1402701adc36be"
+  },
+  "85": {
+   "piezas": "5fb8a3c7adf618a00389",
+   "avisos": [
+    "«División 08» se une a «Entrepaño 07», que es móvil. Póngalo fijo.",
+    "«División 08» sobresale 20 mm por delante de «Entrepaño 07».",
+    "«Entrepaño 07» tiene 1141 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "M1-08 «División 08». Recorte rectangular de 115 en fondo × 45 en alto, a 160 del borde de adelante y a 0 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-08 «División 08». El recorte quita parte de la unión con M1-07 «Entrepaño»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "de78c669b4625999d1a1",
+   "pasos": "e5e8713d37f699b1516e",
+   "costo": "978d75fce43df28f7bf9"
+  },
+  "86": {
+   "piezas": "c6de0da0a221196efb3d",
+   "avisos": [
+    "M1-04 «Tapa». Recorte rectangular de 150 a lo ancho × 43 en fondo, a 0 del borde izquierdo y a 26 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-04 «Tapa». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-06 «Zócalo». Recorte rectangular de 164 a lo ancho × 56 en alto, a 0 del borde derecho y a 0 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-06 «Zócalo». El recorte quita parte de la unión con M1-02 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-06 «Zócalo». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-07 «Entrepaño 07». Recorte rectangular de 39 a lo ancho × 48 en fondo, a 79 del borde derecho y a 158 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "e909fe541ac12f8c4dd2",
+   "pasos": "46ce2754ec262dba47b4",
+   "costo": "131bc3309ca2b9fdeac1"
+  },
+  "87": {
+   "piezas": "8eb898f231cb9586aa22",
+   "avisos": [
+    "«Zócalo»: el recorte se sale de la pieza: necesita 168 × 289 mm desde esa esquina y la pieza mide 533 × 80."
+   ],
+   "csv": "5ef0d95255ba24d511dd",
+   "pasos": "2f490d0611c42433f369",
+   "costo": "dc068fea3048f49267f2"
+  },
+  "88": {
+   "piezas": "b1653b717c4890889450",
+   "avisos": [
+    "«Entrepaño 07» tiene 1727 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 08» tiene 1727 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 131 en fondo × 105 en alto, a 0 del borde de atrás y a 88 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-03 «Base». Recorte rectangular de 20 a lo ancho × 200 en fondo, a 0 del borde izquierdo y a 56 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-05 «Trasero». Recorte rectangular de 181 a lo ancho × 105 en alto, a 83 del borde derecho y a 0 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-05 «Trasero». El recorte quita parte de la unión con M1-04 «Tapa»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-08 «Entrepaño 08». Recorte rectangular de 147 a lo ancho × 177 en fondo, a 0 del borde izquierdo y a 0 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-08 «Entrepaño 08». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "faa9405af18965e1f523",
+   "pasos": "c4cd01050b1cadd96841",
+   "costo": "162d96cee7025a6c65f2"
+  },
+  "89": {
+   "piezas": "ae2c181463f32f2639e2",
+   "avisos": [
+    "Los cajones de «Cajones 07» miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+    "«Zócalo»: el recorte se sale de la pieza: necesita 22 × 181 mm desde esa esquina y la pieza mide 1851 × 80.",
+    "M1-03 «Base». Recorte rectangular de 44 a lo ancho × 190 en fondo, a 35 del borde derecho y a 0 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-04 «Tapa». Recorte rectangular de 37 a lo ancho × 137 en fondo, a 175 del borde derecho y a 54 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-05 «Trasero». Recorte rectangular de 103 a lo ancho × 150 en alto, a 7 del borde derecho y a 0 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-05 «Trasero». El recorte quita parte de la unión con M1-04 «Tapa»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "05f6e4347eb5a07eb3aa",
+   "pasos": "5efb88e43b2d4a0d1327",
+   "costo": "441d0173643da66c28fd"
+  },
+  "90": {
+   "piezas": "db62dafd3a55cf6f9a1f",
+   "avisos": [
+    "«División 07» se une a «Entrepaño 06», que es móvil. Póngalo fijo.",
+    "«División 08» se une a «Entrepaño 06», que es móvil. Póngalo fijo.",
+    "«División 07» sobresale 20 mm por delante de «Entrepaño 06».",
+    "«División 08» sobresale 20 mm por delante de «Entrepaño 06».",
+    "M1-07 «División 07». Recorte rectangular de 111 en fondo × 74 en alto, a 0 del borde de adelante y a 104 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "cad0398efd9db489991c",
+   "pasos": "c677c08a3d9595e9e718",
+   "costo": "94fbc2f53e7c1270d097"
+  },
+  "91": {
+   "piezas": "a33cff16f7eaac83599d",
+   "avisos": [
+    "«División 08» se une a «Entrepaño 07», que es móvil. Póngalo fijo.",
+    "«División 08» sobresale 20 mm por delante de «Entrepaño 07».",
+    "«Entrepaño 07» tiene 1468 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 09» tiene 1468 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "Entre «Base» y «Entrepaño 10» quedan 75 mm de alto, y el espacio necesita al menos 100.",
+    "Entre «Entrepaño 10» y «Entrepaño 07» quedan 74 mm de alto, y el espacio necesita al menos 100.",
+    "Entre «Entrepaño 07» y «Entrepaño 09» quedan 75 mm de alto, y el espacio necesita al menos 100.",
+    "Entre «Entrepaño 09» y «Tapa» quedan 74 mm de alto, y el espacio necesita al menos 100.",
+    "M1-02 «Costado derecho». Recorte rectangular de 176 en fondo × 166 en alto, a 110 del borde de atrás y a 0 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-02 «Costado derecho». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-04 «Tapa». Recorte rectangular de 197 a lo ancho × 149 en fondo, a 102 del borde izquierdo y a 19 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-04 «Tapa». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-05 «Trasero». Recorte rectangular de 61 a lo ancho × 70 en alto, a 199 del borde derecho y a 184 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-10 «Entrepaño 10». Recorte rectangular de 160 a lo ancho × 169 en fondo, a 63 del borde derecho y a 120 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "921acec3857fd3300d8b",
+   "pasos": "eb939539c2ce41bca629",
+   "costo": "0d028d79a6d5190757ac"
+  },
+  "92": {
+   "piezas": "44e9654f20fb5c435da4",
+   "avisos": [
+    "«Entrepaño 08» tiene 1108 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 09» tiene 1108 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "Los cajones de «Cajones 07» miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+    "«Entrepaño 08» y «Cajones 07» quedan en el mismo sitio. Mueva uno de los dos.",
+    "«Entrepaño 09» y «Cajones 07» quedan en el mismo sitio. Mueva uno de los dos.",
+    "M1-09 «Entrepaño 09». Recorte rectangular de 121 a lo ancho × 161 en fondo, a 50 del borde izquierdo y a 178 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "bd4158024c2ee4c6b406",
+   "pasos": "c425a869747a605d378a",
+   "costo": "38b0702080530242a13c"
+  },
+  "93": {
+   "piezas": "2b48b57f93ff11ad4e9a",
+   "avisos": [
+    "M1-01 «Costado izquierdo». Recorte rectangular de 82 en fondo × 113 en alto, a 0 del borde de atrás y a 0 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-04 «Tapa»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-04 «Tapa». Recorte rectangular de 90 a lo ancho × 169 en fondo, a 0 del borde izquierdo y a 171 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-04 «Tapa». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "04cc095e1e798250f007",
+   "pasos": "68ecf5e3235dc5a99ff5",
+   "costo": "55c3e6e014ba35bc8ee1"
+  },
+  "94": {
+   "piezas": "c971531c13c8686d4246",
+   "avisos": [
+    "Entre «Base» y «Entrepaño 09» quedan 46 mm de alto, y el espacio necesita al menos 60.",
+    "Entre «Entrepaño 09» y «Entrepaño 07» quedan 46 mm de alto, y el espacio necesita al menos 60.",
+    "M1-04 «Tapa». Recorte rectangular de 182 a lo ancho × 41 en fondo, a 57 del borde izquierdo y a 0 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-05 «Zócalo». Recorte rectangular de 99 a lo ancho × 33 en alto, a 90 del borde derecho y a 0 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-05 «Zócalo». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-08 «Entrepaño 08». Recorte rectangular de 192 a lo ancho × 81 en fondo, a 42 del borde derecho y a 135 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "c3dfcd4edc26c72b702e",
+   "pasos": "b36fd935548ff4a51d67",
+   "costo": "fc5f4c88a375a4c18d9c"
+  },
+  "95": {
+   "piezas": "a2f22274e2e93205744e",
+   "avisos": [
+    "«Entrepaño 08» tiene 1370 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "La puerta de «Puertas 07» mide 699 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "M1-05 «Trasero». Recorte rectangular de 149 a lo ancho × 140 en alto, a 126 del borde izquierdo y a 0 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-05 «Trasero». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-08 «Entrepaño 08». Recorte rectangular de 67 a lo ancho × 44 en fondo, a 0 del borde izquierdo y a 0 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-08 «Entrepaño 08». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "93ef76a13b332508664c",
+   "pasos": "1c598a1cd99e548ff571",
+   "costo": "a2d1307bd714616159b2"
+  },
+  "96": {
+   "piezas": "98285a67461c5b1967e1",
+   "avisos": [
+    "«División 08» se une a «Entrepaño 06», que es móvil. Póngalo fijo.",
+    "«División 08» sobresale 20 mm por delante de «Entrepaño 06».",
+    "«División 08»: el recorte se sale de la pieza: necesita 148 × 263 mm desde esa esquina y la pieza mide 383 × 224.",
+    "M1-02 «Costado derecho». Recorte rectangular de 45 en fondo × 65 en alto, a 155 del borde de adelante y a 0 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-02 «Costado derecho». El recorte quita parte de la unión con M1-04 «Tapa»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-03 «Base». Recorte rectangular de 170 a lo ancho × 164 en fondo, a 198 del borde derecho y a 174 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-05 «Zócalo»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-08 «División vertical»: revise tornillos, soportes y ranura en ese sitio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "fc4bc2d3b007ddd5d96d",
+   "pasos": "006845b13569b2d0a18c",
+   "costo": "04fa28edc58889d8d58d"
+  },
+  "97": {
+   "piezas": "4c1c161666e1dc86e81d",
+   "avisos": [
+    "«División 09» se une a «Entrepaño 07», que es móvil. Póngalo fijo.",
+    "«División 09» sobresale 20 mm por delante de «Entrepaño 07».",
+    "«Entrepaño 07» tiene 1312 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 08» tiene 1312 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 152 en fondo × 120 en alto, a 0 del borde de adelante y a 0 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-04 «Tapa»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "78c63d6369e9888acd50",
+   "pasos": "68ceea6f01e8c1c921f4",
+   "costo": "483d5d898fcf6ca3a58c"
+  },
+  "98": {
+   "piezas": "449ca7e8a3f1d20e4ba3",
+   "avisos": [
+    "«Entrepaño 08» tiene 1221 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 09» tiene 1221 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "Entre «Base» y «Entrepaño 09» quedan 62 mm de alto, y el espacio necesita al menos 100.",
+    "Entre «Entrepaño 09» y «Entrepaño 08» quedan 61 mm de alto, y el espacio necesita al menos 100.",
+    "La puerta de «Puertas 07» mide 621,5 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "«Zócalo»: el recorte se sale de la pieza: necesita 266 × 86 mm desde esa esquina y la pieza mide 1221 × 80.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 128 en fondo × 167 en alto, a 42 del borde de adelante y a 93 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-08 «Entrepaño»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-09 «Entrepaño»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-02 «Costado derecho». Recorte rectangular de 114 en fondo × 142 en alto, a 52 del borde de adelante y a 0 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-02 «Costado derecho». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-02 «Costado derecho». El recorte quita parte de la unión con M1-06 «Zócalo»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-09 «Entrepaño 09». Recorte rectangular de 53 a lo ancho × 31 en fondo, a 0 del borde izquierdo y a 133 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-09 «Entrepaño 09». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "280c4ec04737dc7f2cde",
+   "pasos": "f6ca2e23f4ca21843ff1",
+   "costo": "f7908c8a354140bf3879"
+  },
+  "99": {
+   "piezas": "ca0bcfdb022301e38630",
+   "avisos": [
+    "M1-02 «Costado derecho». Recorte rectangular de 109 en fondo × 69 en alto, a 0 del borde de atrás y a 92 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-02 «Costado derecho». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "7319347c950371d4a79b",
+   "pasos": "1657c0aa6b2fcca3f6f2",
+   "costo": "5ec3f96ca8f665bddf4b"
+  },
+  "100": {
+   "piezas": "39703b0e9cd46b2f85d2",
+   "avisos": [
+    "«Costado derecho»: el recorte deja una tira de 11 mm, más angosta que el grueso del tablero (18): se parte. Llévelo hasta el borde o déjele más material.",
+    "«Zócalo»: el recorte se sale de la pieza: necesita 197 × 196 mm desde esa esquina y la pieza mide 771 × 80."
+   ],
+   "csv": "45d1c272e2fc1256e14f",
+   "pasos": "db4e3819e3b35ffed190",
+   "costo": "084e7a05a48349ce33c6"
+  },
+  "101": {
+   "piezas": "7bfbd0a8e59c83bf7145",
+   "avisos": [
+    "«División 09» se une a «Entrepaño 07», que es móvil. Póngalo fijo.",
+    "«División 09» sobresale 20 mm por delante de «Entrepaño 07».",
+    "«Zócalo»: el recorte se sale de la pieza: necesita 30 × 136 mm desde esa esquina y la pieza mide 667 × 80.",
+    "M1-07 «Entrepaño 07». Recorte rectangular de 186 a lo ancho × 133 en fondo, a 87 del borde derecho y a 87 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-08 «Entrepaño 08». Recorte rectangular de 51 a lo ancho × 27 en fondo, a 0 del borde izquierdo y a 0 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-08 «Entrepaño 08». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-08 «Entrepaño 08». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "b297106f5c289d11eb14",
+   "pasos": "d64515197c15ba16af1a",
+   "costo": "6e307549470a5783b4cb"
+  },
+  "102": {
+   "piezas": "384458ad5de689285772",
+   "avisos": [
+    "«División 08» se une a «Entrepaño 07», que es móvil. Póngalo fijo.",
+    "«División 08» sobresale 20 mm por delante de «Entrepaño 07».",
+    "«Entrepaño 07» tiene 1496 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "La puerta de «Puertas 06» mide 762 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "fb80d7e0e353aea875a4",
+   "pasos": "d227647731d060673c2d",
+   "costo": "77b79cb29cf688104f89"
+  },
+  "103": {
+   "piezas": "8fc9f7c6940d480ded6b",
+   "avisos": [
+    "«División 08» se une a «Entrepaño 07», que es móvil. Póngalo fijo.",
+    "«División 08» sobresale 20 mm por delante de «Entrepaño 07».",
+    "M1-02 «Costado derecho». Recorte rectangular de 94 en fondo × 136 en alto, a 45 del borde de atrás y a 0 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-02 «Costado derecho». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "942c6787387092b520ec",
+   "pasos": "e6595c0302a838018ab4",
+   "costo": "8a9f79e77195286c4c15"
+  },
+  "104": {
+   "piezas": "0e502cc7cd292daf04b3",
+   "avisos": [
+    "Los cajones de «Cajones 07» miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+    "M1-02 «Costado derecho». Recorte rectangular de 186 en fondo × 94 en alto, a 126 del borde de atrás y a 104 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "ccf08b351216c16f7679",
+   "pasos": "5226ad81420957dcf503",
+   "costo": "08cb8787e3a883062718"
+  },
+  "105": {
+   "piezas": "f0986144540e8c8eb011",
+   "avisos": [],
+   "csv": "2eb62df1110567eec18c",
+   "pasos": "3d4718ad51dde1b57ca2",
+   "costo": "97e921ad1288bf52a42e"
+  },
+  "106": {
+   "piezas": "f7520c2d4d7f87d4f413",
+   "avisos": [
+    "«Zócalo»: el recorte se sale de la pieza: necesita 205 × 158 mm desde esa esquina y la pieza mide 778 × 80.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 102 en fondo × 147 en alto, a 0 del borde de adelante y a 34 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-04 «Tapa». Recorte rectangular de 184 a lo ancho × 124 en fondo, a 0 del borde derecho y a 0 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-04 «Tapa». El recorte quita parte de la unión con M1-02 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-04 «Tapa». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-05 «Trasero». Recorte rectangular de 117 a lo ancho × 65 en alto, a 178 del borde izquierdo y a 0 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-05 «Trasero». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "a97366af519efd40ad02",
+   "pasos": "2be14aec5c7372bd94f6",
+   "costo": "d0e5833e43e1f8f18c9c"
+  },
+  "107": {
+   "piezas": "b48c227b2d724fb7a8e3",
+   "avisos": [
+    "Los cajones de «Cajones 07» miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 73 en fondo × 22 en alto, a 113 del borde de atrás y a 0 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». Recorte rectangular de 35 a lo ancho × 60 en fondo, a 0 del borde izquierdo y a 119 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "e30e56827ac79419e7ff",
+   "pasos": "1213255e1cb49df8d7ad",
+   "costo": "2131391e67fcc55dd4d1"
+  },
+  "108": {
+   "piezas": "2918a9cbda8532797814",
+   "avisos": [
+    "«Entrepaño 07» tiene 1102 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 08» tiene 1102 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 165 en fondo × 70 en alto, a 0 del borde de adelante y a 0 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-01 «Costado izquierdo». El recorte quita parte de la unión con M1-04 «Tapa»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-08 «Entrepaño 08». Recorte rectangular de 36 a lo ancho × 155 en fondo, a 112 del borde izquierdo y a 163 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "2e9eea45461bd50b54ec",
+   "pasos": "a79143e101de99b7fcd1",
+   "costo": "7bc0a38cab548906bdef"
+  },
+  "109": {
+   "piezas": "e96c70b5cc67f8aa3fc7",
+   "avisos": [
+    "«División 08» se une a «Entrepaño 07», que es móvil. Póngalo fijo.",
+    "«División 08» sobresale 20 mm por delante de «Entrepaño 07».",
+    "«Entrepaño 07» tiene 1866 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 09» tiene 1866 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "M1-03 «Base». Recorte rectangular de 61 a lo ancho × 147 en fondo, a 54 del borde izquierdo y a 0 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-09 «Entrepaño 09». Recorte rectangular de 34 a lo ancho × 147 en fondo, a 152 del borde derecho y a 158 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "a34723f1dfa900576d95",
+   "pasos": "4a37a48ae609ee637184",
+   "costo": "e6bb5f0bec97144ee34d"
+  },
+  "110": {
+   "piezas": "b990c05221bb8f1ec835",
+   "avisos": [
+    "«Puertas 07» y «Cajones 09» quedan en el mismo sitio. Mueva uno de los dos.",
+    "M1-02 «Costado derecho». Recorte rectangular de 69 en fondo × 56 en alto, a 171 del borde de adelante y a 0 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "b2002d3d349f5e26405e",
+   "pasos": "2cb6a4f6cda82d34fe72",
+   "costo": "212934d4ffd36e4e6119"
+  },
+  "111": {
+   "piezas": "2e2a24776d5985801e95",
+   "avisos": [
+    "«División 08» se une a «Entrepaño 06», que es móvil. Póngalo fijo.",
+    "«División 08» sobresale 20 mm por delante de «Entrepaño 06».",
+    "«Entrepaño 06» tiene 1955 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 07» tiene 1955 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 09» tiene 970 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Zócalo»: el recorte se sale de la pieza: necesita 71 × 292 mm desde esa esquina y la pieza mide 1955 × 80.",
+    "M1-06 «Entrepaño 06». Recorte rectangular de 63 a lo ancho × 82 en fondo, a 149 del borde izquierdo y a 127 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "6f874ec7415a245fa057",
+   "pasos": "70106745531e5dcdbef3",
+   "costo": "354b00d6b3cedfaaf2e3"
+  },
+  "112": {
+   "piezas": "2dc8ac8c12fa34276622",
+   "avisos": [
+    "«Entrepaño 07» tiene 1392 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "La puerta de «Puertas 08» mide 707 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "M1-01 «Costado izquierdo». Recorte rectangular de 191 en fondo × 53 en alto, a 0 del borde de atrás y a 0 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». Recorte rectangular de 168 a lo ancho × 156 en fondo, a 51 del borde izquierdo y a 0 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-06 «Zócalo»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "84494910c5d8f6b227a7",
+   "pasos": "aa38565a706f6ffa6efc",
+   "costo": "8ed37bee046ce8a3721c"
+  },
+  "113": {
+   "piezas": "4a65f4c5551091e3f6e6",
+   "avisos": [
+    "«Entrepaño 07» tiene 1545 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "La puerta de «Puertas 08» mide 783,5 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos."
+   ],
+   "csv": "7e61a8f756039636e136",
+   "pasos": "8f2d1d59fb4a9d53e954",
+   "costo": "05251a9a6ce19cf8404f"
+  },
+  "114": {
+   "piezas": "02a41ca2b99795fdb333",
+   "avisos": [
+    "Los cajones de «Cajones 07» miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+    "«Costado izquierdo»: el recorte deja una tira de 12 mm, más angosta que el grueso del tablero (18): se parte. Llévelo hasta el borde o déjele más material.",
+    "M1-03 «Base». Recorte rectangular de 26 a lo ancho × 128 en fondo, a 152 del borde izquierdo y a 0 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-06 «Zócalo»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-06 «Zócalo». Recorte rectangular de 70 a lo ancho × 34 en alto, a 133 del borde izquierdo y a 26 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "49f99d92709156fd8c84",
+   "pasos": "3bfe8d0db06197b1cad4",
+   "costo": "efb1c35306ac5cdc574a"
+  },
+  "115": {
+   "piezas": "3b1f4caf25c2271213b7",
+   "avisos": [],
+   "csv": "96356bd09ffce923b785",
+   "pasos": "5ae40b7807ceedff852e",
+   "costo": "a3d6e95b1e53889eac17"
+  },
+  "116": {
+   "piezas": "62cd4caeee5c63d43db3",
+   "avisos": [
+    "La puerta de «Puertas 06» mide 963,5 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "8743b81ada0afbd2b45e",
+   "pasos": "b8f6eb978077abb414ca",
+   "costo": "536efcc6bdd80600c472"
+  },
+  "117": {
+   "piezas": "144a6c9ced5f19bfc19d",
+   "avisos": [
+    "«Entrepaño 08» tiene 888 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 09» tiene 888 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "Los cajones de «Cajones 07» miden más de 800 mm de ancho: se pueden torcer. Mejor divida el espacio.",
+    "«Entrepaño 08» y «Cajones 07» quedan en el mismo sitio. Mueva uno de los dos.",
+    "«Entrepaño 09» y «Cajones 07» quedan en el mismo sitio. Mueva uno de los dos.",
+    "M1-04 «Tapa». Recorte rectangular de 146 a lo ancho × 155 en fondo, a 0 del borde izquierdo y a 77 del borde de atrás: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-04 «Tapa». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-05 «Trasero». Recorte rectangular de 181 a lo ancho × 173 en alto, a 98 del borde izquierdo y a 32 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "f120f2e5ef87602f74c9",
+   "pasos": "08be536139ed991e96df",
+   "costo": "31cdbc0b1a8023ebde52"
+  },
+  "118": {
+   "piezas": "0f0f6e5f423b812c3b5a",
+   "avisos": [
+    "M1-02 «Costado derecho». Recorte rectangular de 119 en fondo × 168 en alto, a 0 del borde de atrás y a 20 del borde de abajo: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-02 «Costado derecho». El recorte quita parte de la unión con M1-03 «Base»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-02 «Costado derecho». El recorte quita parte de la unión con M1-05 «Trasero»: revise tornillos, soportes y ranura en ese sitio.",
+    "M1-03 «Base». Recorte rectangular de 103 a lo ancho × 141 en fondo, a 0 del borde izquierdo y a 75 del borde de adelante: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-03 «Base». El recorte quita parte de la unión con M1-01 «Costado»: revise tornillos, soportes y ranura en ese sitio."
+   ],
+   "csv": "64281f641a1e9bef0435",
+   "pasos": "830b80bc45fbc0bbe95c",
+   "costo": "0e7b8396814de300767d"
+  },
+  "119": {
+   "piezas": "8135ae01f3c9ffe715e4",
+   "avisos": [
+    "«Entrepaño 08» tiene 1731 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 09» tiene 1731 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "«Entrepaño 10» tiene 1731 mm de luz y con tablero de 18 se puede colgar. Ponga una división vertical.",
+    "La puerta de «Puertas 07» mide 879,5 mm de ancho: pesa mucho para las bisagras. Mejor ponga dos.",
+    "«Tapa»: el recorte deja una tira de 17 mm, más angosta que el grueso del tablero (18): se parte. Llévelo hasta el borde o déjele más material.",
+    "M1-05 «Trasero». Recorte rectangular de 112 a lo ancho × 140 en alto, a 99 del borde derecho y a 13 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio."
+   ],
+   "csv": "5f74a7f878f741123d9e",
+   "pasos": "7412705799a122769594",
+   "costo": "49280d1f93231de29e6c"
+  },
+  "120": {
+   "piezas": "384cd398c074fe914e72",
+   "avisos": [
+    "«Entrepaño 07» tiene 937 mm de luz y con tablero de 15 se puede colgar. Ponga una división vertical.",
+    "3 cajones no caben en 310 mm de alto de «Cajones 08». Quite cajones o deles más alto.",
+    "M1-06 «División 06». Recorte rectangular de 140 en fondo × 171 en alto, a 0 del borde de adelante y a 100 del borde de arriba: diga si los bordes cortados llevan canto. Ese canto no está en la cuenta ni en el precio.",
+    "M1-06 «División 06». El recorte quita parte de la unión con M1-07 «Entrepaño»: revise tornillos, soportes y ranura en ese sitio.",
+    "No lleva trasero: la aplicación no pone refuerzos en un mueble personalizado. Diga con qué queda a escuadra."
+   ],
+   "csv": "09043b901a083884db89",
+   "pasos": "f0f5eb293d828dc0cb92",
+   "costo": "30b1d73ec6e959cf2a70"
+  }
+ }
+}

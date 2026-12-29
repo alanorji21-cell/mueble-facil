@@ -1,0 +1,336 @@
+{
+  "version": 5,
+  "id": "my3mwm6t1xr6ew",
+  "nombre": "Con frentes, hecho en 5.3.0",
+  "cliente": {
+    "nombre": "",
+    "telefono": "",
+    "direccion": ""
+  },
+  "notas": "",
+  "ambiente": {
+    "ancho": 3000,
+    "fondo": 3000,
+    "alto": 2400,
+    "entrante": null,
+    "aberturas": [],
+    "obstaculos": [],
+    "puntos": []
+  },
+  "modulos": [
+    {
+      "codigo": "M1",
+      "familia": null,
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "costados",
+      "zocalo": 80,
+      "retiroZocalo": 50,
+      "caja": "costados",
+      "techo": "tapa",
+      "cubierta": "ninguna",
+      "espesorCubierta": 20,
+      "vueloCubierta": 20,
+      "trasero": "ranurado",
+      "espesorTrasero": 6,
+      "fondoCajon": "delgado",
+      "materialCaja": "blanco",
+      "materialFrente": "blanco",
+      "vetaFrente": "vertical",
+      "apertura": "manija",
+      "holguras": {
+        "borde": 2,
+        "junta": 4,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 20
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 80,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 60,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "rango": null,
+      "tipo": "personalizado",
+      "nombre": "Aparador anterior",
+      "ancho": 1300,
+      "alto": 900,
+      "fondo": 450,
+      "zonas": [],
+      "id": "my3mwobmceix20",
+      "aMedida": {
+        "siguiente": 11,
+        "componentes": [
+          {
+            "id": "my3mwobmcceszp",
+            "n": 1,
+            "clase": "costadoIzq",
+            "nombre": "",
+            "espesor": null,
+            "material": null,
+            "pos": null,
+            "lados": null,
+            "altos": null,
+            "retiro": null,
+            "fijo": false,
+            "hojas": 1,
+            "bisagra": "izq",
+            "cuantos": 1,
+            "reparto": "iguales",
+            "operaciones": []
+          },
+          {
+            "id": "my3mwobmrzegog",
+            "n": 2,
+            "clase": "costadoDer",
+            "nombre": "",
+            "espesor": null,
+            "material": null,
+            "pos": null,
+            "lados": null,
+            "altos": null,
+            "retiro": null,
+            "fijo": false,
+            "hojas": 1,
+            "bisagra": "izq",
+            "cuantos": 1,
+            "reparto": "iguales",
+            "operaciones": [
+              {
+                "id": "my3mwovh66wffq",
+                "tipo": "rectangulo",
+                "desde": {
+                  "a": "inicio",
+                  "b": "inicio"
+                },
+                "a": 0,
+                "b": 0,
+                "ancho": 60,
+                "alto": 90
+              }
+            ]
+          },
+          {
+            "id": "my3mwobml60fgs",
+            "n": 3,
+            "clase": "piso",
+            "nombre": "",
+            "espesor": null,
+            "material": null,
+            "pos": null,
+            "lados": null,
+            "altos": null,
+            "retiro": null,
+            "fijo": false,
+            "hojas": 1,
+            "bisagra": "izq",
+            "cuantos": 1,
+            "reparto": "iguales",
+            "operaciones": []
+          },
+          {
+            "id": "my3mwobm7qsuyv",
+            "n": 4,
+            "clase": "techo",
+            "nombre": "",
+            "espesor": null,
+            "material": null,
+            "pos": null,
+            "lados": null,
+            "altos": null,
+            "retiro": null,
+            "fijo": false,
+            "hojas": 1,
+            "bisagra": "izq",
+            "cuantos": 1,
+            "reparto": "iguales",
+            "operaciones": []
+          },
+          {
+            "id": "my3mwobmopvo5t",
+            "n": 5,
+            "clase": "trasero",
+            "nombre": "",
+            "espesor": null,
+            "material": null,
+            "pos": null,
+            "lados": null,
+            "altos": null,
+            "retiro": null,
+            "fijo": false,
+            "hojas": 1,
+            "bisagra": "izq",
+            "cuantos": 1,
+            "reparto": "iguales",
+            "operaciones": []
+          },
+          {
+            "id": "my3mwobmnt4k1r",
+            "n": 6,
+            "clase": "zocalo",
+            "nombre": "",
+            "espesor": null,
+            "material": null,
+            "pos": null,
+            "lados": null,
+            "altos": null,
+            "retiro": null,
+            "fijo": false,
+            "hojas": 1,
+            "bisagra": "izq",
+            "cuantos": 1,
+            "reparto": "iguales",
+            "operaciones": []
+          },
+          {
+            "id": "my3mwolcz9uy6m",
+            "n": 7,
+            "clase": "division",
+            "nombre": "",
+            "espesor": null,
+            "material": null,
+            "pos": {
+              "desde": "inicio",
+              "valor": 700
+            },
+            "lados": null,
+            "altos": {
+              "de": "my3mwobml60fgs",
+              "a": "my3mwobm7qsuyv"
+            },
+            "retiro": null,
+            "fijo": false,
+            "hojas": 1,
+            "bisagra": "izq",
+            "cuantos": 1,
+            "reparto": "iguales",
+            "operaciones": []
+          },
+          {
+            "id": "my3mwop1idmwzp",
+            "n": 8,
+            "clase": "puertas",
+            "nombre": "",
+            "espesor": null,
+            "material": null,
+            "pos": null,
+            "lados": {
+              "de": "my3mwobmcceszp",
+              "a": "my3mwolcz9uy6m"
+            },
+            "altos": {
+              "de": "my3mwobml60fgs",
+              "a": "my3mwobm7qsuyv"
+            },
+            "retiro": null,
+            "fijo": false,
+            "hojas": 2,
+            "bisagra": "izq",
+            "cuantos": 1,
+            "reparto": "iguales",
+            "operaciones": []
+          },
+          {
+            "id": "my3mwoquk8dsfx",
+            "n": 9,
+            "clase": "cajones",
+            "nombre": "",
+            "espesor": null,
+            "material": null,
+            "pos": null,
+            "lados": {
+              "de": "my3mwolcz9uy6m",
+              "a": "my3mwobmrzegog"
+            },
+            "altos": {
+              "de": "my3mwobml60fgs",
+              "a": "my3mwobm7qsuyv"
+            },
+            "retiro": null,
+            "fijo": false,
+            "hojas": 1,
+            "bisagra": "izq",
+            "cuantos": 3,
+            "reparto": "iguales",
+            "operaciones": []
+          },
+          {
+            "id": "my3mwosprmu8y7",
+            "n": 10,
+            "clase": "entrepano",
+            "nombre": "",
+            "espesor": null,
+            "material": null,
+            "pos": {
+              "desde": "inicio",
+              "valor": 383
+            },
+            "lados": {
+              "de": "my3mwobmcceszp",
+              "a": "my3mwolcz9uy6m"
+            },
+            "altos": null,
+            "retiro": null,
+            "fijo": false,
+            "hojas": 1,
+            "bisagra": "izq",
+            "cuantos": 1,
+            "reparto": "iguales",
+            "operaciones": []
+          }
+        ]
+      },
+      "marca": "ninguna"
+    }
+  ],
+  "familias": [],
+  "acabados": [],
+  "vistas": [],
+  "taller": null,
+  "propuesta": {
+    "presentacion": "",
+    "condiciones": "",
+    "validez": 15,
+    "imagenes": [
+      "general"
+    ],
+    "planos": null,
+    "precio": true,
+    "tecnico": true
+  },
+  "ajustes": {
+    "laminaLargo": 2440,
+    "laminaAncho": 1830,
+    "refilado": 20,
+    "cantoCaja": 0.45,
+    "cantoFrente": 1,
+    "sierra": 4,
+    "cobrar": "area",
+    "girar": {},
+    "desperdicio": 15
+  },
+  "precios": {
+    "laminas": {},
+    "accesorios": {},
+    "cantoCajaMetro": 0,
+    "cantoFrenteMetro": 0,
+    "manoObraModulo": 0,
+    "manoObraFija": 0,
+    "margen": 30,
+    "extras": []
+  },
+  "aprobado": null,
+  "creado": "2026-12-25T23:41:21.365Z",
+  "modificado": "2026-12-25T23:41:24.970Z"
+}

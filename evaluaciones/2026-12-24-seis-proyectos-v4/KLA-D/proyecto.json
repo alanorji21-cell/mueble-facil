@@ -1,0 +1,1438 @@
+{
+  "version": 3,
+  "id": "my14vwd2idmdao",
+  "nombre": "KLA-D Clóset continuo hasta el techo",
+  "cliente": {
+    "nombre": "Cliente de prueba",
+    "telefono": "",
+    "direccion": ""
+  },
+  "notas": "",
+  "ambiente": {
+    "ancho": 3650,
+    "fondo": 4000,
+    "alto": 2620,
+    "entrante": null,
+    "aberturas": [],
+    "obstaculos": [
+      {
+        "id": "my14vy0qxn6qqq",
+        "tipo": "otro",
+        "nombre": "Pared a 361 (media)",
+        "x": 3610,
+        "z": 0,
+        "y": 900,
+        "ancho": 40,
+        "fondo": 640,
+        "alto": 800
+      },
+      {
+        "id": "my14vy6rxas211",
+        "tipo": "otro",
+        "nombre": "Pared a 358 (arriba)",
+        "x": 3580,
+        "z": 0,
+        "y": 1700,
+        "ancho": 70,
+        "fondo": 640,
+        "alto": 920
+      },
+      {
+        "id": "my14vybv6xrfif",
+        "tipo": "columna",
+        "nombre": "Columna al fondo",
+        "x": 1500,
+        "z": 0,
+        "y": 0,
+        "ancho": 250,
+        "fondo": 200,
+        "alto": 2620
+      },
+      {
+        "id": "my14vyglyq5bfx",
+        "tipo": "otro",
+        "nombre": "Cama",
+        "x": 1100,
+        "z": 1618,
+        "y": 0,
+        "ancho": 1400,
+        "fondo": 1900,
+        "alto": 500
+      }
+    ],
+    "puntos": []
+  },
+  "modulos": [
+    {
+      "id": "my14w1fzmrc6oz",
+      "codigo": "M1",
+      "tipo": "remate",
+      "familia": {
+        "id": "base:panel_torre",
+        "version": 2,
+        "nombre": "Panel de piso a techo"
+      },
+      "nombre": "R1 Remate izquierdo",
+      "ancho": 15,
+      "alto": 2620,
+      "fondo": 600,
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 15,
+      "apoyo": "patas",
+      "zocalo": 100,
+      "retiroZocalo": 50,
+      "caja": "tapas",
+      "techo": "tapa",
+      "cubierta": "ninguna",
+      "espesorCubierta": 20,
+      "vueloCubierta": 20,
+      "trasero": "ranurado",
+      "espesorTrasero": 6,
+      "fondoCajon": "grueso",
+      "materialCaja": "blanco",
+      "materialFrente": "nogal_europeo",
+      "vetaFrente": "vertical",
+      "apertura": "manija",
+      "holguras": {
+        "borde": 2,
+        "junta": 4,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 0
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 100,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 60,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "marca": "bonuit",
+      "remate": "panel",
+      "linea": "torre",
+      "rango": {
+        "ancho": [
+          15,
+          15
+        ],
+        "alto": [
+          1600,
+          2500
+        ],
+        "fondo": [
+          450,
+          650
+        ]
+      },
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": null,
+              "contenido": "abierto",
+              "puertas": 2,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my14w2g0hu20zb",
+      "codigo": "M2",
+      "tipo": "closet",
+      "familia": {
+        "id": "base:colgador_doble",
+        "version": 2,
+        "nombre": "Doble colgador"
+      },
+      "nombre": "A1 Doble colgador",
+      "ancho": 1200,
+      "alto": 2620,
+      "fondo": 600,
+      "x": 15,
+      "y": 0,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "costados",
+      "zocalo": 0,
+      "retiroZocalo": 50,
+      "caja": "tapas",
+      "techo": "tapa",
+      "cubierta": "ninguna",
+      "espesorCubierta": 20,
+      "vueloCubierta": 20,
+      "trasero": "embutido",
+      "espesorTrasero": 18,
+      "fondoCajon": "grueso",
+      "materialCaja": "nogal_europeo",
+      "materialFrente": "nogal_europeo",
+      "vetaFrente": "vertical",
+      "apertura": "push",
+      "holguras": {
+        "borde": 2,
+        "junta": 4,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 0
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 100,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 150,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "marca": "bonuit",
+      "linea": "mueble",
+      "rango": {
+        "ancho": [
+          400,
+          1500
+        ],
+        "alto": [
+          2000,
+          2800
+        ],
+        "fondo": [
+          300,
+          700
+        ]
+      },
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": true,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "tras": true,
+              "alto": 1132,
+              "contenido": "abierto",
+              "puertas": 2,
+              "cajones": 3
+            },
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": true,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "tras": true,
+              "alto": null,
+              "contenido": "abierto",
+              "puertas": 2,
+              "cajones": 3
+            },
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": 402,
+              "contenido": "puertas",
+              "puertas": 2,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my14w59vge73i7",
+      "codigo": "M3",
+      "tipo": "closet",
+      "familia": {
+        "id": "base:dividido_cajones",
+        "version": 2,
+        "nombre": "Cajones y colgador"
+      },
+      "nombre": "A2 Gavetas y ropa larga",
+      "ancho": 1200,
+      "alto": 2620,
+      "fondo": 600,
+      "x": 1215,
+      "y": 0,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "costados",
+      "zocalo": 0,
+      "retiroZocalo": 50,
+      "caja": "tapas",
+      "techo": "tapa",
+      "cubierta": "ninguna",
+      "espesorCubierta": 20,
+      "vueloCubierta": 20,
+      "trasero": "embutido",
+      "espesorTrasero": 18,
+      "fondoCajon": "grueso",
+      "materialCaja": "nogal_europeo",
+      "materialFrente": "nogal_europeo",
+      "vetaFrente": "vertical",
+      "apertura": "push",
+      "holguras": {
+        "borde": 2,
+        "junta": 4,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 0
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 100,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 150,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "marca": "bonuit",
+      "linea": "mueble",
+      "rango": {
+        "ancho": [
+          800,
+          1500
+        ],
+        "alto": [
+          2000,
+          2800
+        ],
+        "fondo": [
+          300,
+          700
+        ]
+      },
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "tras": true,
+              "alto": 800,
+              "contenido": "cajones",
+              "puertas": 2,
+              "cajones": 4
+            },
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": true,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "tras": true,
+              "alto": null,
+              "contenido": "abierto",
+              "puertas": 1,
+              "cajones": 3
+            },
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": 402,
+              "contenido": "puertas",
+              "puertas": 2,
+              "cajones": 3
+            }
+          ]
+        },
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": true,
+              "bisagra": "der",
+              "reparto": "iguales",
+              "tras": true,
+              "alto": null,
+              "contenido": "abierto",
+              "puertas": 1,
+              "cajones": 3
+            },
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": 402,
+              "contenido": "puertas",
+              "puertas": 2,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my14w8z9p13n3y",
+      "codigo": "M4",
+      "tipo": "closet",
+      "familia": {
+        "id": "base:zapatero",
+        "version": 2,
+        "nombre": "Zapatero"
+      },
+      "nombre": "A3 Zapatera",
+      "ancho": 600,
+      "alto": 2620,
+      "fondo": 600,
+      "x": 2415,
+      "y": 0,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "costados",
+      "zocalo": 0,
+      "retiroZocalo": 50,
+      "caja": "tapas",
+      "techo": "tapa",
+      "cubierta": "ninguna",
+      "espesorCubierta": 20,
+      "vueloCubierta": 20,
+      "trasero": "embutido",
+      "espesorTrasero": 18,
+      "fondoCajon": "grueso",
+      "materialCaja": "nogal_europeo",
+      "materialFrente": "nogal_europeo",
+      "vetaFrente": "vertical",
+      "apertura": "push",
+      "holguras": {
+        "borde": 2,
+        "junta": 4,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 0
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 100,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 60,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "marca": "bonuit",
+      "linea": "mueble",
+      "rango": {
+        "ancho": [
+          400,
+          1500
+        ],
+        "alto": [
+          2000,
+          2800
+        ],
+        "fondo": [
+          300,
+          700
+        ]
+      },
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 7,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "tras": true,
+              "alto": null,
+              "contenido": "abierto",
+              "puertas": 2,
+              "cajones": 3
+            },
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": 402,
+              "contenido": "puertas",
+              "puertas": 1,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my14wd7iidqtr5",
+      "codigo": "M5",
+      "tipo": "closet",
+      "familia": {
+        "id": "base:vestidor_cajones",
+        "version": 2,
+        "nombre": "Vestidor abierto"
+      },
+      "nombre": "A4 Bolsos",
+      "ancho": 550,
+      "alto": 2620,
+      "fondo": 600,
+      "x": 3015,
+      "y": 0,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "costados",
+      "zocalo": 0,
+      "retiroZocalo": 50,
+      "caja": "tapas",
+      "techo": "tapa",
+      "cubierta": "ninguna",
+      "espesorCubierta": 20,
+      "vueloCubierta": 20,
+      "trasero": "embutido",
+      "espesorTrasero": 18,
+      "fondoCajon": "grueso",
+      "materialCaja": "nogal_europeo",
+      "materialFrente": "nogal_europeo",
+      "vetaFrente": "vertical",
+      "apertura": "push",
+      "holguras": {
+        "borde": 2,
+        "junta": 4,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 0
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 100,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 60,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "marca": "bonuit",
+      "linea": "mueble",
+      "maletero": {
+        "alto": 391,
+        "puertas": 2
+      },
+      "rango": {
+        "ancho": [
+          400,
+          1500
+        ],
+        "alto": [
+          2000,
+          2800
+        ],
+        "fondo": [
+          300,
+          700
+        ]
+      },
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 3,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": 600,
+              "contenido": "abierto",
+              "puertas": 2,
+              "cajones": 3
+            },
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": null,
+              "contenido": "abierto",
+              "puertas": 2,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my14wfoehc6b8n",
+      "codigo": "M6",
+      "tipo": "remate",
+      "familia": {
+        "id": "base:panel_torre",
+        "version": 2,
+        "nombre": "Panel de piso a techo"
+      },
+      "nombre": "R2 Remate derecho",
+      "ancho": 15,
+      "alto": 2620,
+      "fondo": 600,
+      "x": 3565,
+      "y": 0,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 15,
+      "apoyo": "patas",
+      "zocalo": 100,
+      "retiroZocalo": 50,
+      "caja": "tapas",
+      "techo": "tapa",
+      "cubierta": "ninguna",
+      "espesorCubierta": 20,
+      "vueloCubierta": 20,
+      "trasero": "ranurado",
+      "espesorTrasero": 6,
+      "fondoCajon": "grueso",
+      "materialCaja": "blanco",
+      "materialFrente": "nogal_europeo",
+      "vetaFrente": "vertical",
+      "apertura": "manija",
+      "holguras": {
+        "borde": 2,
+        "junta": 4,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 0
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 100,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 60,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "marca": "bonuit",
+      "remate": "panel",
+      "linea": "torre",
+      "rango": {
+        "ancho": [
+          15,
+          15
+        ],
+        "alto": [
+          1600,
+          2500
+        ],
+        "fondo": [
+          450,
+          650
+        ]
+      },
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": null,
+              "contenido": "abierto",
+              "puertas": 2,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "familias": [
+    {
+      "id": "base:relleno_torre",
+      "version": 2,
+      "nombre": "Relleno de torre",
+      "ambiente": "Cocina",
+      "categoria": "Remates",
+      "descripcion": "El mismo ajuste, a todo el alto",
+      "ref": "TR07",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "remate",
+        "nombre": "Relleno de torre",
+        "ancho": 50,
+        "alto": 2100,
+        "fondo": 580,
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "patas",
+        "zocalo": 100,
+        "retiroZocalo": 50,
+        "caja": "tapas",
+        "techo": "tapa",
+        "cubierta": "ninguna",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "ranurado",
+        "espesorTrasero": 6,
+        "fondoCajon": "grueso",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "manija",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 0
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 100,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "remate": "relleno",
+        "linea": "torre",
+        "rango": {
+          "ancho": [
+            30,
+            100
+          ],
+          "alto": [
+            1600,
+            2500
+          ],
+          "fondo": [
+            450,
+            650
+          ]
+        },
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 0,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": null,
+                "contenido": "abierto",
+                "puertas": 2,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "base:panel_torre",
+      "version": 2,
+      "nombre": "Panel de piso a techo",
+      "ambiente": "Cocina",
+      "categoria": "Remates",
+      "descripcion": "Cierra una torre o la nevera",
+      "ref": "TR06",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "remate",
+        "nombre": "Panel de piso a techo",
+        "ancho": 18,
+        "alto": 2100,
+        "fondo": 580,
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "patas",
+        "zocalo": 100,
+        "retiroZocalo": 50,
+        "caja": "tapas",
+        "techo": "tapa",
+        "cubierta": "ninguna",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "ranurado",
+        "espesorTrasero": 6,
+        "fondoCajon": "grueso",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "manija",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 0
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 100,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "remate": "panel",
+        "linea": "torre",
+        "rango": {
+          "ancho": [
+            18,
+            18
+          ],
+          "alto": [
+            1600,
+            2500
+          ],
+          "fondo": [
+            450,
+            650
+          ]
+        },
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 0,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": null,
+                "contenido": "abierto",
+                "puertas": 2,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "base:colgador_doble",
+      "version": 2,
+      "nombre": "Doble colgador",
+      "ambiente": "Alcoba",
+      "categoria": "Clósets",
+      "descripcion": "Camisas arriba y pantalones abajo",
+      "ref": "CL02",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "closet",
+        "nombre": "Doble colgador",
+        "ancho": 800,
+        "alto": 2400,
+        "fondo": 600,
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "costados",
+        "zocalo": 0,
+        "retiroZocalo": 50,
+        "caja": "tapas",
+        "techo": "tapa",
+        "cubierta": "ninguna",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "embutido",
+        "espesorTrasero": 18,
+        "fondoCajon": "grueso",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "manija",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 0
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 100,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "linea": "mueble",
+        "maletero": {
+          "alto": 391,
+          "puertas": 2
+        },
+        "rango": {
+          "ancho": [
+            400,
+            1500
+          ],
+          "alto": [
+            2000,
+            2800
+          ],
+          "fondo": [
+            300,
+            700
+          ]
+        },
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 0,
+                "posiciones": null,
+                "tubo": true,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "tubos": 2,
+                "alto": null,
+                "contenido": "puertas",
+                "puertas": 2,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "base:dividido_cajones",
+      "version": 2,
+      "nombre": "Cajones y colgador",
+      "ambiente": "Alcoba",
+      "categoria": "Clósets",
+      "descripcion": "Dos espacios, lado a lado",
+      "ref": "CL08",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "closet",
+        "nombre": "Cajones y colgador",
+        "ancho": 800,
+        "alto": 2400,
+        "fondo": 600,
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "costados",
+        "zocalo": 0,
+        "retiroZocalo": 50,
+        "caja": "tapas",
+        "techo": "tapa",
+        "cubierta": "ninguna",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "embutido",
+        "espesorTrasero": 18,
+        "fondoCajon": "grueso",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "manija",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 0
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 100,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "linea": "mueble",
+        "maletero": {
+          "alto": 391,
+          "puertas": 2
+        },
+        "rango": {
+          "ancho": [
+            800,
+            1500
+          ],
+          "alto": [
+            2000,
+            2800
+          ],
+          "fondo": [
+            300,
+            700
+          ]
+        },
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 0,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "tras": true,
+                "alto": 800,
+                "contenido": "cajones",
+                "puertas": 2,
+                "cajones": 4
+              },
+              {
+                "entrepanos": 3,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": null,
+                "contenido": "puertas",
+                "puertas": 1,
+                "cajones": 3
+              }
+            ]
+          },
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 0,
+                "posiciones": null,
+                "tubo": true,
+                "bisagra": "der",
+                "reparto": "iguales",
+                "alto": null,
+                "contenido": "puertas",
+                "puertas": 1,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "base:zapatero",
+      "version": 2,
+      "nombre": "Zapatero",
+      "ambiente": "Alcoba",
+      "categoria": "Clósets",
+      "descripcion": "Entrepaños cada 22 cm",
+      "ref": "CL15",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "closet",
+        "nombre": "Zapatero",
+        "ancho": 800,
+        "alto": 2400,
+        "fondo": 600,
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "costados",
+        "zocalo": 0,
+        "retiroZocalo": 50,
+        "caja": "tapas",
+        "techo": "tapa",
+        "cubierta": "ninguna",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "embutido",
+        "espesorTrasero": 18,
+        "fondoCajon": "grueso",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "manija",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 0
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 100,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "linea": "mueble",
+        "maletero": {
+          "alto": 391,
+          "puertas": 2
+        },
+        "rango": {
+          "ancho": [
+            400,
+            1500
+          ],
+          "alto": [
+            2000,
+            2800
+          ],
+          "fondo": [
+            300,
+            700
+          ]
+        },
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 8,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": null,
+                "contenido": "puertas",
+                "puertas": 2,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "base:vestidor_cajones",
+      "version": 2,
+      "nombre": "Vestidor abierto",
+      "ambiente": "Alcoba",
+      "categoria": "Clósets",
+      "descripcion": "Cajones abajo, repisas a la vista y maletero",
+      "ref": "CL10",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "closet",
+        "nombre": "Vestidor abierto",
+        "ancho": 800,
+        "alto": 2400,
+        "fondo": 600,
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "costados",
+        "zocalo": 0,
+        "retiroZocalo": 50,
+        "caja": "tapas",
+        "techo": "tapa",
+        "cubierta": "ninguna",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "embutido",
+        "espesorTrasero": 18,
+        "fondoCajon": "grueso",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "manija",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 0
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 100,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "linea": "mueble",
+        "maletero": {
+          "alto": 391,
+          "puertas": 2
+        },
+        "rango": {
+          "ancho": [
+            400,
+            1500
+          ],
+          "alto": [
+            2000,
+            2800
+          ],
+          "fondo": [
+            300,
+            700
+          ]
+        },
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 0,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": 600,
+                "contenido": "cajones",
+                "puertas": 2,
+                "cajones": 3
+              },
+              {
+                "entrepanos": 4,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": null,
+                "contenido": "abierto",
+                "puertas": 2,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    }
+  ],
+  "acabados": [],
+  "vistas": [
+    {
+      "id": "my14wrgek6p8xu",
+      "nombre": "Vista",
+      "ojo": [
+        1825,
+        1249,
+        8511
+      ],
+      "mira": [
+        1825,
+        860,
+        2027
+      ],
+      "razon": 1.276,
+      "frentes": "ocultos"
+    }
+  ],
+  "taller": {
+    "nombre": "Taller de prueba",
+    "nit": "",
+    "telefono": "",
+    "correo": "",
+    "direccion": "",
+    "web": "",
+    "logo": null
+  },
+  "propuesta": {
+    "presentacion": "Clóset de piso a techo (262 cm) con doble colgador, gavetas con ropa larga, zapatera y bolsos. Todo en Fume, apertura push.",
+    "condiciones": "Oferta válida por 15 días. Precio final sujeto a visita técnica y selección de equipos.\nVenta condicionada a formato de tablero, herraje, peso de espejo y prueba de una hoja.\nIncluye mobiliario, espejos, LED, herrajes, chaflán, anclajes y montaje.\nNo incluye desplazar la cama, adecuación eléctrica ni refuerzo de muro.",
+    "validez": 15,
+    "imagenes": [
+      "general",
+      "abierto",
+      "pared:fondo"
+    ],
+    "planos": null,
+    "precio": true,
+    "tecnico": true
+  },
+  "ajustes": {
+    "laminaLargo": 2440,
+    "laminaAncho": 1830,
+    "refilado": 20,
+    "cantoCaja": 0.4,
+    "cantoFrente": 1,
+    "sierra": 4,
+    "cobrar": "area",
+    "girar": {},
+    "desperdicio": 15
+  },
+  "precios": {
+    "laminas": {
+      "nogal_europeo|18": 280000
+    },
+    "accesorios": {
+      "Bisagra recta (Bonuit HBM997)": 9000,
+      "Bisagra semiacodada (Bonuit HBM997)": 9000,
+      "Expulsor push": 8000,
+      "Riel para cajón de 450 mm (push) (Bonuit HRE677)": 45000,
+      "Soporte de entrepaño": 500,
+      "Soporte de tubo": 3000,
+      "Tubo para colgar de 1154 mm": 25000,
+      "Tubo para colgar de 563 mm": 25000
+    },
+    "cantoCajaMetro": 1500,
+    "cantoFrenteMetro": 2500,
+    "manoObraModulo": 120000,
+    "manoObraFija": 500000,
+    "margen": 30,
+    "extras": [
+      {
+        "id": "my14wzfhglu3zu",
+        "nombre": "Dos espejos de seguridad y herraje pesado (por cotizar)",
+        "cantidad": 1,
+        "valor": 0
+      },
+      {
+        "id": "my14wzgug54t7d",
+        "nombre": "LED vertical de 70 cm con canal, driver y sensor (por cotizar)",
+        "cantidad": 1,
+        "valor": 0
+      },
+      {
+        "id": "my14wzi8cwcqau",
+        "nombre": "Zapatera inclinada con retención (por cotizar)",
+        "cantidad": 1,
+        "valor": 0
+      },
+      {
+        "id": "my14wzjnnhd385",
+        "nombre": "Chaflán a 45° (por cotizar)",
+        "cantidad": 1,
+        "valor": 0
+      },
+      {
+        "id": "my14wzl0i2der2",
+        "nombre": "Anclaje anti-vuelco a muro (por cotizar)",
+        "cantidad": 1,
+        "valor": 0
+      }
+    ]
+  },
+  "creado": "2026-12-24T05:41:22.454Z",
+  "modificado": "2026-12-24T05:42:14.334Z"
+}

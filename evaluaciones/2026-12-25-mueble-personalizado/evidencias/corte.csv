@@ -1,0 +1,37 @@
+﻿BORRADOR · NO CORTAR
+El diseño cambió después de aprobarlo el 25 de diciembre de 2026 a las 8:47 p. m..
+Identificación del diseño: 2NW7-U1WD-9K47
+Antes de cortar, revise las medidas definitivas del sitio y las fichas de los equipos.
+Lista de corte: Prueba de personalizado
+Cliente: sin registrar
+
+POR MÓDULO
+Módulo;Pieza;Cantidad;Largo terminado (mm);Ancho terminado (mm);Espesor (mm);Material;Veta;Canto largo 1;Canto largo 2;Canto ancho 1;Canto ancho 2;Grosor del canto (mm);Largo de corte (mm);Ancho de corte (mm);Revisar;Códigos;Dónde va el canto;Recorte después de cortar el rectángulo
+Mueble de prueba;Costado;2;1800;450;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;1800;449,6;;M1-01 M1-02;frente;
+Mueble de prueba;Base;1;1314;450;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;1314;449,6;;M1-03;frente;
+Mueble de prueba;Tapa;1;1314;450;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;1314;449,6;;M1-04;frente;
+Mueble de prueba;División vertical;1;1684;426;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;1684;425,6;;M1-07;frente;
+Mueble de prueba;Entrepaño;1;723;406;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;723;405,6;;M1-09;frente;
+Mueble de prueba;Entrepaño;1;573;406;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;573;405,6;;M1-08;frente;Recorte rectangular de 120 a lo ancho × 80 en fondo, a 200 del borde derecho y a 0 del borde de atrás. Medidas sobre la pieza terminada.
+Mueble de prueba;Zócalo;1;1314;80;18;Blanco Nevado;Sin veta;Sí;No;No;No;1;1314;79;;M1-06;arriba;
+Mueble de prueba;Apoyo del zócalo;1;382;80;18;Blanco Nevado;Sin veta;No;No;No;No;;382;80;;M1-06.1;Sin canto;
+Mueble de prueba;Trasero;1;1696;1326;6;Blanco Nevado;Sin veta;No;No;No;No;;1696;1326;;M1-05;Sin canto;
+
+TODO EL PROYECTO
+Módulo;Pieza;Cantidad;Largo terminado (mm);Ancho terminado (mm);Espesor (mm);Material;Veta;Canto largo 1;Canto largo 2;Canto ancho 1;Canto ancho 2;Grosor del canto (mm);Largo de corte (mm);Ancho de corte (mm);Revisar;Códigos;Dónde va el canto;Recorte después de cortar el rectángulo
+Mueble de prueba (2);Costado;2;1800;450;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;1800;449,6;;M1-01 M1-02;frente;
+Mueble de prueba (1);Base;1;1314;450;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;1314;449,6;;M1-03;frente;
+Mueble de prueba (1);Tapa;1;1314;450;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;1314;449,6;;M1-04;frente;
+Mueble de prueba (1);División vertical;1;1684;426;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;1684;425,6;;M1-07;frente;
+Mueble de prueba (1);Entrepaño;1;723;406;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;723;405,6;;M1-09;frente;
+Mueble de prueba (1);Entrepaño;1;573;406;18;Blanco Nevado;Sin veta;Sí;No;No;No;0,45;573;405,6;;M1-08;frente;Recorte rectangular de 120 a lo ancho × 80 en fondo, a 200 del borde derecho y a 0 del borde de atrás. Medidas sobre la pieza terminada.
+Mueble de prueba (1);Zócalo;1;1314;80;18;Blanco Nevado;Sin veta;Sí;No;No;No;1;1314;79;;M1-06;arriba;
+Mueble de prueba (1);Apoyo del zócalo;1;382;80;18;Blanco Nevado;Sin veta;No;No;No;No;;382;80;;M1-06.1;Sin canto;
+Mueble de prueba (1);Trasero;1;1696;1326;6;Blanco Nevado;Sin veta;No;No;No;No;;1696;1326;;M1-05;Sin canto;
+
+MATERIAL;Espesor (mm);Área (m²);Láminas aproximadas
+Blanco Nevado;18;4,18;1,1
+Blanco Nevado;6;2,25;0,6
+
+HERRAJES Y ACCESORIOS;Cantidad;Unidad
+Soporte de entrepaño;8;und

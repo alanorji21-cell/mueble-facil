@@ -1,0 +1,15 @@
+Item;Descripcion;Largo_mm;Ancho_mm;Espesor_mm;Canto_A;Canto_B;Canto_C;Canto_D;Corte_largo_mm;Corte_ancho_mm;Ranura;Perforaciones_bisagra;Lado_bisagra;Canto;Tipo_Canto;Cantidad;Veta;Labrado;Tablero
+1;Base;1200;480;18;0,45;0,45;0,45;0,45;1199,1;479,1;No;;;4 bordes (perímetro completo);flexible;2;Sin veta;;Blanco Nube
+2;Contrafrente Cajón;510;218;18;0,45;0;0;0;510;217,6;No;;;1 borde — el de arriba (se ve al abrir la gaveta);flexible;6;Sin veta;;Blanco Nube
+3;Divisor Vertical;814;462;18;0,45;0;0;0;814;461,6;No;;;1 borde — el frontal;flexible;1;Sin veta;;Blanco Nube
+4;Fondo;1164;814;18;0;0;0;0;1164;814;No;;;Sin canto — sus bordes quedan entre los costados, la base y la tapa;;1;Sin veta;;Blanco Nube
+5;Fondo Cajón (macizo);510;364;18;0;0;0;0;510;364;No;;;Sin canto — va metido entre las piezas de la gaveta;;6;Sin veta;;Blanco Nube
+6;Frente de Cajón;268;596;18;1;1;1;1;266;594;No;;;4 bordes (perímetro completo);rígido;6;A lo largo de L;;Bellota
+7;Lateral;814;480;18;0,45;0,45;0;0;814;479,1;No;;;2 bordes — el frontal y el trasero (los que quedan a la vista); arriba y abajo van capturados entre base y tapa;flexible;2;Sin veta;;Blanco Nube
+8;Lateral Cajón;218;400;18;0,45;0;0;0;218;399,6;No;;;1 borde — el de arriba (se ve al abrir la gaveta);flexible;12;Sin veta;;Blanco Nube
+9;Testero;510;218;18;0,45;0;0;0;510;217,6;No;;;1 borde — el de arriba (se ve al abrir la gaveta);flexible;6;Sin veta;;Blanco Nube
+
+Herrajes;Especificacion;;;;;;;;;;;;;;;Cantidad
+Riel telescópico;40 cm · HRE126 o HRE320 de carga pesada;;;;;;;;;;;;;;;6
+Manija;160 mm entre ejes;;;;;;;;;;;;;;;6
+Tornillos para aglomerado 1½″;uniones y soportes (aprox.);;;;;;;;;;;;;;;24

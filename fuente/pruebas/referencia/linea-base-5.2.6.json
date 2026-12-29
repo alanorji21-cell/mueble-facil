@@ -1,0 +1,1032 @@
+{
+ "familias": {
+  "base:base": {
+   "piezas": "3282c6921b97c4088dfa",
+   "resto": "095117f0d73b3fe1984b",
+   "pasos": "c1df5af856ee30eb90c6",
+   "taller": "8d828506af91ed88767c"
+  },
+  "base:cajonera": {
+   "piezas": "31ee78e89025b14a98cf",
+   "resto": "808f4e8000c19fdd48ab",
+   "pasos": "7bf460cadcbc9b35b96c",
+   "taller": "3a1d0675da4d147fa0d3"
+  },
+  "base:aereo": {
+   "piezas": "37eb977289581cb33033",
+   "resto": "9661a6731f72701aa65e",
+   "pasos": "f45a018e25022c9737c8",
+   "taller": "6f240d221cb43e927ab8"
+  },
+  "base:torre": {
+   "piezas": "d37e99bb109e5baa5399",
+   "resto": "dba41ec77c2bc5266890",
+   "pasos": "8a4e522c5258dcd417e3",
+   "taller": "81c741cfb9cc43eb0dd8"
+  },
+  "base:closet": {
+   "piezas": "a30405f231f6f8c1d934",
+   "resto": "3ce468fc0c13dd8eae7b",
+   "pasos": "a63eca54498d7ececcd3",
+   "taller": "2cb317e19bb2da17b14b"
+  },
+  "base:librero": {
+   "piezas": "8fe777f3d898a61829f3",
+   "resto": "a3c0fd7b458c9fd09daf",
+   "pasos": "23986d7d49a672ac9e27",
+   "taller": "c8f2eda48222ed17914a"
+  },
+  "base:escritorio": {
+   "piezas": "b214789aab4a58046e84",
+   "resto": "55af4d544ac54d679705",
+   "pasos": "a6ab719813004f1f54b7",
+   "taller": "e17b33bbd9cac729e93b"
+  },
+  "base:tv": {
+   "piezas": "7a7d3d55a841630e5f7b",
+   "resto": "8776dc205b020813195b",
+   "pasos": "f24bfa0bcc6f209bd280",
+   "taller": "28d8fd133838de9ba5e0"
+  },
+  "base:bano": {
+   "piezas": "034564348ff9a2a83329",
+   "resto": "1e610576bc324503ed01",
+   "pasos": "2ec654a7b919cbbc29fc",
+   "taller": "8933724e7610a1d8f16e"
+  },
+  "base:nevera": {
+   "piezas": "4f53cda18c2baa0c0354",
+   "resto": "20122b38daf99e257615",
+   "pasos": "4f53cda18c2baa0c0354",
+   "taller": "643d5437104296e21d90"
+  },
+  "base:nevecon": {
+   "piezas": "4f53cda18c2baa0c0354",
+   "resto": "8dedd3306a44af820829",
+   "pasos": "4f53cda18c2baa0c0354",
+   "taller": "643d5437104296e21d90"
+  },
+  "base:estufa_piso": {
+   "piezas": "4f53cda18c2baa0c0354",
+   "resto": "ae29266ec87ab66940de",
+   "pasos": "4f53cda18c2baa0c0354",
+   "taller": "643d5437104296e21d90"
+  },
+  "base:lavavajillas": {
+   "piezas": "195083c95fd5530ce589",
+   "resto": "f546d0b9f59f9f8e75ef",
+   "pasos": "32edf86eb09ed4982af4",
+   "taller": "643d5437104296e21d90"
+  },
+  "base:campana": {
+   "piezas": "4f53cda18c2baa0c0354",
+   "resto": "c09001f048d2d8d5eb14",
+   "pasos": "4f53cda18c2baa0c0354",
+   "taller": "643d5437104296e21d90"
+  },
+  "base:campana_90": {
+   "piezas": "4f53cda18c2baa0c0354",
+   "resto": "c353f474dbdd511e764d",
+   "pasos": "4f53cda18c2baa0c0354",
+   "taller": "643d5437104296e21d90"
+  },
+  "base:campana_slim": {
+   "piezas": "4f53cda18c2baa0c0354",
+   "resto": "299826ab6b3092f7878c",
+   "pasos": "4f53cda18c2baa0c0354",
+   "taller": "643d5437104296e21d90"
+  },
+  "base:fregadero": {
+   "piezas": "bdd713595da9a6b16073",
+   "resto": "91efec589052c8109347",
+   "pasos": "a297551f58a4a034deba",
+   "taller": "f7ddab490b83bb5d45a0"
+  },
+  "base:bajo_estufa": {
+   "piezas": "bdd713595da9a6b16073",
+   "resto": "52256b7f49dfbdd4fb71",
+   "pasos": "1aadae4cf2d2f1a151e5",
+   "taller": "8d828506af91ed88767c"
+  },
+  "base:bajo_estufa_cajones": {
+   "piezas": "7fd2fe35d875720371f9",
+   "resto": "a70bfff0afe6c8f20be0",
+   "pasos": "43a5531a3620a892f795",
+   "taller": "7e0e97fd27dcfe0d6817"
+  },
+  "base:horno_bajo": {
+   "piezas": "8a0d7add0762d8526593",
+   "resto": "0b2a3c9a0a900ae78421",
+   "pasos": "99199d3b26e9f00b556d",
+   "taller": "e97fc5080e4ba0989613"
+  },
+  "base:horno_puerta": {
+   "piezas": "8e586f08572ae374357d",
+   "resto": "4b83654dbca0c3ee4e34",
+   "pasos": "b466700918a70ea988fc",
+   "taller": "69bc563902aebced528b"
+  },
+  "base:bajo_1p": {
+   "piezas": "dfc8cc0460f3b0bb7cff",
+   "resto": "660f96573b4fbd779cd6",
+   "pasos": "64354175e25687cd8f33",
+   "taller": "8d828506af91ed88767c"
+  },
+  "base:cajon_puertas": {
+   "piezas": "f99f1f32a2a90707e15b",
+   "resto": "398474015081e9c74719",
+   "pasos": "f797e74ff79151f97844",
+   "taller": "0204e887ee6dc7be4990"
+  },
+  "base:cajones_hondos": {
+   "piezas": "2d9833b0e39fc51b727c",
+   "resto": "d33713f9c058789b244e",
+   "pasos": "2fb5f0a57f11eb18258e",
+   "taller": "3a1d0675da4d147fa0d3"
+  },
+  "base:cacerolero": {
+   "piezas": "449d3ab24b163a3badbb",
+   "resto": "48fbfff6969a9429685b",
+   "pasos": "b7da32ff0849e5dc5773",
+   "taller": "3a1d0675da4d147fa0d3"
+  },
+  "base:cajones_internos": {
+   "piezas": "8369a1f5daffa1564dc9",
+   "resto": "b838caf95bb6931617b1",
+   "pasos": "f45369d0409ef01302c3",
+   "taller": "0204e887ee6dc7be4990"
+  },
+  "base:canecas": {
+   "piezas": "6da57db5172029bc00d8",
+   "resto": "e570561c847779856f02",
+   "pasos": "3c2ef207b9c0fc97bceb",
+   "taller": "3a1d0675da4d147fa0d3"
+  },
+  "base:botellero": {
+   "piezas": "841b2662e1d7cc49acd6",
+   "resto": "66bed21ad79c5e2f8443",
+   "pasos": "91847c1eb1e84f77d4a9",
+   "taller": "3a1d0675da4d147fa0d3"
+  },
+  "base:condimentero": {
+   "piezas": "7f288b88114d1a553152",
+   "resto": "808dccefe01def918f3f",
+   "pasos": "966360de7c662648d917",
+   "taller": "df76392668ac78fd4df6"
+  },
+  "base:bandejero": {
+   "piezas": "841b2662e1d7cc49acd6",
+   "resto": "e2426cb751e9a15f8fc4",
+   "pasos": "72035d076481e07e057d",
+   "taller": "3a1d0675da4d147fa0d3"
+  },
+  "base:bajo_abierto": {
+   "piezas": "3c55b32cba67a5fbcdeb",
+   "resto": "e1f408765acdca1e997f",
+   "pasos": "71d283bb22773c2c1dba",
+   "taller": "4e98c9fd0ba017de4549"
+  },
+  "base:servicio": {
+   "piezas": "5224e79091b0d240df78",
+   "resto": "8d2f7c4ed9451e70a221",
+   "pasos": "cb7740c43bf4900d963c",
+   "taller": "8d828506af91ed88767c"
+  },
+  "base:esquina_ciega": {
+   "piezas": "de6c32b8baf6623fe6e0",
+   "resto": "02667fbcf4f1ca1a7430",
+   "pasos": "89ead5047a3d9cc2908d",
+   "taller": "8d828506af91ed88767c"
+  },
+  "base:esquina_tapon": {
+   "piezas": "f81a9b9e1fa690284723",
+   "resto": "40b5e825fcc39347d55f",
+   "pasos": "be0ced1fb200a777f34f",
+   "taller": "99afd58a9db3b2b73a86"
+  },
+  "base:esquina_ciega_alta": {
+   "piezas": "0c3bb727a4478ffd484a",
+   "resto": "c8281abd333ab98793cb",
+   "pasos": "e9f45d1b6143c0bd206f",
+   "taller": "6f240d221cb43e927ab8"
+  },
+  "base:alto_1p": {
+   "piezas": "b5a444e8442a3fd0d5cf",
+   "resto": "6d234bae385fb56ba545",
+   "pasos": "18a662a86d2dcd8f8c78",
+   "taller": "6f240d221cb43e927ab8"
+  },
+  "base:alto_3p": {
+   "piezas": "33aea11bb945c16dc892",
+   "resto": "b62f3a6b38d6a20fb318",
+   "pasos": "fe20713f9d9eb8297bd3",
+   "taller": "6f240d221cb43e927ab8"
+  },
+  "base:alto_entrepanos": {
+   "piezas": "ee9d5117e1394f94c192",
+   "resto": "0d1146d5432b9b037dcd",
+   "pasos": "d25e777330cb70781b8f",
+   "taller": "6f240d221cb43e927ab8"
+  },
+  "base:alto_vidrio": {
+   "piezas": "b65f62643991c7865c35",
+   "resto": "56c4239327d4723b62d3",
+   "pasos": "0fbff16add870d7726a0",
+   "taller": "bb77ef403ebe92cf8b62"
+  },
+  "base:alto_abierto": {
+   "piezas": "993899c5338a2053ceb1",
+   "resto": "9f4ad1976373e1014369",
+   "pasos": "fe289d28a4fcbe445c21",
+   "taller": "614cafac66810d0998ae"
+  },
+  "base:platero": {
+   "piezas": "205020dd53b711785b19",
+   "resto": "84b48128c71d861ef020",
+   "pasos": "dc81cf98fd663e6a3397",
+   "taller": "6f240d221cb43e927ab8"
+  },
+  "base:escurridor": {
+   "piezas": "9e800323fd0ce6ea2af6",
+   "resto": "bc146b5b0397fa571f16",
+   "pasos": "ed7dc7d9d5ca39ca71cb",
+   "taller": "614cafac66810d0998ae"
+  },
+  "base:elevable": {
+   "piezas": "689aab9692f3c0dbd1ca",
+   "resto": "89e4c2856f0023e2cfc6",
+   "pasos": "5897e428767758290a3e",
+   "taller": "6f240d221cb43e927ab8"
+  },
+  "base:elevable_plegable": {
+   "piezas": "e68176b1128cb637c515",
+   "resto": "f5987a21e3b71bfe166d",
+   "pasos": "a22030752a117ed31607",
+   "taller": "6f240d221cb43e927ab8"
+  },
+  "base:elevable_paralelo": {
+   "piezas": "95d71e8f167bf1dc09d7",
+   "resto": "77f6e4eecb608439e0df",
+   "pasos": "c6d4d2eefce1dd38451d",
+   "taller": "6f240d221cb43e927ab8"
+  },
+  "base:alto_campana": {
+   "piezas": "3c387effbc90dbc620a9",
+   "resto": "073222384af5c8919958",
+   "pasos": "dbf2d796823552b55bad",
+   "taller": "614cafac66810d0998ae"
+  },
+  "base:alto_nevera": {
+   "piezas": "e02da4ec5375730b6c9e",
+   "resto": "dac4b28da3ed3f96b626",
+   "pasos": "72fa716f39baced676a7",
+   "taller": "6f240d221cb43e927ab8"
+  },
+  "base:pequenos_equipos": {
+   "piezas": "7f1e757e274b1a6e6653",
+   "resto": "270b5014f6bd3a51baba",
+   "pasos": "7fd696a69e4dba690adf",
+   "taller": "6f240d221cb43e927ab8"
+  },
+  "base:torre_horno": {
+   "piezas": "b7448903098bcab5f6f1",
+   "resto": "93e8fbf02db3e363c93c",
+   "pasos": "4ec5648f22eb53dbca89",
+   "taller": "784961a6a65911f55245"
+  },
+  "base:torre_horno_micro": {
+   "piezas": "a7b9ed5f2c76c9a19c30",
+   "resto": "8316b3990546c1c3e422",
+   "pasos": "17acdf630d3e36645639",
+   "taller": "784961a6a65911f55245"
+  },
+  "base:torre_equipos": {
+   "piezas": "e060ed0a447105508569",
+   "resto": "58d5af50987866c25b01",
+   "pasos": "53d4014c34ba674606b1",
+   "taller": "784961a6a65911f55245"
+  },
+  "base:torre_limpieza": {
+   "piezas": "950664366e897e9b9ace",
+   "resto": "a6ca8aa984efcd919c9f",
+   "pasos": "32e525e1e8e71f10c382",
+   "taller": "e9611ed9885fd0ee5a84"
+  },
+  "base:panel_bajo": {
+   "piezas": "24d181e62b77e2e646b9",
+   "resto": "4fe49dfacab23dab9399",
+   "pasos": "fcabf4263889efb90be0",
+   "taller": "99afd58a9db3b2b73a86"
+  },
+  "base:panel_alto": {
+   "piezas": "bcb221fbe9ac54409203",
+   "resto": "4bc8a5e749daaaac7c75",
+   "pasos": "79f4c74348baf784872b",
+   "taller": "99afd58a9db3b2b73a86"
+  },
+  "base:panel_torre": {
+   "piezas": "fedad00f5c790ab949d9",
+   "resto": "4bc8a5e749daaaac7c75",
+   "pasos": "32ec618c3c8d82e749c0",
+   "taller": "c8f2eda48222ed17914a"
+  },
+  "base:relleno": {
+   "piezas": "37251a295e2140ee8149",
+   "resto": "f15ea190cceedc2dfcc3",
+   "pasos": "813df2e2d53f767483c8",
+   "taller": "99afd58a9db3b2b73a86"
+  },
+  "base:relleno_alto": {
+   "piezas": "389718b0e08c7e3e9abd",
+   "resto": "05a5b3fbaa1e3596d0f5",
+   "pasos": "ba680f43e3734e7598c7",
+   "taller": "99afd58a9db3b2b73a86"
+  },
+  "base:relleno_torre": {
+   "piezas": "d9007017a53d612fa966",
+   "resto": "05a5b3fbaa1e3596d0f5",
+   "pasos": "d622f51336436758ef26",
+   "taller": "99afd58a9db3b2b73a86"
+  },
+  "base:terminal": {
+   "piezas": "2b7e697cb226e0347cc1",
+   "resto": "5fa8339a9e886981a404",
+   "pasos": "f3284db33cb2fb87530a",
+   "taller": "8d828506af91ed88767c"
+  },
+  "base:terminal_abierto": {
+   "piezas": "a2571cab6e302f97fe71",
+   "resto": "cf005d2cbfa3f08aa524",
+   "pasos": "0754d9dac7a21e3d3359",
+   "taller": "4e98c9fd0ba017de4549"
+  },
+  "base:terminal_alto": {
+   "piezas": "e52de283f9c5f75e2d39",
+   "resto": "3ea5c6a42a2da47b3a5a",
+   "pasos": "22778b895c22d4afad31",
+   "taller": "6f240d221cb43e927ab8"
+  },
+  "base:colgador_largo": {
+   "piezas": "eaf34f7496956fee09c2",
+   "resto": "5d706f9bad3d4071e40c",
+   "pasos": "c7ffa5fff5f5c79716b9",
+   "taller": "eb632f57074bf9077174"
+  },
+  "base:colgador_doble": {
+   "piezas": "eaf34f7496956fee09c2",
+   "resto": "0f4f2010482770de331f",
+   "pasos": "2214954b61634011f0d4",
+   "taller": "eb632f57074bf9077174"
+  },
+  "base:colgador_entrepanos": {
+   "piezas": "5980574968ba3217aeb4",
+   "resto": "08ebbcbe02e4b52d3f80",
+   "pasos": "297db931e73873d1f2f7",
+   "taller": "eb632f57074bf9077174"
+  },
+  "base:colgador_cajones": {
+   "piezas": "1f218a4399003828128b",
+   "resto": "3792a7aa1ea81d944239",
+   "pasos": "e188a72e65a79f67ce1f",
+   "taller": "840cbfc747636b6d6320"
+  },
+  "base:colgador_zapatera": {
+   "piezas": "e9270463f43af08c0932",
+   "resto": "2be85807219d5ba04340",
+   "pasos": "1663ceb96d3f98200d8c",
+   "taller": "eb632f57074bf9077174"
+  },
+  "base:cajones_afuera": {
+   "piezas": "3eb7914120dc37d87aa4",
+   "resto": "866e5a604cf50beb9b2e",
+   "pasos": "f70a3da9dc7f3275ec15",
+   "taller": "840cbfc747636b6d6320"
+  },
+  "base:zapatera_cajones": {
+   "piezas": "5b02f5863b68a646223e",
+   "resto": "7050e8200bbf0d434bcd",
+   "pasos": "6d62ca7c0e699be321f7",
+   "taller": "840cbfc747636b6d6320"
+  },
+  "base:closet_entrepanos": {
+   "piezas": "8699b1dec81414e2fe7c",
+   "resto": "a422b4c170aa2dffa9bd",
+   "pasos": "8d39f7cbab14a9dd2f85",
+   "taller": "eb632f57074bf9077174"
+  },
+  "base:cajones_entrepanos": {
+   "piezas": "4167d369cb0fa2270883",
+   "resto": "b096476fc37c477b03fa",
+   "pasos": "bd5601cfe0fd8ee4a9c1",
+   "taller": "840cbfc747636b6d6320"
+  },
+  "base:vestidor_cajones": {
+   "piezas": "64c7b0dfabb815679f26",
+   "resto": "b184d102146400845cc5",
+   "pasos": "ecfdab32e46bda5daca5",
+   "taller": "840cbfc747636b6d6320"
+  },
+  "base:zapatero": {
+   "piezas": "c58c1553b29cc036d75b",
+   "resto": "58e965662aa8334f2657",
+   "pasos": "0d5ea913b6e026fa99af",
+   "taller": "eb632f57074bf9077174"
+  },
+  "base:dividido_entrepanos": {
+   "piezas": "c2acabb13ec4e18e31f0",
+   "resto": "b348df384f7f5bfad46c",
+   "pasos": "49301d51a5e92d18094c",
+   "taller": "eb632f57074bf9077174"
+  },
+  "base:dividido_cajones": {
+   "piezas": "63750642d674cbdf7060",
+   "resto": "40f695b2051c054b401f",
+   "pasos": "6903ed6cb50b4fd455af",
+   "taller": "840cbfc747636b6d6320"
+  },
+  "base:dividido_doble": {
+   "piezas": "8b9b8fc3c3a362e0ccf1",
+   "resto": "e80520fe0bc6937dd54f",
+   "pasos": "676d53ceafa7b1b0a8c0",
+   "taller": "eb632f57074bf9077174"
+  },
+  "base:noche_3": {
+   "piezas": "fd0fcb2c2bd1c4532393",
+   "resto": "2ecf69a3fa64f47aa49e",
+   "pasos": "0878f162938311c71ec5",
+   "taller": "017978378e9c3ca1286d"
+  },
+  "base:noche_2": {
+   "piezas": "ffe1b8f430082aa74c00",
+   "resto": "904b1d580a56866c7015",
+   "pasos": "a957be93712fca3da4d4",
+   "taller": "017978378e9c3ca1286d"
+  },
+  "base:noche_nicho": {
+   "piezas": "216139e17645af19e8e9",
+   "resto": "398df76c7272b3a64cc9",
+   "pasos": "86e79e8cf96144ac1ce0",
+   "taller": "017978378e9c3ca1286d"
+  },
+  "base:noche_puerta": {
+   "piezas": "4bc9a24329c3459d72de",
+   "resto": "e8a8febb7ce88f7e7cc7",
+   "pasos": "29030b29101912b023bd",
+   "taller": "41e706281b003f3538a0"
+  },
+  "base:noche_abierta": {
+   "piezas": "3b5f3b3205ada89fa47d",
+   "resto": "6977622edc37fd97cb12",
+   "pasos": "3ca74e370517e9701d22",
+   "taller": "99afd58a9db3b2b73a86"
+  },
+  "base:comoda_6": {
+   "piezas": "672c8e2cb75f2bb2b346",
+   "resto": "d43e537807731d76ac63",
+   "pasos": "06db6c169763ceeac1c3",
+   "taller": "e81e50c97a03799b5357"
+  },
+  "base:comoda_3": {
+   "piezas": "a8ccf406fbe37d97d851",
+   "resto": "06d61c8a82fdfc1e3a0b",
+   "pasos": "415091c71055e910d256",
+   "taller": "e81e50c97a03799b5357"
+  },
+  "base:comoda_puerta": {
+   "piezas": "0e908432abddffab1b2b",
+   "resto": "dbd84081f5e38438ed4c",
+   "pasos": "909472c0d3d4f1e27194",
+   "taller": "840cbfc747636b6d6320"
+  },
+  "base:tv_puertas": {
+   "piezas": "49aa34ff5076f6b44cd8",
+   "resto": "2374561760a482c14736",
+   "pasos": "1c7e31e9e3f4be3786b5",
+   "taller": "644e3f608331aec6ae27"
+  },
+  "base:tv_cajones": {
+   "piezas": "5114a89146b9b468e989",
+   "resto": "20541038fb933f2e3375",
+   "pasos": "ebb82d596067004cf4b9",
+   "taller": "017978378e9c3ca1286d"
+  },
+  "base:tv_cajon_nicho": {
+   "piezas": "b6c6325b24ecdac740bf",
+   "resto": "3e983ae8869508665dcb",
+   "pasos": "5f322fae6eb171f51e8e",
+   "taller": "017978378e9c3ca1286d"
+  },
+  "base:tv_puerta_nicho": {
+   "piezas": "6e706de0136248ab94a2",
+   "resto": "e2c02fd3411cd0195c83",
+   "pasos": "c139428d470a399a459b",
+   "taller": "644e3f608331aec6ae27"
+  },
+  "base:tv_cajones_nicho": {
+   "piezas": "f2a7d39f7bc9d51ad2a4",
+   "resto": "b185f7d346f3dcad846d",
+   "pasos": "1e6234282d634862af45",
+   "taller": "017978378e9c3ca1286d"
+  },
+  "base:tv_abierto": {
+   "piezas": "a7ee26f8efa7b4499f56",
+   "resto": "5badead4976fe4258877",
+   "pasos": "f0297b96551e249d6bb3",
+   "taller": "99afd58a9db3b2b73a86"
+  },
+  "base:bano_cajones": {
+   "piezas": "b35a2cc9d7168a521a79",
+   "resto": "b5e3e239e96714c9cb3c",
+   "pasos": "6ee7acd69d876a371aac",
+   "taller": "e21c2923cf67cf3b8a9c"
+  },
+  "base:bano_falso": {
+   "piezas": "7017dbdae20da031890f",
+   "resto": "fee0d52a113affcf2c28",
+   "pasos": "f4cd3af3deb2ce1263f5",
+   "taller": "f4d20a49c785b74ae594"
+  },
+  "base:bano_doble": {
+   "piezas": "4a027fb02ea9f342ff82",
+   "resto": "2850787ac0bcde737e79",
+   "pasos": "60355306172f72e52058",
+   "taller": "65ea8f2f581714791700"
+  },
+  "base:bano_puertas_cajones": {
+   "piezas": "c5c848f889f5d81a6221",
+   "resto": "88f67106abdb4de5a1b9",
+   "pasos": "8fbfdd6e7cc6723169e1",
+   "taller": "ab938d905f92eb5cead6"
+  },
+  "base:bano_cajonero": {
+   "piezas": "649ae2358b8d8b940364",
+   "resto": "2037c3a7512c47525abb",
+   "pasos": "58e9b6fe6c13ef43afdb",
+   "taller": "2faa8d5c52a1a0f47110"
+  },
+  "base:bano_abierto": {
+   "piezas": "4c701205610298c1f3b6",
+   "resto": "f1ea480d5aebab14e520",
+   "pasos": "0b36b5b1c9a22bf99d82",
+   "taller": "e67c3d718409845f0ebc"
+  },
+  "base:bano_torre": {
+   "piezas": "57c9466b6f5a59ab4d3a",
+   "resto": "bff4b6503e18cfb2dd9a",
+   "pasos": "42a504db8e0bb942cf64",
+   "taller": "f2205f9a693fb1035fff"
+  },
+  "base:bano_alto": {
+   "piezas": "7aa933a7a6413920e3c4",
+   "resto": "4ff0949e19bc026eba6f",
+   "pasos": "bf05bac3214a366cb9cb",
+   "taller": "bb77ef403ebe92cf8b62"
+  },
+  "base:libro_puertas": {
+   "piezas": "d87148e501a76b6ace4c",
+   "resto": "4e5b2ba971310488dfba",
+   "pasos": "7216f6871386f57cb5da",
+   "taller": "eb632f57074bf9077174"
+  },
+  "base:libro_dividida": {
+   "piezas": "adf8eb3aef30949900c2",
+   "resto": "f58d7bd0a524575a98b9",
+   "pasos": "c4fa7417b0c22db30464",
+   "taller": "eb632f57074bf9077174"
+  },
+  "base:libro_cajones": {
+   "piezas": "c4a3005f73bc3c205684",
+   "resto": "7e21da40e877d7c31c6b",
+   "pasos": "dddb5ee86a6c1f30584e",
+   "taller": "e81e50c97a03799b5357"
+  },
+  "base:escobero": {
+   "piezas": "a64d41514d01004dc053",
+   "resto": "ff34e5cc4de2e0e84d02",
+   "pasos": "10d5eacf17daadf2c278",
+   "taller": "eb632f57074bf9077174"
+  },
+  "base:alacena": {
+   "piezas": "de17d5b54c532df7683f",
+   "resto": "11220f1e67dc5eed7832",
+   "pasos": "1494927b084661a3cbf5",
+   "taller": "eb632f57074bf9077174"
+  },
+  "base:zapatero_puertas": {
+   "piezas": "d6eb1222b500fb08d38a",
+   "resto": "ce3f0e10043c0935ee9d",
+   "pasos": "b0c3361d46db5bbb9797",
+   "taller": "eb632f57074bf9077174"
+  },
+  "base:cajonero": {
+   "piezas": "e07f7366bf7fdb02c615",
+   "resto": "1741d1c648a7c082b4b4",
+   "pasos": "d28bac4987460ca8f702",
+   "taller": "e81e50c97a03799b5357"
+  },
+  "base:barra": {
+   "piezas": "394c5a7a13fc21b4a483",
+   "resto": "1172d57c94f01268a6f9",
+   "pasos": "ff856746978eac2786d0",
+   "taller": "99afd58a9db3b2b73a86"
+  },
+  "base:listones": {
+   "piezas": "8b4daa439946a372ffde",
+   "resto": "4bc8a5e749daaaac7c75",
+   "pasos": "8977b2a2df0a5410cf02",
+   "taller": "99afd58a9db3b2b73a86"
+  },
+  "base:cabecera": {
+   "piezas": "8d95b5c825ddb961b120",
+   "resto": "3d6a3217fe1c7a3101ce",
+   "pasos": "daf6bfaaa5b5b47cf47c",
+   "taller": "99afd58a9db3b2b73a86"
+  },
+  "base:esquina_tapon_alta": {
+   "piezas": "cb4f90e38c29d9b9fd06",
+   "resto": "a79961b93f20c2699e83",
+   "pasos": "b10ff74f30399528c75e",
+   "taller": "99afd58a9db3b2b73a86"
+  },
+  "base:torre_nevera": {
+   "piezas": "21016e387a102a611ff9",
+   "resto": "cd313d392a0adeb9a798",
+   "pasos": "a114d086cce01dfd717a",
+   "taller": "f406685d0e8c4de5bab0"
+  },
+  "base:cama_cajon": {
+   "piezas": "691707a6f0bd19475219",
+   "resto": "f3ff0890ee4d044b91cd",
+   "pasos": "5669baf14fad519ee949",
+   "taller": "017978378e9c3ca1286d"
+  },
+  "base:cama_baul": {
+   "piezas": "3f94063a52df60760ab0",
+   "resto": "1fef1ed5fb5ff9d20500",
+   "pasos": "c1a685562b78226c9045",
+   "taller": "99afd58a9db3b2b73a86"
+  },
+  "base:am_cajonera_escalonada": {
+   "piezas": "c635f308377794d47cc3",
+   "resto": "db418de5d4dcd994640c",
+   "pasos": "2105056902bfe19f13a8",
+   "taller": "3a1d0675da4d147fa0d3"
+  },
+  "base:am_cajonera_dos_uno": {
+   "piezas": "de7028e56b0b43c0f951",
+   "resto": "81f7538ddd00070f24a1",
+   "pasos": "e5bec6a040cadb092fd2",
+   "taller": "3a1d0675da4d147fa0d3"
+  },
+  "base:am_cajonera_cuatro": {
+   "piezas": "0f6ed1e1e9d67e1178ed",
+   "resto": "e95aa74d3d8101711220",
+   "pasos": "1ba3e21118304f9b7749",
+   "taller": "3a1d0675da4d147fa0d3"
+  },
+  "base:am_cajon_2p": {
+   "piezas": "4e46e4dcf6c414e97592",
+   "resto": "f4c5738fcace7a7d4fc1",
+   "pasos": "71f78498fdf55db04d33",
+   "taller": "0204e887ee6dc7be4990"
+  },
+  "base:am_2cajones_2p": {
+   "piezas": "20ededdbff2cc779b0dc",
+   "resto": "0780beff00a0dd74ec6d",
+   "pasos": "b461c33f5d7fc498ecb7",
+   "taller": "c21a0095d21cf35393ee"
+  },
+  "base:am_fregadero_fijo": {
+   "piezas": "c21ed200e0a6b29b5d45",
+   "resto": "b1db2d74be64dbaccf13",
+   "pasos": "097d37c0884480a10ece",
+   "taller": "f7ddab490b83bb5d45a0"
+  },
+  "base:am_estufa_2hondos": {
+   "piezas": "247c1accd194ee44fbd2",
+   "resto": "f77f041efda3206e9149",
+   "pasos": "2994469605ad13ce2a9e",
+   "taller": "3a1d0675da4d147fa0d3"
+  },
+  "base:am_estufa_3": {
+   "piezas": "87291ec54fa99d8886f0",
+   "resto": "d279cedba93fedad1cd0",
+   "pasos": "1230f1b8f3ccd4e62c16",
+   "taller": "3a1d0675da4d147fa0d3"
+  },
+  "base:am_lavavajillas_panel": {
+   "piezas": "f535814782d1d001907e",
+   "resto": "6c612eefd396111a1e31",
+   "pasos": "73410a3376e597dbb656",
+   "taller": "99afd58a9db3b2b73a86"
+  },
+  "base:am_rincon": {
+   "piezas": "289da5e930038044a248",
+   "resto": "0278d46de95e6019d9c1",
+   "pasos": "3fff85708d35b243eab5",
+   "taller": "99afd58a9db3b2b73a86"
+  },
+  "base:am_torre_horno_3": {
+   "piezas": "17ee85df7c5145d06b94",
+   "resto": "efe34606cd0a568a7692",
+   "pasos": "92b8ba448df90d9773f9",
+   "taller": "784961a6a65911f55245"
+  },
+  "base:am_torre_media": {
+   "piezas": "6ff5a3a76fe4bc29d4d0",
+   "resto": "c29a83736d57784fece0",
+   "pasos": "89f0b4d049d26f72d61e",
+   "taller": "784961a6a65911f55245"
+  },
+  "base:am_torre_cajones": {
+   "piezas": "503ea3ce43609ed7bb7f",
+   "resto": "1bfec72f79167da82687",
+   "pasos": "cae38cee7691dd6179d0",
+   "taller": "bc79ab090fee9fb0535b"
+  },
+  "base:am_alto_micro": {
+   "piezas": "acbfc75d949b77d928a5",
+   "resto": "1083f9a89b11b02a4c45",
+   "pasos": "33f0327c8cea9952d315",
+   "taller": "6f240d221cb43e927ab8"
+  },
+  "base:am_botellero_alto": {
+   "piezas": "ded7f952a46345cdc62f",
+   "resto": "a836bd18f7eb89f2d28d",
+   "pasos": "cbc239b4358c85204b82",
+   "taller": "614cafac66810d0998ae"
+  },
+  "base:am_espalda": {
+   "piezas": "60517e26cd75612d1254",
+   "resto": "5216debb21f09d248a3b",
+   "pasos": "3613eafbe597a3d88f94",
+   "taller": "99afd58a9db3b2b73a86"
+  },
+  "base:am_repisa": {
+   "piezas": "8d9e3a2d28682b98b0c5",
+   "resto": "39452b616263c67d0bc3",
+   "pasos": "b8e7f36cd24817e1c106",
+   "taller": "99afd58a9db3b2b73a86"
+  },
+  "base:am_costado_nevera": {
+   "piezas": "b3b72475d489a0b0d506",
+   "resto": "4bc8a5e749daaaac7c75",
+   "pasos": "dc68eaadcff252b2c72c",
+   "taller": "c8f2eda48222ed17914a"
+  },
+  "base:am_relleno_nevera": {
+   "piezas": "298b2a17c593ede66cfa",
+   "resto": "05a5b3fbaa1e3596d0f5",
+   "pasos": "ffa4a6fa4538f6db307d",
+   "taller": "99afd58a9db3b2b73a86"
+  }
+ },
+ "proyectos": {
+  "ejemplo": {
+   "huella": "m1st51zraku9",
+   "csv": "0f8393b6730d0aeade4e",
+   "costo": "1f285f4129abedc8f1fa",
+   "plan": "03f6325556edad7e7ef6",
+   "despiece": "65100bec743447c62cb7",
+   "muebles": [
+    {
+     "piezas": "4f53cda18c2baa0c0354",
+     "resto": "20122b38daf99e257615",
+     "pasos": "4f53cda18c2baa0c0354",
+     "taller": "643d5437104296e21d90"
+    },
+    {
+     "piezas": "246c0a2b04b84ed42439",
+     "resto": "4bc8a5e749daaaac7c75",
+     "pasos": "24051edf7fd81522a08e",
+     "taller": "c8f2eda48222ed17914a"
+    },
+    {
+     "piezas": "bdd713595da9a6b16073",
+     "resto": "91efec589052c8109347",
+     "pasos": "ac62ecc097cd19105237",
+     "taller": "1152d24a35a7ab6cc91b"
+    },
+    {
+     "piezas": "31ee78e89025b14a98cf",
+     "resto": "808f4e8000c19fdd48ab",
+     "pasos": "0524ead0050898fa0d31",
+     "taller": "aaf37d9e578c41c072ee"
+    },
+    {
+     "piezas": "8a0d7add0762d8526593",
+     "resto": "0b2a3c9a0a900ae78421",
+     "pasos": "7ca24001d7e8a4944ee7",
+     "taller": "21f081e6bc662d40bb6b"
+    },
+    {
+     "piezas": "7f288b88114d1a553152",
+     "resto": "808dccefe01def918f3f",
+     "pasos": "45e5007ec107217976f0",
+     "taller": "df76392668ac78fd4df6"
+    },
+    {
+     "piezas": "d37e99bb109e5baa5399",
+     "resto": "dba41ec77c2bc5266890",
+     "pasos": "46455d41ccdf60617b2c",
+     "taller": "aa15ea9b094fee2f18e3"
+    },
+    {
+     "piezas": "055d02ed468bdbc067e3",
+     "resto": "56d733e9a8399208c0ae",
+     "pasos": "37a2fb7c5b2866583826",
+     "taller": "042effffc78996482c3b"
+    },
+    {
+     "piezas": "c731c3a070cfaf2b8302",
+     "resto": "178e1c2ad9e197598554",
+     "pasos": "441b6ba16db4525c726d",
+     "taller": "498a8e1cdbc8cc393153"
+    },
+    {
+     "piezas": "ac5fa415bec5d5e5a72d",
+     "resto": "9f4ad1976373e1014369",
+     "pasos": "9491566efd3831a1b1fc",
+     "taller": "57bb52307f2fa0b3d73c"
+    },
+    {
+     "piezas": "4f53cda18c2baa0c0354",
+     "resto": "c09001f048d2d8d5eb14",
+     "pasos": "4f53cda18c2baa0c0354",
+     "taller": "643d5437104296e21d90"
+    },
+    {
+     "piezas": "b214789aab4a58046e84",
+     "resto": "55af4d544ac54d679705",
+     "pasos": "0cf498653ae1be02d080",
+     "taller": "b1b104167e1a8de40fa1"
+    },
+    {
+     "piezas": "8fe777f3d898a61829f3",
+     "resto": "a3c0fd7b458c9fd09daf",
+     "pasos": "49cbcb9e1ccad060a982",
+     "taller": "c8f2eda48222ed17914a"
+    },
+    {
+     "piezas": "7a7d3d55a841630e5f7b",
+     "resto": "8776dc205b020813195b",
+     "pasos": "2c99dfe49765aaf58296",
+     "taller": "54f6667dcde9ff5ea2fe"
+    }
+   ]
+  },
+  "CLN-F": {
+   "huella": "ieut0j18rf28x",
+   "csv": "7251e960923e446b89f1",
+   "costo": "cf6285cab182b1f4d8ba",
+   "plan": "4b1c9af136dfe8730c00",
+   "despiece": "6c47d6c13cf3b2b43354",
+   "muebles": [
+    {
+     "piezas": "fc03f9d5817d72a24e05",
+     "resto": "05a5b3fbaa1e3596d0f5",
+     "pasos": "dc632d3ee07fed62e6a2",
+     "taller": "99afd58a9db3b2b73a86"
+    },
+    {
+     "piezas": "e8c68a25930c0df3e7d4",
+     "resto": "4bc8a5e749daaaac7c75",
+     "pasos": "638231ab18f8b9994751",
+     "taller": "c8f2eda48222ed17914a"
+    },
+    {
+     "piezas": "4f53cda18c2baa0c0354",
+     "resto": "428a3c0a8aa5e0a5403d",
+     "pasos": "4f53cda18c2baa0c0354",
+     "taller": "643d5437104296e21d90"
+    },
+    {
+     "piezas": "e8c68a25930c0df3e7d4",
+     "resto": "4bc8a5e749daaaac7c75",
+     "pasos": "d2ce3607557336d1eebe",
+     "taller": "c8f2eda48222ed17914a"
+    },
+    {
+     "piezas": "e6ecb7f989a9568281ae",
+     "resto": "ecb9e621b1f0c53ae888",
+     "pasos": "7f8083146bd4f8334963",
+     "taller": "0437e4c3ecb17d8afe3f"
+    },
+    {
+     "piezas": "54d9c669c49817ac9207",
+     "resto": "abbe21ed49780770af3b",
+     "pasos": "108751be990011670169",
+     "taller": "bbd73ff90de7480eca09"
+    },
+    {
+     "piezas": "8d8e0f12931779248f08",
+     "resto": "ac931f952889be9e106c",
+     "pasos": "5f0323736cb1788a7e33",
+     "taller": "2175ae4362dbf99963e4"
+    },
+    {
+     "piezas": "b663e92a79e2da8620f2",
+     "resto": "13dec252e80667cd5385",
+     "pasos": "5403545d7493cce81740",
+     "taller": "66751ed51447e040a4ad"
+    },
+    {
+     "piezas": "8e4876eedd5cf95849b8",
+     "resto": "9b3dba93d3c131b4285a",
+     "pasos": "55ceb9bd89693d31dd4c",
+     "taller": "64c6ff52582abcb5db61"
+    },
+    {
+     "piezas": "37251a295e2140ee8149",
+     "resto": "f15ea190cceedc2dfcc3",
+     "pasos": "689c79496d2e179d66c9",
+     "taller": "99afd58a9db3b2b73a86"
+    },
+    {
+     "piezas": "10530c060a35ba294fb6",
+     "resto": "abbf94b89f8428149068",
+     "pasos": "5ba82ec92233abbc83ba",
+     "taller": "1479337b89bf904eddd8"
+    },
+    {
+     "piezas": "0c34ab119c4385e23aff",
+     "resto": "97e33fdfe57abbad3214",
+     "pasos": "bfc09e871ed26cca0367",
+     "taller": "e3ca959eaf551be72271"
+    },
+    {
+     "piezas": "3c387effbc90dbc620a9",
+     "resto": "073222384af5c8919958",
+     "pasos": "b3f83caea2ef19793d31",
+     "taller": "efc40ae65227111c314c"
+    },
+    {
+     "piezas": "4f53cda18c2baa0c0354",
+     "resto": "b29d880862051a3c3fb5",
+     "pasos": "4f53cda18c2baa0c0354",
+     "taller": "643d5437104296e21d90"
+    },
+    {
+     "piezas": "17c046b01908de73f769",
+     "resto": "fc41b843de342a3b0bb3",
+     "pasos": "0c08ecfcfce5246f89b6",
+     "taller": "e4bc43a44635af2f7bfd"
+    },
+    {
+     "piezas": "1c88ae2a67f76b7637ae",
+     "resto": "05a5b3fbaa1e3596d0f5",
+     "pasos": "15ac329c2aed90a131e8",
+     "taller": "99afd58a9db3b2b73a86"
+    }
+   ]
+  },
+  "KLA-F": {
+   "huella": "kkuesw1bexp5y",
+   "csv": "49ddd67d6849aa9f39c8",
+   "costo": "2e38e0437c60552baff2",
+   "plan": "e7852723496c55f3da4d",
+   "despiece": "c5bd37f7a6b366f0bb52",
+   "muebles": [
+    {
+     "piezas": "682361542a048c4a0ef9",
+     "resto": "9e8bc5977b1485648482",
+     "pasos": "5012540c9985b341ebf9",
+     "taller": "bde341e0febcff668565"
+    },
+    {
+     "piezas": "af04f8f580d50bd5da21",
+     "resto": "37e1c80c11b04284cff0",
+     "pasos": "ab3cb2627a78d68ccb52",
+     "taller": "56932b0d90ffc6472af4"
+    },
+    {
+     "piezas": "bfe15162841eb997862a",
+     "resto": "57cb5542f988c4266904",
+     "pasos": "dad6f5634a607262ffe8",
+     "taller": "bde341e0febcff668565"
+    }
+   ]
+  },
+  "confirmar": {
+   "huella": "10bs3vqgcj60k",
+   "csv": "b351ae2a4dbc8f176104",
+   "costo": "1893d7c12e4c009fb480",
+   "plan": "934c4cc3e4d2a25bbef4",
+   "despiece": "745c554d41e42d78081c",
+   "muebles": [
+    {
+     "piezas": "fd0fcb2c2bd1c4532393",
+     "resto": "2ecf69a3fa64f47aa49e",
+     "pasos": "0878f162938311c71ec5",
+     "taller": "017978378e9c3ca1286d"
+    },
+    {
+     "piezas": "31ee78e89025b14a98cf",
+     "resto": "808f4e8000c19fdd48ab",
+     "pasos": "387dcabb9bb8b601a8a1",
+     "taller": "09818ca295393cced857"
+    }
+   ]
+  }
+ }
+}

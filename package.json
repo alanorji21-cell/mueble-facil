@@ -1,0 +1,42 @@
+{
+  "name": "regresion-mueble-facil",
+  "private": true,
+  "version": "2.1.0",
+  "type": "module",
+  "engines": {
+    "node": "22.24.0",
+    "npm": "10.9.9"
+  },
+  "scripts": {
+    "ciclo": "node ciclo.mjs",
+    "comprobar": "node entorno/comprobar.mjs",
+    "test": "node correr.mjs",
+    "unitarias": "node correr.mjs unitarias",
+    "navegador": "node correr.mjs navegador",
+    "anteriores": "node correr.mjs anteriores",
+    "fuego": "node herramientas/fuego.mjs",
+    "instalar-navegador": "playwright install chromium",
+    "informe": "playwright show-report resultados/navegador-html",
+    "esperados": "node herramientas/generar-esperados.mjs",
+    "empaquetar": "node herramientas/empaquetar.mjs",
+    "web": "node herramientas/comprobar-web.cjs",
+    "verificar": "node verificar.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.188.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "jspdf": "4.2.1",
+    "pdfjs-dist": "6.5.438",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.188.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.5",
+    "vite-plugin-singlefile": "2.3.4",
+    "vitest": "5.1.2"
+  }
+}

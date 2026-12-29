@@ -1,0 +1,8 @@
+node_modules
+resultados
+.tmp
+fuente/dist
+fuente/dist-web
+fuente/pruebas/salida*
+resultados-nuevos
+.git

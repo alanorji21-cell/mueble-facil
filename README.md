@@ -1,49 +1,40 @@
-# Mueble Fácil 5.4.1 — paquete de integración
+# Mueble Fácil 5.4.1
 
-Repositorio público para transferir a Code el avance verificado de Mueble Fácil.
+La aplicación completa: código fuente, HTML para abrir con doble clic y la batería que la comprueba.
 
-**Este repositorio todavía no contiene la aplicación completa.** Contiene los archivos de integración que Code debe aplicar sobre su fuente 5.4.0. Después de integrarlos y verificarlos, Code debe subir la fuente completa y el HTML resultante.
+| Carpeta | Qué hay |
+|---|---|
+| `aplicacion/` | `mueble-facil-5.4.1.html`, listo para usar, y su huella |
+| `fuente/` | El código. `VERSIONES.md` dice qué trae cada versión |
+| `unitarias/`, `navegador/`, `datos/`, `entorno/`, `herramientas/` | La batería 2.1.0: 117 pruebas y la prueba de fuego |
+| `evaluaciones/` | Versiones y proyectos anteriores contra los que se compara |
+| `ultima-corrida/` | Resultados de la última corrida completa |
+| `integracion/` | El paquete original de la 5.4.1, tal como llegó |
 
-## Cómo debe trabajar Code
+## Comprobarla
 
-1. Clonar este repositorio:
+Hace falta Docker con 4 núcleos o más. Tarda cerca de hora y media:
 
-   ```sh
-   git clone https://github.com/alanorji21-cell/mueble-facil.git
-   ```
+```sh
+docker build --platform linux/amd64 -t mueble-facil-regresion .
+docker run --rm --init --network none --shm-size=1g -v "${PWD}/resultados-nuevos:/bateria/resultados" mueble-facil-regresion npm run ciclo
+```
 
-2. Leer este archivo y copiar los archivos de `integracion/` sobre una copia de su fuente 5.4.0, conservando las rutas indicadas.
-3. Actualizar aplicación a 5.4.1 y batería a 2.1.0.
-4. Agregar al inventario la prueba `04-resumen-comercial.test.ts`, conservando las 116 pruebas anteriores. Total esperado: 117.
-5. Actualizar rutas, manifiesto y SHA-256 de forma consistente.
-6. Ejecutar compilación, 117 pruebas, históricos, fuego y apertura web con y sin conexión.
-7. Subir el proyecto completo en una rama `integracion/5.4.1` y abrir un pull request. No sobrescribir `main` con una fuente distinta sin revisión.
+Debe terminar con `SE CUMPLEN TODOS LOS CRITERIOS`. Para abrir la versión web con y sin conexión, cambie `npm run ciclo` por `npm run web`. El detalle está en `LEEME.md` y lo encontrado en `INFORME.md`.
 
-## Contenido
-
-- `integracion/fuente/src/exportar/describir.ts`: corrección del resumen comercial. Cuenta entrepaños fijos y móviles sin confundir otros cierres.
-- `integracion/unitarias/04-resumen-comercial.test.ts`: regresión de singular, plural, nombre personalizado, persistencia y biblioteca.
-- `integracion/fuente/herramientas/web.mjs`: generador web con navegación network-first y respaldo sin conexión.
-- `integracion/web/sw.js`: referencia del service worker verificado en la entrega web.
-- `integracion/aplicacion/SHA256.txt`: identidad del HTML 5.4.1 verificado.
-
-## Antecedente de verificación
-
-Estos resultados se obtuvieron antes de crear este paquete; Code debe repetirlos y reportar solo sus propias ejecuciones:
-
-- 117/117 pruebas superadas.
-- 0 fallidas, 0 omitidas y 0 no ejecutadas.
-- 2.501 comprobaciones históricas correctas.
-- Fuego: línea base 88/88, cinco mutantes detectados y controles correctos.
-- Apertura web y reapertura sin internet comprobadas.
-- La propuesta del clóset dice «2 puertas, 2 entrepaños».
-
-SHA-256 del HTML 5.4.1 de referencia:
+SHA-256 del HTML:
 
 ```text
 30e6e2c4d807186da7469feed6befeda035cfe5d78bdcca7ee31291b9e48dbea
 ```
 
+## Compilarla
+
+```sh
+cd fuente && npm ci && npm run build      # deja fuente/dist/index.html
+npm run web                               # deja fuente/dist-web/, para publicar
+```
+
 ## Alcance
 
-No agregar módulos, radios, arcos ni curvas. No cambiar geometría, piezas, códigos, costos ni reglas de armado. No modificar pruebas o datos esperados para ocultar fallas. No declarar prototipos físicos ni fabricación aprobados.
+Que las pruebas pasen dice que lo desarrollado se conserva. No dice que la aplicación diseñe cualquier mueble ni que esté habilitada para fabricar. No hay prototipos físicos aprobados.

@@ -1,0 +1,9 @@
+Sin WebGL y en celular
+  ✓ este navegador no tiene WebGL
+  ✓ el dibujo sale igual
+  ✓ se escoge tocando y se edita en «Ajustes»
+  ✓ nada se sale a lo ancho
+  ✓ el botón de crear está a la vista
+  ✓ sin errores de la aplicación
+
+6 bien, 0 mal

@@ -1,0 +1,233 @@
+{
+ "codigo": "KLA-D",
+ "pruebas": [
+  {
+   "ok": true,
+   "prueba": "Piezas del modelo = lista (75 / 75), sin códigos repetidos",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Cada pieza una vez en el CSV",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Cada pieza una vez en la pantalla",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Una etiqueta por pieza",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Cada pieza está en la carpeta del taller",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": false,
+   "prueba": "Cada pieza una vez en el plan de corte (dibujo en pantalla)",
+   "detalle": [
+    "M1-01: 0",
+    "M2-01: 0",
+    "M2-02: 0",
+    "M2-04: 0",
+    "M2-08: 0",
+    "M2-09: 0",
+    "M3-01: 0",
+    "M3-02: 0",
+    "M3-04: 0",
+    "M3-06: 0",
+    "M3-39: 0",
+    "M3-41: 0",
+    "M4-01: 0",
+    "M4-02: 0",
+    "M4-04: 0",
+    "M4-14: 0",
+    "M5-01: 0",
+    "M5-02: 0",
+    "M5-04: 0",
+    "M6-01: 0"
+   ],
+   "cuantos": 20
+  },
+  {
+   "ok": true,
+   "prueba": "Medida de cada pieza = la del modelo; corte = terminado menos cantos",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Plan de corte: 55 piezas puestas sin montarse, con sierra, veta y cortes de lado a lado (lámina 2440 × 1830)",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": false,
+   "prueba": "Todas las piezas salen de la lámina",
+   "detalle": [
+    "M2-01 Costado 2620 × 600",
+    "M2-02 Costado 2620 × 600",
+    "M2-04 Trasero 2584 × 1164",
+    "M2-08 Puerta 2616 × 596",
+    "M2-09 Puerta 2616 × 596",
+    "M3-01 Costado 2620 × 600",
+    "M3-02 Costado 2620 × 600",
+    "M3-04 Trasero 2584 × 1164",
+    "M3-06 División vertical 2584 × 582",
+    "M3-39 Puerta 2616 × 596",
+    "M3-41 Puerta 2616 × 596",
+    "M4-01 Costado 2620 × 600",
+    "M4-02 Costado 2620 × 600",
+    "M4-04 Trasero 2584 × 564",
+    "M4-14 Puerta 2616 × 596",
+    "M5-01 Costado 2620 × 600",
+    "M5-02 Costado 2620 × 600",
+    "M5-04 Trasero 2584 × 514",
+    "M1-01 Panel lateral 2620 × 615",
+    "M6-01 Panel lateral 2620 × 615"
+   ],
+   "cuantos": 20
+  },
+  {
+   "ok": true,
+   "prueba": "Ninguna pieza atraviesa otra dentro de su mueble",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Ningún mueble atraviesa a otro",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": false,
+   "prueba": "Nada cruza columnas, vigas ni obstáculos",
+   "detalle": [
+    "A2 Gavetas y ropa larga (Base) × Columna al fondo",
+    "A2 Gavetas y ropa larga (Trasero) × Columna al fondo",
+    "A2 Gavetas y ropa larga (Tapa) × Columna al fondo",
+    "A2 Gavetas y ropa larga (Entrepaño fijo) × Columna al fondo",
+    "A2 Gavetas y ropa larga (Cajón: costado) × Columna al fondo",
+    "A2 Gavetas y ropa larga (Cajón: espaldar) × Columna al fondo",
+    "A2 Gavetas y ropa larga (Cajón: fondo) × Columna al fondo"
+   ],
+   "cuantos": 7
+  },
+  {
+   "ok": false,
+   "prueba": "Puertas y cajones abren sin chocar",
+   "detalle": [
+    "A2 Gavetas y ropa larga: Cajón: costado contra Columna al fondo",
+    "A2 Gavetas y ropa larga: Cajón: espaldar contra Columna al fondo",
+    "A2 Gavetas y ropa larga: Cajón: fondo contra Columna al fondo"
+   ],
+   "cuantos": 3
+  },
+  {
+   "ok": true,
+   "prueba": "Cuentas de la cotización y valor de la propuesta",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Cerrar y abrir no cambia nada",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Importar el JSON en un navegador limpio da lo mismo",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Sin errores internos del navegador",
+   "detalle": [],
+   "cuantos": 0
+  }
+ ],
+ "uso": {
+  "tubos": [
+   "A1 Doble colgador: tubo de 1154, a 1000 mm del piso; 982 mm libres debajo",
+   "A1 Doble colgador: tubo de 1154, a 2032 mm del piso; 864 mm libres debajo",
+   "A2 Gavetas y ropa larga: tubo de 563, a 2032 mm del piso; 1196 mm libres debajo",
+   "A2 Gavetas y ropa larga: tubo de 563, a 2032 mm del piso; 2014 mm libres debajo"
+  ],
+  "entrepanos": [
+   "A1 Doble colgador: Entrepaño fijo 1164 × 582, a 1150",
+   "A1 Doble colgador: Entrepaño fijo 1164 × 582, a 2182",
+   "A2 Gavetas y ropa larga: Entrepaño fijo 573 × 582, a 818",
+   "A2 Gavetas y ropa larga: Entrepaño fijo 573 × 582, a 2182",
+   "A2 Gavetas y ropa larga: Entrepaño fijo 573 × 582, a 2182",
+   "A3 Zapatera: Entrepaño fijo 564 × 582, a 2182",
+   "A3 Zapatera: Entrepaño 564 × 562, a 272.8",
+   "A3 Zapatera: Entrepaño 564 × 562, a 545.5",
+   "A3 Zapatera: Entrepaño 564 × 562, a 818.3",
+   "A3 Zapatera: Entrepaño 564 × 562, a 1091",
+   "A3 Zapatera: Entrepaño 564 × 562, a 1363.8",
+   "A3 Zapatera: Entrepaño 564 × 562, a 1636.5",
+   "A3 Zapatera: Entrepaño 564 × 562, a 1909.3",
+   "A4 Bolsos: Entrepaño fijo 514 × 582, a 2182",
+   "A4 Bolsos: Entrepaño 514 × 562, a 545.5",
+   "A4 Bolsos: Entrepaño 514 × 562, a 1091",
+   "A4 Bolsos: Entrepaño 514 × 562, a 1636.5"
+  ],
+  "puertas": [
+   "A1 Doble colgador: 596 × 2616, borde de abajo a 2, 20.2 kg",
+   "A1 Doble colgador: 596 × 2616, borde de abajo a 2, 20.2 kg",
+   "A2 Gavetas y ropa larga: 596 × 2616, borde de abajo a 2, 20.2 kg",
+   "A2 Gavetas y ropa larga: 596 × 2616, borde de abajo a 2, 20.2 kg",
+   "A3 Zapatera: 596 × 2616, borde de abajo a 2, 20.2 kg"
+  ],
+  "equipos": [],
+  "izar": [
+   "A1 Doble colgador: caja de 2620 × 600; parada se gira con 2688 de alto; techo 2620",
+   "A2 Gavetas y ropa larga: caja de 2620 × 600; parada se gira con 2688 de alto; techo 2620",
+   "A3 Zapatera: caja de 2620 × 600; parada se gira con 2688 de alto; techo 2620",
+   "A4 Bolsos: caja de 2620 × 600; parada se gira con 2688 de alto; techo 2620"
+  ]
+ },
+ "puertas": 5,
+ "herrajes": [
+  [
+   "Bisagra recta (Bonuit HBM997)",
+   "30 und"
+  ],
+  [
+   "Expulsor push",
+   "10 und"
+  ],
+  [
+   "Riel para cajón de 450 mm (push) (Bonuit HRE677)",
+   "4 par"
+  ],
+  [
+   "Soporte de entrepaño",
+   "40 und"
+  ],
+  [
+   "Soporte de tubo",
+   "8 und"
+  ],
+  [
+   "Tubo para colgar de 1154 mm",
+   "2 und"
+  ],
+  [
+   "Tubo para colgar de 563 mm",
+   "2 und"
+  ]
+ ]
+}

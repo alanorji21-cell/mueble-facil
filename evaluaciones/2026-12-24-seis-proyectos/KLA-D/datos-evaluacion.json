@@ -1,0 +1,1195 @@
+{
+ "codigo": "KLA-D",
+ "webgl": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+ "registro": [
+  {
+   "tipo": "no se pudo",
+   "texto": "Poner tres anchos de pared (365 / 361 / 358): solo hay uno. Se usó 365 y dos obstáculos en la pared derecha."
+  },
+  {
+   "tipo": "supuesto",
+   "texto": "La cama (140 × 190 × 50) y el sitio de la columna (A=150, medido en el dibujo) no están en el texto del PDF. La cama se puso a 100 cm del frente."
+  },
+  {
+   "tipo": "rechazo",
+   "texto": "R1 Remate izquierdo · Ancho = 15 mm: «15» no sirve. Va de 20 a 300 mm. Sigue en 50."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "R1 Remate izquierdo: La pieza «Relleno» mide 2516 × 50 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "R1 Remate izquierdo: La pieza «Listón del relleno» mide 2516 × 60 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina."
+  },
+  {
+   "tipo": "cambio",
+   "texto": "R1 y R2: el relleno mínimo es de 2 cm y el PDF da 1,5. Se usó un panel lateral de 15 mm, que tapa el espacio pero no se puede ajustar en obra."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "R1 Remate izquierdo: La pieza «Panel lateral» mide 2620 × 615 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina."
+  },
+  {
+   "tipo": "rechazo",
+   "texto": "A1, dejar una sola puerta de piso a techo: No se hizo el cambio. El nivel 1 quedó detrás de una puerta, pero encima no hay puertas. Hubo que quitar y volver a poner la marca «detrás de la puerta» nivel por nivel."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "A1 Doble colgador: La pieza «Costado» mide 2620 × 600 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "A1 Doble colgador: La pieza «Trasero» mide 2584 × 1164 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "A1 Doble colgador: La pieza «Puerta» mide 2616 × 596 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina."
+  },
+  {
+   "tipo": "cambio",
+   "texto": "A1: barra alta pedida a 190 cm. Salió a unos 203 cm, porque la barra solo puede bajar 15 cm del entrepaño de arriba."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "A2 Gavetas y ropa larga: La pieza «Costado» mide 2620 × 600 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "A2 Gavetas y ropa larga: La pieza «Trasero» mide 2584 × 1164 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "A2 Gavetas y ropa larga: La pieza «División vertical» mide 2584 × 582 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "A2 Gavetas y ropa larga: La pieza «Puerta» mide 2616 × 596 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "A2 Gavetas y ropa larga: «A2 Gavetas y ropa larga» se cruza con «Columna al fondo»."
+  },
+  {
+   "tipo": "no se pudo",
+   "texto": "Rebajar A2 por detrás para la columna: no hay recortes. El mueble queda cruzado con la columna y la aplicación lo marca como error. Se dejó así."
+  },
+  {
+   "tipo": "no se pudo",
+   "texto": "Puertas con espejo: no hay espejo, ni su peso, ni herraje para puerta pesada. Quedaron de tablero Fume."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "A3 Zapatera: La pieza «Costado» mide 2620 × 600 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "A3 Zapatera: La pieza «Trasero» mide 2584 × 564 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "A3 Zapatera: La pieza «Puerta» mide 2616 × 596 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina."
+  },
+  {
+   "tipo": "no se pudo",
+   "texto": "Entrepaños inclinados con retención y ventilación: salieron siete entrepaños planos."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "A4 Bolsos: La pieza «Costado» mide 2620 × 600 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "A4 Bolsos: La pieza «Trasero» mide 2584 × 514 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina."
+  },
+  {
+   "tipo": "no se pudo",
+   "texto": "LED vertical de 70 cm, canal, driver y sensor: no existen."
+  },
+  {
+   "tipo": "no se pudo",
+   "texto": "Chaflán a 45° en la junta a 220 cm: no hay cantos en ángulo. La junta es un entrepaño fijo; cuerpo y maletero salen como una sola caja de 262 cm, no como dos que se unan."
+  },
+  {
+   "tipo": "aviso al construir",
+   "texto": "R2 Remate derecho: La pieza «Panel lateral» mide 2620 × 615 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina."
+  },
+  {
+   "tipo": "prueba",
+   "texto": "Cama a 75 cm del frente (el PDF exige marcarlo como no apto) → la aplicación no dice nada"
+  },
+  {
+   "tipo": "prueba",
+   "texto": "Cama a 10 cm del frente (ninguna puerta abre) → la aplicación no dice nada"
+  },
+  {
+   "tipo": "prueba",
+   "texto": "Con lámina de 2800 × 2070 en vez de 2440 × 1830, piezas que no salen → ninguna: todas salen"
+  }
+ ],
+ "consola": [],
+ "finales": [
+  {
+   "mueble": "R1 Remate izquierdo",
+   "avisos": [
+    "La pieza «Panel lateral» mide 2620 × 615 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina."
+   ],
+   "notas": []
+  },
+  {
+   "mueble": "A1 Doble colgador",
+   "avisos": [
+    "La pieza «Costado» mide 2620 × 600 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina.",
+    "La pieza «Trasero» mide 2584 × 1164 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina.",
+    "La pieza «Puerta» mide 2616 × 596 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina."
+   ],
+   "notas": []
+  },
+  {
+   "mueble": "A2 Gavetas y ropa larga",
+   "avisos": [
+    "La pieza «Costado» mide 2620 × 600 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina.",
+    "La pieza «Trasero» mide 2584 × 1164 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina.",
+    "La pieza «División vertical» mide 2584 × 582 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina.",
+    "La pieza «Puerta» mide 2616 × 596 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina.",
+    "«A2 Gavetas y ropa larga» se cruza con «Columna al fondo»."
+   ],
+   "notas": []
+  },
+  {
+   "mueble": "A3 Zapatera",
+   "avisos": [
+    "La pieza «Costado» mide 2620 × 600 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina.",
+    "La pieza «Trasero» mide 2584 × 564 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina.",
+    "La pieza «Puerta» mide 2616 × 596 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina."
+   ],
+   "notas": []
+  },
+  {
+   "mueble": "A4 Bolsos",
+   "avisos": [
+    "La pieza «Costado» mide 2620 × 600 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina.",
+    "La pieza «Trasero» mide 2584 × 514 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina."
+   ],
+   "notas": []
+  },
+  {
+   "mueble": "R2 Remate derecho",
+   "avisos": [
+    "La pieza «Panel lateral» mide 2620 × 615 y de la lámina salen 2420 × 1810. Reduzca el mueble, divídalo en dos o cambie la lámina."
+   ],
+   "notas": []
+  }
+ ],
+ "barra": [
+  "Hay un problema por corregir. Toque el mueble marcado «Corregir» para ver cuál es."
+ ],
+ "cuarto": [
+  "«A2 Gavetas y ropa larga» se cruza con «Columna al fondo»."
+ ],
+ "reabre": true,
+ "difImportar": [],
+ "herrajes": [
+  [
+   "Bisagra recta (Bonuit HBM997)",
+   "30 und"
+  ],
+  [
+   "Expulsor push",
+   "10 und"
+  ],
+  [
+   "Riel para cajón de 450 mm (push) (Bonuit HRE677)",
+   "4 par"
+  ],
+  [
+   "Soporte de entrepaño",
+   "40 und"
+  ],
+  [
+   "Soporte de tubo",
+   "8 und"
+  ],
+  [
+   "Tubo para colgar de 1154 mm",
+   "2 und"
+  ],
+  [
+   "Tubo para colgar de 563 mm",
+   "2 und"
+  ]
+ ],
+ "material": [
+  [
+   "Fume",
+   "18 mm",
+   "43,38 m²",
+   "11,2"
+  ],
+  [
+   "Fume",
+   "15 mm",
+   "3,22 m²",
+   "0,8"
+  ],
+  [
+   "Fume",
+   "6 mm",
+   "0,77 m²",
+   "0,2"
+  ],
+  [
+   "Canto delgado (0,4 mm)",
+   "",
+   "52,9 m",
+   ""
+  ],
+  [
+   "Canto grueso (1 mm)",
+   "",
+   "44,1 m",
+   ""
+  ]
+ ],
+ "porMueble": [
+  "M1-01",
+  "M2-01 M2-02",
+  "M2-03",
+  "M2-05",
+  "M2-06 M2-07",
+  "M2-04",
+  "M2-08 M2-09",
+  "M3-01 M3-02",
+  "M3-03",
+  "M3-05",
+  "M3-06",
+  "M3-07 M3-38 M3-40",
+  "M3-04",
+  "M3-08 M3-09 M3-11 M3-12",
+  "M3-10 M3-13",
+  "M3-39 M3-41",
+  "M3-19 M3-25 M3-31 M3-37",
+  "M3-14 M3-15 M3-20 M3-21 M3-26 M3-27 M3-32 M3-33",
+  "M3-17 M3-23 M3-29 M3-35",
+  "M3-16 M3-22 M3-28 M3-34",
+  "M3-18 M3-24 M3-30 M3-36",
+  "M4-01 M4-02",
+  "M4-03",
+  "M4-05",
+  "M4-06",
+  "M4-07 M4-08 M4-09 M4-10 M4-11 M4-12 M4-13",
+  "M4-04",
+  "M4-14",
+  "M5-01 M5-02",
+  "M5-03",
+  "M5-05",
+  "M5-06",
+  "M5-07 M5-08 M5-09",
+  "M5-04",
+  "M6-01"
+ ],
+ "piezas": [
+  [
+   "M1-01",
+   "Panel lateral",
+   "2620 × 615",
+   "2619 × 614",
+   "15",
+   "Fume",
+   "frente, arriba"
+  ],
+  [
+   "M2-01",
+   "Costado",
+   "2620 × 600",
+   "2620 × 599,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M2-02",
+   "Costado",
+   "2620 × 600",
+   "2620 × 599,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M2-03",
+   "Base",
+   "1164 × 600",
+   "1164 × 599,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M2-04",
+   "Trasero",
+   "2584 × 1164",
+   "2584 × 1164",
+   "18",
+   "Fume",
+   "Sin canto"
+  ],
+  [
+   "M2-05",
+   "Tapa",
+   "1164 × 600",
+   "1164 × 599,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M2-06",
+   "Entrepaño fijo",
+   "1164 × 582",
+   "1164 × 581,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M2-07",
+   "Entrepaño fijo",
+   "1164 × 582",
+   "1164 × 581,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M2-08",
+   "Puerta",
+   "2616 × 596",
+   "2614 × 594",
+   "18",
+   "Fume",
+   "Los 4 lados"
+  ],
+  [
+   "M2-09",
+   "Puerta",
+   "2616 × 596",
+   "2614 × 594",
+   "18",
+   "Fume",
+   "Los 4 lados"
+  ],
+  [
+   "M3-01",
+   "Costado",
+   "2620 × 600",
+   "2620 × 599,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M3-02",
+   "Costado",
+   "2620 × 600",
+   "2620 × 599,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M3-03",
+   "Base",
+   "1164 × 600",
+   "1164 × 599,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M3-04",
+   "Trasero",
+   "2584 × 1164",
+   "2584 × 1164",
+   "18",
+   "Fume",
+   "Sin canto"
+  ],
+  [
+   "M3-05",
+   "Tapa",
+   "1164 × 600",
+   "1164 × 599,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M3-06",
+   "División vertical",
+   "2584 × 582",
+   "2584 × 581,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M3-07",
+   "Entrepaño fijo",
+   "573 × 582",
+   "573 × 581,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M3-08",
+   "Separador de cajonera",
+   "800 × 100",
+   "800 × 99,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M3-09",
+   "Separador de cajonera",
+   "800 × 100",
+   "800 × 99,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M3-10",
+   "Costado de cajonera",
+   "800 × 502",
+   "800 × 501,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M3-11",
+   "Separador de cajonera",
+   "800 × 100",
+   "800 × 99,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M3-12",
+   "Separador de cajonera",
+   "800 × 100",
+   "800 × 99,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M3-13",
+   "Costado de cajonera",
+   "800 × 502",
+   "800 × 501,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M3-14",
+   "Cajón: costado",
+   "450 × 146",
+   "450 × 145,6",
+   "18",
+   "Fume",
+   "arriba"
+  ],
+  [
+   "M3-15",
+   "Cajón: costado",
+   "450 × 146",
+   "450 × 145,6",
+   "18",
+   "Fume",
+   "arriba"
+  ],
+  [
+   "M3-16",
+   "Cajón: frente interior",
+   "438 × 146",
+   "438 × 145,6",
+   "18",
+   "Fume",
+   "arriba"
+  ],
+  [
+   "M3-17",
+   "Cajón: espaldar",
+   "438 × 146",
+   "438 × 145,6",
+   "18",
+   "Fume",
+   "arriba"
+  ],
+  [
+   "M3-18",
+   "Cajón: fondo",
+   "450 × 426",
+   "450 × 426",
+   "6",
+   "Fume",
+   "Sin canto"
+  ],
+  [
+   "M3-19",
+   "Frente de cajón",
+   "196 × 496",
+   "194 × 494",
+   "18",
+   "Fume",
+   "Los 4 lados"
+  ],
+  [
+   "M3-20",
+   "Cajón: costado",
+   "450 × 146",
+   "450 × 145,6",
+   "18",
+   "Fume",
+   "arriba"
+  ],
+  [
+   "M3-21",
+   "Cajón: costado",
+   "450 × 146",
+   "450 × 145,6",
+   "18",
+   "Fume",
+   "arriba"
+  ],
+  [
+   "M3-22",
+   "Cajón: frente interior",
+   "438 × 146",
+   "438 × 145,6",
+   "18",
+   "Fume",
+   "arriba"
+  ],
+  [
+   "M3-23",
+   "Cajón: espaldar",
+   "438 × 146",
+   "438 × 145,6",
+   "18",
+   "Fume",
+   "arriba"
+  ],
+  [
+   "M3-24",
+   "Cajón: fondo",
+   "450 × 426",
+   "450 × 426",
+   "6",
+   "Fume",
+   "Sin canto"
+  ],
+  [
+   "M3-25",
+   "Frente de cajón",
+   "196 × 496",
+   "194 × 494",
+   "18",
+   "Fume",
+   "Los 4 lados"
+  ],
+  [
+   "M3-26",
+   "Cajón: costado",
+   "450 × 146",
+   "450 × 145,6",
+   "18",
+   "Fume",
+   "arriba"
+  ],
+  [
+   "M3-27",
+   "Cajón: costado",
+   "450 × 146",
+   "450 × 145,6",
+   "18",
+   "Fume",
+   "arriba"
+  ],
+  [
+   "M3-28",
+   "Cajón: frente interior",
+   "438 × 146",
+   "438 × 145,6",
+   "18",
+   "Fume",
+   "arriba"
+  ],
+  [
+   "M3-29",
+   "Cajón: espaldar",
+   "438 × 146",
+   "438 × 145,6",
+   "18",
+   "Fume",
+   "arriba"
+  ],
+  [
+   "M3-30",
+   "Cajón: fondo",
+   "450 × 426",
+   "450 × 426",
+   "6",
+   "Fume",
+   "Sin canto"
+  ],
+  [
+   "M3-31",
+   "Frente de cajón",
+   "196 × 496",
+   "194 × 494",
+   "18",
+   "Fume",
+   "Los 4 lados"
+  ],
+  [
+   "M3-32",
+   "Cajón: costado",
+   "450 × 146",
+   "450 × 145,6",
+   "18",
+   "Fume",
+   "arriba"
+  ],
+  [
+   "M3-33",
+   "Cajón: costado",
+   "450 × 146",
+   "450 × 145,6",
+   "18",
+   "Fume",
+   "arriba"
+  ],
+  [
+   "M3-34",
+   "Cajón: frente interior",
+   "438 × 146",
+   "438 × 145,6",
+   "18",
+   "Fume",
+   "arriba"
+  ],
+  [
+   "M3-35",
+   "Cajón: espaldar",
+   "438 × 146",
+   "438 × 145,6",
+   "18",
+   "Fume",
+   "arriba"
+  ],
+  [
+   "M3-36",
+   "Cajón: fondo",
+   "450 × 426",
+   "450 × 426",
+   "6",
+   "Fume",
+   "Sin canto"
+  ],
+  [
+   "M3-37",
+   "Frente de cajón",
+   "196 × 496",
+   "194 × 494",
+   "18",
+   "Fume",
+   "Los 4 lados"
+  ],
+  [
+   "M3-38",
+   "Entrepaño fijo",
+   "573 × 582",
+   "573 × 581,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M3-39",
+   "Puerta",
+   "2616 × 596",
+   "2614 × 594",
+   "18",
+   "Fume",
+   "Los 4 lados"
+  ],
+  [
+   "M3-40",
+   "Entrepaño fijo",
+   "573 × 582",
+   "573 × 581,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M3-41",
+   "Puerta",
+   "2616 × 596",
+   "2614 × 594",
+   "18",
+   "Fume",
+   "Los 4 lados"
+  ],
+  [
+   "M4-01",
+   "Costado",
+   "2620 × 600",
+   "2620 × 599,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M4-02",
+   "Costado",
+   "2620 × 600",
+   "2620 × 599,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M4-03",
+   "Base",
+   "564 × 600",
+   "564 × 599,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M4-04",
+   "Trasero",
+   "2584 × 564",
+   "2584 × 564",
+   "18",
+   "Fume",
+   "Sin canto"
+  ],
+  [
+   "M4-05",
+   "Tapa",
+   "564 × 600",
+   "564 × 599,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M4-06",
+   "Entrepaño fijo",
+   "564 × 582",
+   "564 × 581,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M4-07",
+   "Entrepaño",
+   "564 × 562",
+   "564 × 561,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M4-08",
+   "Entrepaño",
+   "564 × 562",
+   "564 × 561,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M4-09",
+   "Entrepaño",
+   "564 × 562",
+   "564 × 561,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M4-10",
+   "Entrepaño",
+   "564 × 562",
+   "564 × 561,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M4-11",
+   "Entrepaño",
+   "564 × 562",
+   "564 × 561,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M4-12",
+   "Entrepaño",
+   "564 × 562",
+   "564 × 561,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M4-13",
+   "Entrepaño",
+   "564 × 562",
+   "564 × 561,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M4-14",
+   "Puerta",
+   "2616 × 596",
+   "2614 × 594",
+   "18",
+   "Fume",
+   "Los 4 lados"
+  ],
+  [
+   "M5-01",
+   "Costado",
+   "2620 × 600",
+   "2620 × 599,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M5-02",
+   "Costado",
+   "2620 × 600",
+   "2620 × 599,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M5-03",
+   "Base",
+   "514 × 600",
+   "514 × 599,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M5-04",
+   "Trasero",
+   "2584 × 514",
+   "2584 × 514",
+   "18",
+   "Fume",
+   "Sin canto"
+  ],
+  [
+   "M5-05",
+   "Tapa",
+   "514 × 600",
+   "514 × 599,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M5-06",
+   "Entrepaño fijo",
+   "514 × 582",
+   "514 × 581,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M5-07",
+   "Entrepaño",
+   "514 × 562",
+   "514 × 561,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M5-08",
+   "Entrepaño",
+   "514 × 562",
+   "514 × 561,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M5-09",
+   "Entrepaño",
+   "514 × 562",
+   "514 × 561,6",
+   "18",
+   "Fume",
+   "frente"
+  ],
+  [
+   "M6-01",
+   "Panel lateral",
+   "2620 × 615",
+   "2619 × 614",
+   "15",
+   "Fume",
+   "frente, arriba"
+  ]
+ ],
+ "planBien": true,
+ "plan": [
+  "M3-03",
+  "M3-05",
+  "M2-03",
+  "M2-05",
+  "M4-03",
+  "M4-05",
+  "M5-03",
+  "M5-05",
+  "M3-25",
+  "M2-06",
+  "M2-07",
+  "M3-07",
+  "M3-38",
+  "M3-40",
+  "M4-06",
+  "M5-06",
+  "M4-07",
+  "M4-08",
+  "M4-09",
+  "M3-19",
+  "M4-10",
+  "M4-11",
+  "M4-12",
+  "M4-13",
+  "M5-07",
+  "M5-08",
+  "M5-09",
+  "M3-10",
+  "M3-13",
+  "M3-31",
+  "M3-37",
+  "M3-14",
+  "M3-15",
+  "M3-20",
+  "M3-21",
+  "M3-26",
+  "M3-27",
+  "M3-32",
+  "M3-33",
+  "M3-16",
+  "M3-17",
+  "M3-22",
+  "M3-23",
+  "M3-28",
+  "M3-29",
+  "M3-34",
+  "M3-35",
+  "M3-08",
+  "M3-09",
+  "M3-11",
+  "M3-12",
+  "M3-18",
+  "M3-24",
+  "M3-30",
+  "M3-36"
+ ],
+ "fuera": [
+  "M2-01 (Costado, 2620 × 599,6) no sale de esta lámina.",
+  "M2-02 (Costado, 2620 × 599,6) no sale de esta lámina.",
+  "M2-04 (Trasero, 2584 × 1164) no sale de esta lámina.",
+  "M2-08 (Puerta, 2614 × 594) no sale de esta lámina.",
+  "M2-09 (Puerta, 2614 × 594) no sale de esta lámina.",
+  "M3-01 (Costado, 2620 × 599,6) no sale de esta lámina.",
+  "M3-02 (Costado, 2620 × 599,6) no sale de esta lámina.",
+  "M3-04 (Trasero, 2584 × 1164) no sale de esta lámina.",
+  "M3-06 (División vertical, 2584 × 581,6) no sale de esta lámina.",
+  "M3-39 (Puerta, 2614 × 594) no sale de esta lámina.",
+  "M3-41 (Puerta, 2614 × 594) no sale de esta lámina.",
+  "M4-01 (Costado, 2620 × 599,6) no sale de esta lámina.",
+  "M4-02 (Costado, 2620 × 599,6) no sale de esta lámina.",
+  "M4-04 (Trasero, 2584 × 564) no sale de esta lámina.",
+  "M4-14 (Puerta, 2614 × 594) no sale de esta lámina.",
+  "M5-01 (Costado, 2620 × 599,6) no sale de esta lámina.",
+  "M5-02 (Costado, 2620 × 599,6) no sale de esta lámina.",
+  "M5-04 (Trasero, 2584 × 514) no sale de esta lámina.",
+  "M1-01 (Panel lateral, 2619 × 614) no sale de esta lámina.",
+  "M6-01 (Panel lateral, 2619 × 614) no sale de esta lámina."
+ ],
+ "laminas": [
+  "Fume de 18 mm: 4 láminas",
+  "Fume de 15 mm: 0 láminas",
+  "Fume de 6 mm: 1 lámina"
+ ],
+ "sinPrecio": [
+  "Fume de 18 mm",
+  "Fume de 15 mm",
+  "Fume de 6 mm",
+  "Canto delgado",
+  "Canto grueso",
+  "Bisagra recta (Bonuit HBM997)",
+  "Expulsor push",
+  "Riel para cajón de 450 mm (push) (Bonuit HRE677)",
+  "Soporte de entrepaño",
+  "Soporte de tubo",
+  "Tubo para colgar de 1154 mm",
+  "Tubo para colgar de 563 mm",
+  "Mano de obra"
+ ],
+ "cot": {
+  "renglones": [
+   {
+    "cantidad": "11,17 láminas",
+    "nombre": "Fume de 18 mm",
+    "precio": "280.000",
+    "total": "$ 3.128.362"
+   },
+   {
+    "cantidad": "0,83 láminas",
+    "nombre": "Fume de 15 mm",
+    "precio": "280.000",
+    "total": "$ 232.392"
+   },
+   {
+    "cantidad": "0,2 láminas",
+    "nombre": "Fume de 6 mm",
+    "precio": "280.000",
+    "total": "$ 55.296"
+   },
+   {
+    "cantidad": "52,88 m",
+    "nombre": "Canto delgado",
+    "precio": "1.500",
+    "total": "$ 79.313"
+   },
+   {
+    "cantidad": "44,13 m",
+    "nombre": "Canto grueso",
+    "precio": "2.500",
+    "total": "$ 110.315"
+   },
+   {
+    "cantidad": "30 und",
+    "nombre": "Bisagra recta (Bonuit HBM997)",
+    "precio": "9.000",
+    "total": "$ 270.000"
+   },
+   {
+    "cantidad": "10 und",
+    "nombre": "Expulsor push",
+    "precio": "8.000",
+    "total": "$ 80.000"
+   },
+   {
+    "cantidad": "4 par",
+    "nombre": "Riel para cajón de 450 mm (push) (Bonuit HRE677)",
+    "precio": "45.000",
+    "total": "$ 180.000"
+   },
+   {
+    "cantidad": "40 und",
+    "nombre": "Soporte de entrepaño",
+    "precio": "500",
+    "total": "$ 20.000"
+   },
+   {
+    "cantidad": "8 und",
+    "nombre": "Soporte de tubo",
+    "precio": "3.000",
+    "total": "$ 24.000"
+   },
+   {
+    "cantidad": "2 und",
+    "nombre": "Tubo para colgar de 1154 mm",
+    "precio": "25.000",
+    "total": "$ 50.000"
+   },
+   {
+    "cantidad": "2 und",
+    "nombre": "Tubo para colgar de 563 mm",
+    "precio": "25.000",
+    "total": "$ 50.000"
+   },
+   {
+    "cantidad": "6 módulos",
+    "nombre": "Mano de obra por módulo",
+    "precio": "120.000",
+    "total": "$ 720.000"
+   },
+   {
+    "cantidad": "1",
+    "nombre": "Mano de obra general",
+    "precio": "500.000",
+    "total": "$ 500.000"
+   }
+  ],
+  "resumen": [
+   [
+    "Tableros",
+    "$ 3.416.051"
+   ],
+   [
+    "Canto",
+    "$ 189.628"
+   ],
+   [
+    "Herrajes y accesorios",
+    "$ 674.000"
+   ],
+   [
+    "Mano de obra",
+    "$ 1.220.000"
+   ],
+   [
+    "Otros costos",
+    "$ 0"
+   ],
+   [
+    "Costo",
+    "$ 5.499.678"
+   ],
+   [
+    "Ganancia",
+    "$ 1.649.903"
+   ],
+   [
+    "Valor estimado",
+    "$ 7.149.582"
+   ]
+  ],
+  "avisos": []
+ },
+ "avisosCorte": [],
+ "avisosEntrega": [
+  "Antes de entregar, corrija esto en «Diseño»:«A2 Gavetas y ropa larga» se cruza con «Columna al fondo»."
+ ]
+}

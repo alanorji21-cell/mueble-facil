@@ -1,0 +1,11 @@
+Límites, copiar, eliminar y deshacer
+  ✓ copiar agrega otro entrepaño
+  ✓ al eliminar la división avisa quién llega a ella
+  ✓ y los entrepaños se estiran
+  ✓ deshacer la devuelve
+  ✓ una altura imposible se explica y no se cambia
+  ✓ jalar la punta lo lleva hasta el costado
+  ✓ y como cruza la división, lo dice
+  ✓ sin errores de la aplicación
+
+8 bien, 0 mal

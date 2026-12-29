@@ -1,0 +1,180 @@
+{
+ "codigo": "CLN-D",
+ "pruebas": [
+  {
+   "ok": true,
+   "prueba": "Piezas del modelo = lista (118 / 118), sin códigos repetidos",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Cada pieza una vez en el CSV",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Cada pieza una vez en la pantalla",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Una etiqueta por pieza",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Cada pieza está en la carpeta del taller",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Cada pieza una vez en el plan de corte (dibujo en pantalla)",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Medida de cada pieza = la del modelo; corte = terminado menos cantos",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Plan de corte: 118 piezas puestas sin montarse, con sierra, veta y cortes de lado a lado (lámina 2440 × 1830)",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Todas las piezas salen de la lámina",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Ninguna pieza atraviesa otra dentro de su mueble",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Ningún mueble atraviesa a otro",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": false,
+   "prueba": "Nada cruza columnas, vigas ni obstáculos",
+   "detalle": [
+    "A5 Torre de horno eléctrico (Costado) × Viga",
+    "A5 Torre de horno eléctrico (Trasero) × Viga",
+    "A5 Torre de horno eléctrico (Tapa) × Viga"
+   ],
+   "cuantos": 3
+  },
+  {
+   "ok": true,
+   "prueba": "Puertas y cajones abren sin chocar",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Cuentas de la cotización y valor de la propuesta",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Cerrar y abrir no cambia nada",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Importar el JSON en un navegador limpio da lo mismo",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Sin errores internos del navegador",
+   "detalle": [],
+   "cuantos": 0
+  }
+ ],
+ "uso": {
+  "tubos": [],
+  "entrepanos": [
+   "A1 Cocción 80: Entrepaño 764 × 516, a 481",
+   "A5 Torre de horno eléctrico: Entrepaño fijo 564 × 558, a 568",
+   "A5 Torre de horno eléctrico: Entrepaño fijo 564 × 558, a 1186",
+   "A5 Torre de horno eléctrico: Entrepaño 564 × 538, a 1684",
+   "a2 Abierto con LED: Entrepaño 564 × 276, a 1791",
+   "a4 Alto 62: Entrepaño 584 × 276, a 1660.7",
+   "a4 Alto 62: Entrepaño 584 × 276, a 1921.3"
+  ],
+  "puertas": [
+   "A1 Cocción 80: 396.5 × 776, borde de abajo a 102, 4 kg",
+   "A1 Cocción 80: 396.5 × 776, borde de abajo a 102, 4 kg",
+   "A3 Doble poza 120: 596.5 × 776, borde de abajo a 102, 6 kg",
+   "A3 Doble poza 120: 596.5 × 776, borde de abajo a 102, 6 kg",
+   "A5 Torre de horno eléctrico: 296.5 × 1001.5, borde de abajo a 1196.5, 3.8 kg",
+   "A5 Torre de horno eléctrico: 296.5 × 1001.5, borde de abajo a 1196.5, 3.8 kg",
+   "a6 Puente bajo viga: 458.5 × 216, borde de abajo a 1832, 1.3 kg",
+   "a6 Puente bajo viga: 458.5 × 216, borde de abajo a 1832, 1.3 kg",
+   "a1 Alto de campana: 396.5 × 476, borde de abajo a 1722, 2.4 kg",
+   "a1 Alto de campana: 396.5 × 476, borde de abajo a 1722, 2.4 kg",
+   "a3 Platero 120: 596.5 × 796, borde de abajo a 1402, 6.2 kg",
+   "a3 Platero 120: 596.5 × 796, borde de abajo a 1402, 6.2 kg",
+   "a4 Alto 62: 306.5 × 796, borde de abajo a 1402, 3.2 kg",
+   "a4 Alto 62: 306.5 × 796, borde de abajo a 1402, 3.2 kg"
+  ],
+  "equipos": [
+   "A1 Cocción 80: {\"tipo\":\"cubierta\",\"nombre\":\"Estufa a gas de 5 puestos, 76 (Challenger)\",\"caja\":{\"x\":20,\"y\":900,\"z\":50,\"dx\":760,\"dy\":12,\"dz\":510}}",
+   "A3 Doble poza 120: {\"tipo\":\"lavaplatos\",\"nombre\":\"Lavaplatos de submontar, 2 pozas (Teka)\",\"caja\":{\"x\":205,\"y\":900,\"z\":50,\"dx\":790,\"dy\":12,\"dz\":450}}",
+   "A4 Lavavajillas WDT540HAMZ: {\"tipo\":\"lavavajillas\",\"nombre\":\"Lavavajillas, 60\",\"caja\":{\"x\":0,\"y\":0,\"z\":0,\"dx\":620,\"dy\":820,\"dz\":560}}",
+   "A5 Torre de horno eléctrico: {\"tipo\":\"horno\",\"nombre\":\"Horno eléctrico de empotrar, 60 (Teka)\",\"caja\":{\"x\":2.5,\"y\":586,\"z\":52,\"dx\":595,\"dy\":595,\"dz\":548}}",
+   "A6 Nevecón Haceb SBS 621: {\"tipo\":\"nevera\",\"nombre\":\"Nevecón\",\"caja\":{\"x\":0,\"y\":0,\"z\":0,\"dx\":910,\"dy\":1770,\"dz\":710}}",
+   "a1 Campana 80: {\"tipo\":\"campana\",\"nombre\":\"Campana bajo alacena, 76 (Haceb)\",\"caja\":{\"x\":0,\"y\":0,\"z\":0,\"dx\":800,\"dy\":150,\"dz\":500}}",
+   "a3 Platero 120: {\"tipo\":\"platero\",\"nombre\":\"Platero\",\"caja\":{\"x\":23,\"y\":78,\"z\":29,\"dx\":1154,\"dy\":220,\"dz\":256},\"tapado\":true}"
+  ],
+  "izar": []
+ },
+ "puertas": 14,
+ "herrajes": [
+  [
+   "Bisagra recta",
+   "30 und"
+  ],
+  [
+   "Cubierta de piedra",
+   "1,94 m²"
+  ],
+  [
+   "Manija",
+   "19 und"
+  ],
+  [
+   "Pata niveladora",
+   "14 und"
+  ],
+  [
+   "Platero con bandeja para 1164 mm",
+   "1 und"
+  ],
+  [
+   "Riel para cajón de 500 mm",
+   "5 par"
+  ],
+  [
+   "Soporte de entrepaño",
+   "20 und"
+  ]
+ ]
+}

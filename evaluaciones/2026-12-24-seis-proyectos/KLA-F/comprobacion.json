@@ -1,0 +1,169 @@
+{
+ "codigo": "KLA-F",
+ "pruebas": [
+  {
+   "ok": true,
+   "prueba": "Piezas del modelo = lista (61 / 61), sin códigos repetidos",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Cada pieza una vez en el CSV",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Cada pieza una vez en la pantalla",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Una etiqueta por pieza",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Cada pieza está en la carpeta del taller",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Cada pieza una vez en el plan de corte (dibujo en pantalla)",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Medida de cada pieza = la del modelo; corte = terminado menos cantos",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Plan de corte: 61 piezas puestas sin montarse, con sierra, veta y cortes de lado a lado (lámina 2440 × 1830)",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Todas las piezas salen de la lámina",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Ninguna pieza atraviesa otra dentro de su mueble",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Ningún mueble atraviesa a otro",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Nada cruza columnas, vigas ni obstáculos",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Puertas y cajones abren sin chocar",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Cuentas de la cotización y valor de la propuesta",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Cerrar y abrir no cambia nada",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Importar el JSON en un navegador limpio da lo mismo",
+   "detalle": [],
+   "cuantos": 0
+  },
+  {
+   "ok": true,
+   "prueba": "Sin errores internos del navegador",
+   "detalle": [],
+   "cuantos": 0
+  }
+ ],
+ "uso": {
+  "tubos": [
+   "A1 Ropa larga: tubo de 754, a 1814 mm del piso; 1716 mm libres debajo",
+   "A2 Ropa corta y gavetas: tubo de 754, a 1814 mm del piso; 1098 mm libres debajo"
+  ],
+  "entrepanos": [
+   "A1 Ropa larga: Entrepaño fijo 764 × 582, a 1964",
+   "A2 Ropa corta y gavetas: Entrepaño fijo 764 × 582, a 698",
+   "A2 Ropa corta y gavetas: Entrepaño fijo 764 × 582, a 1964",
+   "A3 Ropa doblada: Entrepaño fijo 764 × 582, a 1964",
+   "A3 Ropa doblada: Entrepaño 764 × 562, a 394",
+   "A3 Ropa doblada: Entrepaño 764 × 562, a 708",
+   "A3 Ropa doblada: Entrepaño 764 × 562, a 1022",
+   "A3 Ropa doblada: Entrepaño 764 × 562, a 1336",
+   "A3 Ropa doblada: Entrepaño 764 × 562, a 1650"
+  ],
+  "puertas": [
+   "A1 Ropa larga: 396 × 1889, borde de abajo a 82, 9.7 kg",
+   "A1 Ropa larga: 396 × 1889, borde de abajo a 82, 9.7 kg",
+   "A1 Ropa larga: 396 × 423, borde de abajo a 1975, 2.2 kg",
+   "A1 Ropa larga: 396 × 423, borde de abajo a 1975, 2.2 kg",
+   "A2 Ropa corta y gavetas: 396 × 1889, borde de abajo a 82, 9.7 kg",
+   "A2 Ropa corta y gavetas: 396 × 1889, borde de abajo a 82, 9.7 kg",
+   "A2 Ropa corta y gavetas: 396 × 423, borde de abajo a 1975, 2.2 kg",
+   "A2 Ropa corta y gavetas: 396 × 423, borde de abajo a 1975, 2.2 kg",
+   "A3 Ropa doblada: 396 × 423, borde de abajo a 1975, 2.2 kg",
+   "A3 Ropa doblada: 396 × 423, borde de abajo a 1975, 2.2 kg"
+  ],
+  "equipos": [],
+  "izar": [
+   "A1 Ropa larga: caja de 2400 × 600; parada se gira con 2474 de alto; techo 2400",
+   "A2 Ropa corta y gavetas: caja de 2400 × 600; parada se gira con 2474 de alto; techo 2400",
+   "A3 Ropa doblada: caja de 2400 × 600; parada se gira con 2474 de alto; techo 2400"
+  ]
+ },
+ "puertas": 10,
+ "herrajes": [
+  [
+   "Bisagra recta (Bonuit HBM554-01)",
+   "28 und"
+  ],
+  [
+   "Manija",
+   "13 und"
+  ],
+  [
+   "Riel para cajón de 450 mm (Bonuit HRE126 o HRE320)",
+   "3 par"
+  ],
+  [
+   "Soporte de entrepaño",
+   "20 und"
+  ],
+  [
+   "Soporte de tubo",
+   "4 und"
+  ],
+  [
+   "Tubo para colgar de 754 mm",
+   "2 und"
+  ]
+ ]
+}

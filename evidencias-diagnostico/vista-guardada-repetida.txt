@@ -1,0 +1,52 @@
+Resumen transcrito de lo que imprimieron las corridas de diagnóstico del 26 de diciembre de 2026.
+
+== 4 núcleos, 15 veces
+VISTA 1798274918660 1.51 true
+VISTA 1798274937508 1.51 true
+VISTA 1798274956272 1.51 true
+VISTA 1798274974872 1.51 true
+VISTA 1798274993588 1.51 true
+VISTA 1798275012355 1.51 true
+VISTA 1798275031008 1.51 true
+VISTA 1798275049805 1.51 true
+VISTA 1798275068586 1.51 true
+VISTA 1798275087238 1.51 true
+VISTA 1798275105901 1.51 true
+VISTA 1798275124653 1.51 true
+VISTA 1798275143266 1.51 true
+VISTA 1798275162082 1.51 true
+VISTA 1798275180832 1.51 true
+
+== núcleos: 2
+VISTA 1798275395734 1.51 true
+VISTA 1798275429055 1.51 true
+VISTA 1798275462854 1.51 true
+VISTA 1798275498003 1.51 true
+VISTA 1798275532672 1.51 true
+VISTA 1798275568773 1.51 true
+VISTA 1798275600204 1.51 true
+VISTA 1798275637132 1.51 true
+== núcleos: 1
+  ✗ comercial se detuvo: locator.screenshot: Timeout 14912.601999999999ms exceeded.
+  ✗ comercial se detuvo: locator.screenshot: Timeout 14994.983999999999ms exceeded.
+  ✗ comercial se detuvo: locator.screenshot: Timeout 14912.747999999998ms exceeded.
+  ✗ comercial se detuvo: locator.screenshot: Timeout 14992.411000000002ms exceeded.
+  ✗ comercial se detuvo: locator.screenshot: Timeout 14909.54ms exceeded.
+  ✗ comercial se detuvo: locator.screenshot: Timeout 14990.27ms exceeded.
+  ✗ comercial se detuvo: locator.screenshot: Timeout 14991.431999999999ms exceeded.
+  ✗ comercial se detuvo: locator.screenshot: Timeout 14987.152999999998ms exceeded.
+
+== Equipo rápido imitado (se le quitan 1,8 s a la espera), ANTES del arreglo
+antes 4247ms letrero=1 · 4.49 %  ✗ la vista guardada se ve igual (cambió 4.49 %)
+antes 3975ms letrero=1 · 4.49 %  ✗ la vista guardada se ve igual (cambió 4.49 %)
+antes 4000ms letrero=1 · 4.49 %  ✗ la vista guardada se ve igual (cambió 4.49 %)
+
+== Equipo rápido imitado, DESPUÉS del arreglo
+antes 6004ms letrero=0 · 1.51 %  25 comprobaciones bien, 0 mal
+antes 6070ms letrero=0 · 1.51 %  25 comprobaciones bien, 0 mal
+antes 6055ms letrero=0 · 1.51 %  25 comprobaciones bien, 0 mal
+
+== Velocidad normal, DESPUÉS del arreglo
+antes 7951ms letrero=0 · 1.51 %  25 comprobaciones bien, 0 mal
+antes 7908ms letrero=0 · 1.51 %  25 comprobaciones bien, 0 mal
+antes 7877ms letrero=0 · 1.51 %  25 comprobaciones bien, 0 mal

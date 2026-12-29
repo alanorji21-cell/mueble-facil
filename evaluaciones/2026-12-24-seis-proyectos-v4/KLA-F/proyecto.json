@@ -1,0 +1,710 @@
+{
+  "version": 3,
+  "id": "my14vwn7zxbwu4",
+  "nombre": "KLA-F Clóset lineal esencial",
+  "cliente": {
+    "nombre": "Cliente de prueba",
+    "telefono": "",
+    "direccion": ""
+  },
+  "notas": "",
+  "ambiente": {
+    "ancho": 2400,
+    "fondo": 3000,
+    "alto": 2400,
+    "entrante": null,
+    "aberturas": [],
+    "obstaculos": [],
+    "puntos": []
+  },
+  "modulos": [
+    {
+      "id": "my14vy7bitxxhf",
+      "codigo": "M1",
+      "tipo": "closet",
+      "familia": {
+        "id": "base:colgador_largo",
+        "version": 2,
+        "nombre": "Colgador largo"
+      },
+      "nombre": "A1 Ropa larga",
+      "ancho": 800,
+      "alto": 2400,
+      "fondo": 600,
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "costados",
+      "zocalo": 0,
+      "retiroZocalo": 50,
+      "caja": "tapas",
+      "techo": "tapa",
+      "cubierta": "ninguna",
+      "espesorCubierta": 20,
+      "vueloCubierta": 20,
+      "trasero": "embutido",
+      "espesorTrasero": 18,
+      "fondoCajon": "grueso",
+      "materialCaja": "propio-my14vwavn6rvrp",
+      "materialFrente": "rovere",
+      "vetaFrente": "vertical",
+      "apertura": "manija",
+      "holguras": {
+        "borde": 2,
+        "junta": 4,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 0
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 100,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 150,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "marca": "bonuit",
+      "linea": "mueble",
+      "maletero": {
+        "alto": 391,
+        "puertas": 2
+      },
+      "rango": {
+        "ancho": [
+          400,
+          1500
+        ],
+        "alto": [
+          2000,
+          2800
+        ],
+        "fondo": [
+          300,
+          700
+        ]
+      },
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": true,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": null,
+              "contenido": "puertas",
+              "puertas": 2,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my14vzh3w56aoe",
+      "codigo": "M2",
+      "tipo": "closet",
+      "familia": {
+        "id": "base:colgador_cajones",
+        "version": 2,
+        "nombre": "Colgador y cajones adentro"
+      },
+      "nombre": "A2 Ropa corta y gavetas",
+      "ancho": 800,
+      "alto": 2400,
+      "fondo": 600,
+      "x": 800,
+      "y": 0,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "costados",
+      "zocalo": 0,
+      "retiroZocalo": 50,
+      "caja": "tapas",
+      "techo": "tapa",
+      "cubierta": "ninguna",
+      "espesorCubierta": 20,
+      "vueloCubierta": 20,
+      "trasero": "embutido",
+      "espesorTrasero": 18,
+      "fondoCajon": "grueso",
+      "materialCaja": "propio-my14vwavn6rvrp",
+      "materialFrente": "rovere",
+      "vetaFrente": "vertical",
+      "apertura": "manija",
+      "holguras": {
+        "borde": 2,
+        "junta": 4,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 0
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 100,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 150,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "marca": "bonuit",
+      "linea": "mueble",
+      "maletero": {
+        "alto": 391,
+        "puertas": 2
+      },
+      "rango": {
+        "ancho": [
+          400,
+          1500
+        ],
+        "alto": [
+          2000,
+          2800
+        ],
+        "fondo": [
+          300,
+          700
+        ]
+      },
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "tras": true,
+              "alto": 600,
+              "contenido": "cajones",
+              "puertas": 2,
+              "cajones": 3
+            },
+            {
+              "entrepanos": 0,
+              "posiciones": null,
+              "tubo": true,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": null,
+              "contenido": "puertas",
+              "puertas": 2,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my14w0j08lsera",
+      "codigo": "M3",
+      "tipo": "closet",
+      "familia": {
+        "id": "base:closet_entrepanos",
+        "version": 2,
+        "nombre": "Clóset de entrepaños"
+      },
+      "nombre": "A3 Ropa doblada",
+      "ancho": 800,
+      "alto": 2400,
+      "fondo": 600,
+      "x": 1600,
+      "y": 0,
+      "z": 0,
+      "giro": 0,
+      "espesor": 18,
+      "espesorFrente": 18,
+      "apoyo": "costados",
+      "zocalo": 0,
+      "retiroZocalo": 50,
+      "caja": "tapas",
+      "techo": "tapa",
+      "cubierta": "ninguna",
+      "espesorCubierta": 20,
+      "vueloCubierta": 20,
+      "trasero": "embutido",
+      "espesorTrasero": 18,
+      "fondoCajon": "grueso",
+      "materialCaja": "propio-my14vwavn6rvrp",
+      "materialFrente": "rovere",
+      "vetaFrente": "vertical",
+      "apertura": "manija",
+      "holguras": {
+        "borde": 2,
+        "junta": 4,
+        "rielLado": 13.5,
+        "rielFondo": 27,
+        "entrepanoLado": 0,
+        "entrepanoRetiro": 0
+      },
+      "reglas": {
+        "ranura": 6,
+        "amarre": 100,
+        "apoyoCada": 900,
+        "tuboBajoTablero": 60,
+        "cajaBajoFrente": 30,
+        "cajaSobreFrente": 20,
+        "luzEntrepano": null,
+        "anchoPuertaMax": 600,
+        "anchoCajonMax": 800
+      },
+      "marca": "bonuit",
+      "linea": "mueble",
+      "maletero": {
+        "alto": 391,
+        "puertas": 2
+      },
+      "rango": {
+        "ancho": [
+          400,
+          1500
+        ],
+        "alto": [
+          2000,
+          2800
+        ],
+        "fondo": [
+          300,
+          700
+        ]
+      },
+      "zonas": [
+        {
+          "ancho": null,
+          "hueco": false,
+          "niveles": [
+            {
+              "entrepanos": 5,
+              "posiciones": null,
+              "tubo": false,
+              "bisagra": "izq",
+              "reparto": "iguales",
+              "alto": null,
+              "contenido": "puertas",
+              "puertas": 2,
+              "cajones": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "familias": [
+    {
+      "id": "base:colgador_largo",
+      "version": 2,
+      "nombre": "Colgador largo",
+      "ambiente": "Alcoba",
+      "categoria": "Clósets",
+      "descripcion": "Vestidos y abrigos",
+      "ref": "CL01",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "closet",
+        "nombre": "Colgador largo",
+        "ancho": 800,
+        "alto": 2400,
+        "fondo": 600,
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "costados",
+        "zocalo": 0,
+        "retiroZocalo": 50,
+        "caja": "tapas",
+        "techo": "tapa",
+        "cubierta": "ninguna",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "embutido",
+        "espesorTrasero": 18,
+        "fondoCajon": "grueso",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "manija",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 0
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 100,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "linea": "mueble",
+        "maletero": {
+          "alto": 391,
+          "puertas": 2
+        },
+        "rango": {
+          "ancho": [
+            400,
+            1500
+          ],
+          "alto": [
+            2000,
+            2800
+          ],
+          "fondo": [
+            300,
+            700
+          ]
+        },
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 0,
+                "posiciones": null,
+                "tubo": true,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": null,
+                "contenido": "puertas",
+                "puertas": 2,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "base:colgador_cajones",
+      "version": 2,
+      "nombre": "Colgador y cajones adentro",
+      "ambiente": "Alcoba",
+      "categoria": "Clósets",
+      "descripcion": "Los cajones quedan detrás de las puertas",
+      "ref": "CL04",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "closet",
+        "nombre": "Colgador y cajones adentro",
+        "ancho": 800,
+        "alto": 2400,
+        "fondo": 600,
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "costados",
+        "zocalo": 0,
+        "retiroZocalo": 50,
+        "caja": "tapas",
+        "techo": "tapa",
+        "cubierta": "ninguna",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "embutido",
+        "espesorTrasero": 18,
+        "fondoCajon": "grueso",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "manija",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 0
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 100,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "linea": "mueble",
+        "maletero": {
+          "alto": 391,
+          "puertas": 2
+        },
+        "rango": {
+          "ancho": [
+            400,
+            1500
+          ],
+          "alto": [
+            2000,
+            2800
+          ],
+          "fondo": [
+            300,
+            700
+          ]
+        },
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 0,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "tras": true,
+                "alto": 600,
+                "contenido": "cajones",
+                "puertas": 2,
+                "cajones": 3
+              },
+              {
+                "entrepanos": 0,
+                "posiciones": null,
+                "tubo": true,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": null,
+                "contenido": "puertas",
+                "puertas": 2,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "base:closet_entrepanos",
+      "version": 2,
+      "nombre": "Clóset de entrepaños",
+      "ambiente": "Alcoba",
+      "categoria": "Clósets",
+      "descripcion": "Ropa doblada y cajas",
+      "ref": "CL09",
+      "imagen": null,
+      "varianteDe": null,
+      "propia": false,
+      "modulo": {
+        "tipo": "closet",
+        "nombre": "Clóset de entrepaños",
+        "ancho": 800,
+        "alto": 2400,
+        "fondo": 600,
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "giro": 0,
+        "espesor": 18,
+        "espesorFrente": 18,
+        "apoyo": "costados",
+        "zocalo": 0,
+        "retiroZocalo": 50,
+        "caja": "tapas",
+        "techo": "tapa",
+        "cubierta": "ninguna",
+        "espesorCubierta": 20,
+        "vueloCubierta": 20,
+        "trasero": "embutido",
+        "espesorTrasero": 18,
+        "fondoCajon": "grueso",
+        "materialCaja": "blanco",
+        "materialFrente": "rovere",
+        "vetaFrente": "vertical",
+        "apertura": "manija",
+        "holguras": {
+          "borde": 2,
+          "junta": 4,
+          "rielLado": 13.5,
+          "rielFondo": 27,
+          "entrepanoLado": 0,
+          "entrepanoRetiro": 0
+        },
+        "reglas": {
+          "ranura": 6,
+          "amarre": 100,
+          "apoyoCada": 900,
+          "tuboBajoTablero": 60,
+          "cajaBajoFrente": 30,
+          "cajaSobreFrente": 20,
+          "luzEntrepano": null,
+          "anchoPuertaMax": 600,
+          "anchoCajonMax": 800
+        },
+        "linea": "mueble",
+        "maletero": {
+          "alto": 391,
+          "puertas": 2
+        },
+        "rango": {
+          "ancho": [
+            400,
+            1500
+          ],
+          "alto": [
+            2000,
+            2800
+          ],
+          "fondo": [
+            300,
+            700
+          ]
+        },
+        "zonas": [
+          {
+            "ancho": null,
+            "hueco": false,
+            "niveles": [
+              {
+                "entrepanos": 5,
+                "posiciones": null,
+                "tubo": false,
+                "bisagra": "izq",
+                "reparto": "iguales",
+                "alto": null,
+                "contenido": "puertas",
+                "puertas": 2,
+                "cajones": 3
+              }
+            ]
+          }
+        ]
+      },
+      "modificada": "2026-12-24T00:00:00.000Z"
+    }
+  ],
+  "acabados": [
+    {
+      "clave": "propio-my14vwavn6rvrp",
+      "nombre": "Blanco Nube",
+      "color": "#f1f0ea",
+      "veta": false,
+      "imagen": null
+    }
+  ],
+  "vistas": [
+    {
+      "id": "my14wc2bhof1p2",
+      "nombre": "Vista",
+      "ojo": [
+        1200,
+        1046,
+        6093
+      ],
+      "mira": [
+        1200,
+        772,
+        1526
+      ],
+      "razon": 1.223,
+      "frentes": "ocultos"
+    }
+  ],
+  "taller": {
+    "nombre": "Taller de prueba",
+    "nit": "",
+    "telefono": "",
+    "correo": "",
+    "direccion": "",
+    "web": "",
+    "logo": null
+  },
+  "propuesta": {
+    "presentacion": "Clóset de 240 × 240 × 60 cm en tres módulos: ropa larga, ropa corta con tres gavetas y ropa doblada. Caja Blanco Nube, frentes Rovere, manijas negras.",
+    "condiciones": "Oferta válida por 15 días. Precio final sujeto a visita técnica y selección de equipos.\nIncluye cajas, frentes, manijas, barras, soportes, correderas, anclajes y montaje.\nNo incluye adecuación de muros ni iluminación.",
+    "validez": 15,
+    "imagenes": [
+      "general",
+      "abierto",
+      "pared:fondo"
+    ],
+    "planos": null,
+    "precio": true,
+    "tecnico": true
+  },
+  "ajustes": {
+    "laminaLargo": 2440,
+    "laminaAncho": 1830,
+    "refilado": 20,
+    "cantoCaja": 0.4,
+    "cantoFrente": 1,
+    "sierra": 4,
+    "cobrar": "area",
+    "girar": {},
+    "desperdicio": 15
+  },
+  "precios": {
+    "laminas": {
+      "propio-my14vwavn6rvrp|18": 280000,
+      "rovere|18": 280000
+    },
+    "accesorios": {
+      "Bisagra recta (Bonuit HBM554-01)": 9000,
+      "Manija": 12000,
+      "Riel para cajón de 450 mm (Bonuit HRE126 o HRE320)": 45000,
+      "Soporte de entrepaño": 500,
+      "Soporte de tubo": 3000,
+      "Tubo para colgar de 754 mm": 25000
+    },
+    "cantoCajaMetro": 1500,
+    "cantoFrenteMetro": 2500,
+    "manoObraModulo": 120000,
+    "manoObraFija": 500000,
+    "margen": 30,
+    "extras": [
+      {
+        "id": "my14wk01qp28w1",
+        "nombre": "Anclaje anti-vuelco a muro (por cotizar)",
+        "cantidad": 1,
+        "valor": 0
+      }
+    ]
+  },
+  "creado": "2026-12-24T05:41:22.819Z",
+  "modificado": "2026-12-24T05:41:54.117Z"
+}
