@@ -1,0 +1,103 @@
+{
+ "apto": true,
+ "fecha": "2026-12-29T01:08:53.241Z",
+ "comprobaciones": [
+  {
+   "que": "Node",
+   "hay": "22.24.0",
+   "debe": "22.24.0",
+   "bien": true
+  },
+  {
+   "que": "npm",
+   "hay": "10.9.9",
+   "debe": "10.9.9",
+   "bien": true
+  },
+  {
+   "que": "Zona horaria",
+   "hay": "UTC",
+   "debe": "UTC",
+   "bien": true
+  },
+  {
+   "que": "Idioma",
+   "hay": "C.UTF-8",
+   "debe": "C.UTF-8",
+   "bien": true
+  },
+  {
+   "que": "Dependencias iguales al candado",
+   "hay": "todas",
+   "debe": "todas",
+   "bien": true
+  },
+  {
+   "que": "Playwright",
+   "hay": "1.63.0",
+   "debe": "1.63.0",
+   "bien": true
+  },
+  {
+   "que": "pdftotext",
+   "hay": "24.02.0",
+   "debe": "24.02.0",
+   "bien": true
+  },
+  {
+   "que": "Procesadores",
+   "hay": "4",
+   "debe": "4 o más",
+   "bien": true
+  },
+  {
+   "que": "HTML final, SHA-256",
+   "hay": "30e6e2c4d807186da7469feed6befeda035cfe5d78bdcca7ee31291b9e48dbea",
+   "debe": "30e6e2c4d807186da7469feed6befeda035cfe5d78bdcca7ee31291b9e48dbea",
+   "bien": true
+  },
+  {
+   "que": "Chromium",
+   "hay": "153.0.8010.12",
+   "debe": "153.0.8010.12",
+   "bien": true
+  },
+  {
+   "que": "WebGL 2 dibuja",
+   "hay": "sí",
+   "debe": "sí",
+   "bien": true
+  },
+  {
+   "que": "Quién dibuja",
+   "hay": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+   "debe": "contiene SwiftShader",
+   "bien": true
+  },
+  {
+   "que": "Zona horaria del navegador",
+   "hay": "UTC",
+   "debe": "UTC",
+   "bien": true
+  }
+ ],
+ "equipo": {
+  "sistema": "Linux 6.18.44-fc-v5796 x64",
+  "distribucion": "Ubuntu 24.04.4 LTS",
+  "procesador": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "nucleos": 4,
+  "memoriaGB": 16,
+  "contenedor": true
+ },
+ "navegador": {
+  "version": "153.0.8010.12",
+  "gl": {
+   "dibuja": true,
+   "renderizador": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+   "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+  },
+  "abre": 808,
+  "zona": "UTC",
+  "agente": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36"
+ }
+}

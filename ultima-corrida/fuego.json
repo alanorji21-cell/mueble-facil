@@ -1,0 +1,1103 @@
+{
+ "fecha": "2026-12-29T02:22:36.088Z",
+ "minutos": 74,
+ "sha256": "30e6e2c4d807186da7469feed6befeda035cfe5d78bdcca7ee31291b9e48dbea",
+ "originalIntacto": true,
+ "completa": true,
+ "bien": true,
+ "entorno": [
+  {
+   "que": "Node",
+   "hay": "22.24.0",
+   "debe": "22.24.0",
+   "bien": true
+  },
+  {
+   "que": "npm",
+   "hay": "10.9.9",
+   "debe": "10.9.9",
+   "bien": true
+  },
+  {
+   "que": "Zona horaria",
+   "hay": "UTC",
+   "debe": "UTC",
+   "bien": true
+  },
+  {
+   "que": "Idioma",
+   "hay": "C.UTF-8",
+   "debe": "C.UTF-8",
+   "bien": true
+  },
+  {
+   "que": "Dependencias iguales al candado",
+   "hay": "todas",
+   "debe": "todas",
+   "bien": true
+  },
+  {
+   "que": "Playwright",
+   "hay": "1.63.0",
+   "debe": "1.63.0",
+   "bien": true
+  },
+  {
+   "que": "pdftotext",
+   "hay": "24.02.0",
+   "debe": "24.02.0",
+   "bien": true
+  },
+  {
+   "que": "Procesadores",
+   "hay": "4",
+   "debe": "4 o más",
+   "bien": true
+  },
+  {
+   "que": "HTML final, SHA-256",
+   "hay": "30e6e2c4d807186da7469feed6befeda035cfe5d78bdcca7ee31291b9e48dbea",
+   "debe": "30e6e2c4d807186da7469feed6befeda035cfe5d78bdcca7ee31291b9e48dbea",
+   "bien": true
+  },
+  {
+   "que": "Chromium",
+   "hay": "153.0.8010.12",
+   "debe": "153.0.8010.12",
+   "bien": true
+  },
+  {
+   "que": "WebGL 2 dibuja",
+   "hay": "sí",
+   "debe": "sí",
+   "bien": true
+  },
+  {
+   "que": "Quién dibuja",
+   "hay": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+   "debe": "contiene SwiftShader",
+   "bien": true
+  },
+  {
+   "que": "Zona horaria del navegador",
+   "hay": "UTC",
+   "debe": "UTC",
+   "bien": true
+  }
+ ],
+ "lineaBase": {
+  "limpia": true,
+  "unitarias": {
+   "superadas": 42,
+   "fallidas": 0,
+   "omitidas": 0,
+   "noEjecutadas": 0
+  },
+  "navegador": {
+   "superadas": 46,
+   "fallidas": 0,
+   "omitidas": 0,
+   "noEjecutadas": 0
+  }
+ },
+ "defectos": [
+  {
+   "defecto": "medida",
+   "control": false,
+   "que": "el largo de corte sale 1 mm más corto",
+   "cambio": {
+    "archivo": "src/motor/piezas.ts",
+    "antes": "{ corteLargo: red1(p.largo -",
+    "despues": "{ corteLargo: red1(p.largo - 1 -"
+   },
+   "sintoma": "en el CSV, la columna «Largo de corte (mm)» trae exactamente 1 mm menos que en la versión anterior",
+   "sha256 de la copia": "a629c4fdc6d25a08670f75eb73c39e4f809b55481389e69144431de16866cd83",
+   "veredicto": "detectado",
+   "debe": "detectado",
+   "bien": true,
+   "firma": [
+    {
+     "prueba": "03-migracion.spec.ts · personalizado-5.3.0: los documentos son los que daba la 5.3.0",
+     "estabaBien": true,
+     "estado": "mal",
+     "deAmbiente": false,
+     "sintoma": true,
+     "dijo": "Error: modulos, renglón 1 (M1-01 M1-02), «Largo de corte (mm)» expect(received).toBe(expected) // Object.is equality Expected: \"1800\" Received: \"1799\" at forEach (/bateria/navegador/03-migracion.spec.ts:15:247) at /bateria/navegador/03-migracion.spec.ts:15:116 at /bateria/navegador/03-migracion.spec.ts:14:3"
+    },
+    {
+     "prueba": "03-migracion.spec.ts · personalizado-con-frentes-5.3.0: los documentos son los que daba la 5.3.0",
+     "estabaBien": true,
+     "estado": "mal",
+     "deAmbiente": false,
+     "sintoma": true,
+     "dijo": "Error: modulos, renglón 1 (M1-01), «Largo de corte (mm)» expect(received).toBe(expected) // Object.is equality Expected: \"899,6\" Received: \"898,6\" at forEach (/bateria/navegador/03-migracion.spec.ts:15:247) at /bateria/navegador/03-migracion.spec.ts:15:116 at /bateria/navegador/03-migracion.spec.ts:14:3"
+    },
+    {
+     "prueba": "03-migracion.spec.ts · biblioteca-5.2.6: los documentos son los que daba la 5.2.6",
+     "estabaBien": true,
+     "estado": "mal",
+     "deAmbiente": false,
+     "sintoma": true,
+     "dijo": "Error: modulos, renglón 1 (M1-02), «Largo de corte (mm)» expect(received).toBe(expected) // Object.is equality Expected: \"2300\" Received: \"2299\" at forEach (/bateria/navegador/03-migracion.spec.ts:15:247) at /bateria/navegador/03-migracion.spec.ts:15:116 at /bateria/navegador/03-migracion.spec.ts:14:3"
+    }
+   ],
+   "repetida": {
+    "conDefecto": true,
+    "sinDefecto": true
+   },
+   "firmasAjenas": [],
+   "cuentas": {
+    "unitarias": {
+     "superadas": 39,
+     "fallidas": 3,
+     "omitidas": 0,
+     "noEjecutadas": 0
+    },
+    "navegador": {
+     "superadas": 42,
+     "fallidas": 4,
+     "omitidas": 0,
+     "noEjecutadas": 0
+    }
+   },
+   "fallasNuevas": 7,
+   "fallasDelEquipo": 0,
+   "fallas": [
+    {
+     "grupo": "Unitarias",
+     "prueba": "02-parametrico-y-archivos.test.ts · proyectos de versiones anteriores personalizado-5.3.0: el CSV es el que daba su versión",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "AssertionError: expected [ 'BORRADOR · NO CORTAR', …(37) ] to deeply equal [ 'BORRADOR · NO CORTAR', …(37) ] at /bateria/unitarias/02-parametrico-y-archivos.test.ts:29:313 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:1695:35 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:26 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3402:20 at "
+    },
+    {
+     "grupo": "Unitarias",
+     "prueba": "02-parametrico-y-archivos.test.ts · proyectos de versiones anteriores personalizado-con-frentes-5.3.0: el CSV es el que daba su versión",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "AssertionError: expected [ 'BORRADOR · NO CORTAR', …(53) ] to deeply equal [ 'BORRADOR · NO CORTAR', …(53) ] at /bateria/unitarias/02-parametrico-y-archivos.test.ts:29:313 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:1695:35 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:26 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3402:20 at "
+    },
+    {
+     "grupo": "Unitarias",
+     "prueba": "02-parametrico-y-archivos.test.ts · proyectos de versiones anteriores biblioteca-5.2.6: el CSV es el que daba su versión",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "AssertionError: expected [ 'BORRADOR · NO CORTAR', …(169) ] to deeply equal [ 'BORRADOR · NO CORTAR', …(169) ] at /bateria/unitarias/02-parametrico-y-archivos.test.ts:29:313 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:1695:35 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:26 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3402:20 a"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "03-migracion.spec.ts · personalizado-5.3.0: los documentos son los que daba la 5.3.0",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: modulos, renglón 1 (M1-01 M1-02), «Largo de corte (mm)» expect(received).toBe(expected) // Object.is equality Expected: \"1800\" Received: \"1799\" 13 | const csv = await j.csv(), viejo = dato(`esperados/${nombre}.csv`), a = leerCSV(csv), b = leerCSV(viejo); 14 | await test.step('pieza por pieza y campo por campo', () => { > 15 | for (const p of ['modulos', 'todo'] as const) { expect(a[p].lengt"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "03-migracion.spec.ts · personalizado-con-frentes-5.3.0: los documentos son los que daba la 5.3.0",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: modulos, renglón 1 (M1-01), «Largo de corte (mm)» expect(received).toBe(expected) // Object.is equality Expected: \"899,6\" Received: \"898,6\" 13 | const csv = await j.csv(), viejo = dato(`esperados/${nombre}.csv`), a = leerCSV(csv), b = leerCSV(viejo); 14 | await test.step('pieza por pieza y campo por campo', () => { > 15 | for (const p of ['modulos', 'todo'] as const) { expect(a[p].length, `"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "03-migracion.spec.ts · biblioteca-5.2.6: los documentos son los que daba la 5.2.6",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: modulos, renglón 1 (M1-02), «Largo de corte (mm)» expect(received).toBe(expected) // Object.is equality Expected: \"2300\" Received: \"2299\" 13 | const csv = await j.csv(), viejo = dato(`esperados/${nombre}.csv`), a = leerCSV(csv), b = leerCSV(viejo); 14 | await test.step('pieza por pieza y campo por campo', () => { > 15 | for (const p of ['modulos', 'todo'] as const) { expect(a[p].length, `${"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "03-migracion.spec.ts · actualizar en el mismo computador: lo guardado por la 5.3.0 lo abre la versión final",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: expect(received).toEqual(expected) // deep equality - Expected - 8 + Received + 8 Array [ Object { \"canto\": \"18\", \"codigo\": \"M1-01\", - \"corte\": \"1199,6 × 379,6\", + \"corte\": \"1198,6 × 379,6\", \"pieza\": \"Costado\", \"terminado\": \"1200 × 380\", }, Object { \"canto\": \"18\", \"codigo\": \"M1-02\", - \"corte\": \"1199,6 × 379,6\", + \"corte\": \"1198,6 × 379,6\", \"pieza\": \"Costado\", \"terminado\": \"1200 × 380\", }, O"
+    }
+   ]
+  },
+  {
+   "defecto": "etiqueta",
+   "control": false,
+   "que": "la etiqueta no dice la diagonal",
+   "cambio": {
+    "archivo": "src/exportar/taller.tsx",
+    "antes": "const l = z.recortes!.flatMap(",
+    "despues": "const l = z.recortes!.filter((r) => r.tipo !== 'diagonal').flatMap("
+   },
+   "sintoma": "el texto de la etiqueta de M1-01 trae el recorte R1 y no trae «D1 diagonal de 200…»",
+   "sha256 de la copia": "b7c24bdf2e3563ae6a2eb40b66f41e112f65a72e3d830e872afbba83fa7df6d7",
+   "veredicto": "detectado",
+   "debe": "detectado",
+   "bien": true,
+   "firma": [
+    {
+     "prueba": "04-diagonal-y-documentos.spec.ts · recorte de 80 × 60 y diagonal de 200 × 300 en el mismo costado: todos los documentos dicen lo mismo",
+     "estabaBien": true,
+     "estado": "mal",
+     "deAmbiente": false,
+     "sintoma": true,
+     "dijo": "Error: expect(received).toContain(expected) // indexOf Expected substring: \"D1 diagonal de 200 en fondo × 300 en alto, arriba, adelante\" Received string: \"M1-01 BORRADOR Costado Repisa inclinada · Recorte y diagonal R1 recorte de 80 × 60 1199,6 × 399,6 Terminada 1200 × 400 Blanco Nevado de 18 mm Canto: frente, arriba frente\" at /bateria/navegador/04-diagonal-y-documentos.spec.ts:22:145 at /bateria/navegador/04-diagonal-y-documentos.spec.ts:22:3"
+    }
+   ],
+   "repetida": {
+    "conDefecto": true,
+    "sinDefecto": true
+   },
+   "firmasAjenas": [],
+   "cuentas": {
+    "unitarias": {
+     "superadas": 42,
+     "fallidas": 0,
+     "omitidas": 0,
+     "noEjecutadas": 0
+    },
+    "navegador": {
+     "superadas": 45,
+     "fallidas": 1,
+     "omitidas": 0,
+     "noEjecutadas": 0
+    }
+   },
+   "fallasNuevas": 1,
+   "fallasDelEquipo": 0,
+   "fallas": [
+    {
+     "grupo": "Navegador",
+     "prueba": "04-diagonal-y-documentos.spec.ts · recorte de 80 × 60 y diagonal de 200 × 300 en el mismo costado: todos los documentos dicen lo mismo",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: expect(received).toContain(expected) // indexOf Expected substring: \"D1 diagonal de 200 en fondo × 300 en alto, arriba, adelante\" Received string: \"M1-01 BORRADOR Costado Repisa inclinada · Recorte y diagonal R1 recorte de 80 × 60 1199,6 × 399,6 Terminada 1200 × 400 Blanco Nevado de 18 mm Canto: frente, arriba frente\" 20 | const m = t.material.find((x) => x['Espesor (mm)'] === '18')!, bruta"
+    }
+   ]
+  },
+  {
+   "defecto": "csv",
+   "control": false,
+   "que": "el CSV no dice la diagonal",
+   "cambio": {
+    "archivo": "src/motor/csv.ts",
+    "antes": "...(f.recortes ?? []).map((s) => `${s}. Medidas",
+    "despues": "...(f.recortes ?? []).filter((s) => !s.includes('diagonal')).map((s) => `${s}. Medidas"
+   },
+   "sintoma": "en el CSV falta «Corte en diagonal de 200…», y de cinco trabajos en un tablero no aparecen los cinco",
+   "sha256 de la copia": "1722c31a9804d554a4789330ecacfd626cf6fc6a4c3a29cb216e0bad6c2ac117",
+   "veredicto": "detectado",
+   "debe": "detectado",
+   "bien": true,
+   "firma": [
+    {
+     "prueba": "04-diagonal-y-documentos.spec.ts · recorte de 80 × 60 y diagonal de 200 × 300 en el mismo costado: todos los documentos dicen lo mismo",
+     "estabaBien": true,
+     "estado": "mal",
+     "deAmbiente": false,
+     "sintoma": true,
+     "dijo": "Error: expect(received).toContain(expected) // indexOf Expected substring: \"Corte en diagonal de 200 en fondo × 300 en alto en la esquina «arriba, adelante»: va del borde de arriba, a 200 del borde de adelante, al borde de adelante, a 300 del borde de arriba. Se retira la esquina y se conserva el resto. El corte mide 360,6\" Received string: \"Recorte rectangular de 80 en fondo × 60 en alto, a 0 del borde de atrás y a 0 del borde de abajo. Medidas sobre la pieza terminada.\" at /bateria/navegador/04-diagonal-y-documentos.spec.ts:19:201 at /bateria/navegador/04-diagonal-y-documentos.spec.ts:18:3"
+    },
+    {
+     "prueba": "08-limites-y-azar.spec.ts · cinco trabajos en un solo tablero, y montarlos uno sobre otro no se deja",
+     "estabaBien": true,
+     "estado": "mal",
+     "deAmbiente": false,
+     "sintoma": true,
+     "dijo": "Error: el CSV trae los cinco expect(received).toEqual(expected) // deep equality - Expected - 1 + Received + 1 Array [ - 4, + undefined, 1, ] at /bateria/navegador/08-limites-y-azar.spec.ts:24:305"
+    }
+   ],
+   "repetida": {
+    "conDefecto": true,
+    "sinDefecto": true
+   },
+   "firmasAjenas": [],
+   "cuentas": {
+    "unitarias": {
+     "superadas": 38,
+     "fallidas": 4,
+     "omitidas": 0,
+     "noEjecutadas": 0
+    },
+    "navegador": {
+     "superadas": 44,
+     "fallidas": 2,
+     "omitidas": 0,
+     "noEjecutadas": 0
+    }
+   },
+   "fallasNuevas": 6,
+   "fallasDelEquipo": 0,
+   "fallas": [
+    {
+     "grupo": "Unitarias",
+     "prueba": "03-limites-y-azar.test.ts · al azar semillas 1 a 250",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "AssertionError: expected [ …(44) ] to deeply equal [] at /bateria/unitarias/03-limites-y-azar.test.ts:37:483 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:1695:35 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:26 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3402:20 at new Promise (<anonymous>) at runWithCancel (file:///bateria/nod"
+    },
+    {
+     "grupo": "Unitarias",
+     "prueba": "03-limites-y-azar.test.ts · al azar semillas 251 a 500",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "AssertionError: expected [ …(41) ] to deeply equal [] at /bateria/unitarias/03-limites-y-azar.test.ts:37:483 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:1695:35 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:26 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3402:20 at new Promise (<anonymous>) at runWithCancel (file:///bateria/nod"
+    },
+    {
+     "grupo": "Unitarias",
+     "prueba": "03-limites-y-azar.test.ts · al azar semillas 501 a 750",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "AssertionError: expected [ …(46) ] to deeply equal [] at /bateria/unitarias/03-limites-y-azar.test.ts:37:483 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:1695:35 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:26 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3402:20 at new Promise (<anonymous>) at runWithCancel (file:///bateria/nod"
+    },
+    {
+     "grupo": "Unitarias",
+     "prueba": "03-limites-y-azar.test.ts · al azar semillas 751 a 1000",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "AssertionError: expected [ …(40) ] to deeply equal [] at /bateria/unitarias/03-limites-y-azar.test.ts:37:483 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:1695:35 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:26 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3402:20 at new Promise (<anonymous>) at runWithCancel (file:///bateria/nod"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "04-diagonal-y-documentos.spec.ts · recorte de 80 × 60 y diagonal de 200 × 300 en el mismo costado: todos los documentos dicen lo mismo",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: expect(received).toContain(expected) // indexOf Expected substring: \"Corte en diagonal de 200 en fondo × 300 en alto en la esquina «arriba, adelante»: va del borde de arriba, a 200 del borde de adelante, al borde de adelante, a 300 del borde de arriba. Se retira la esquina y se conserva el resto. El corte mide 360,6\" Received string: \"Recorte rectangular de 80 en fondo × 60 en alto, a 0 del"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "08-limites-y-azar.spec.ts · cinco trabajos en un solo tablero, y montarlos uno sobre otro no se deja",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: el CSV trae los cinco expect(received).toEqual(expected) // deep equality - Expected - 1 + Received + 1 Array [ - 4, + undefined, 1, ] 22 | const j = await Juan.llega(browser, '08-varios'); await j.proyecto('Varios'); await j.mueble('Repisa', { ancho: 1000, alto: 1400, fondo: 500 }); const e = await j.agregar('entrepaño'); await j.altura(600); await j.guardado(); const c = `M1-${e.match(/\\d"
+    }
+   ]
+  },
+  {
+   "defecto": "aprobacion",
+   "control": false,
+   "que": "la aprobación no se cae al cambiar el diseño",
+   "cambio": {
+    "archivo": "src/motor/entrega.ts",
+    "antes": "if (p.aprobado.huella !== huellaTaller(p)) return 'cambio';",
+    "despues": ""
+   },
+   "sintoma": "después de cambiar el diseño sigue aprobado, o el papel no dice «El diseño cambió después de aprobarlo»",
+   "sha256 de la copia": "b073e248a1f58b80347793f8dc4aa12b828a98fed09d6b3b8b21d77bb40fe20c",
+   "veredicto": "detectado",
+   "debe": "detectado",
+   "bien": true,
+   "firma": [
+    {
+     "prueba": "07-aprobacion.spec.ts · tumba la aprobación cambiar una dimensión del mueble",
+     "estabaBien": true,
+     "estado": "mal",
+     "deAmbiente": false,
+     "sintoma": true,
+     "dijo": "Error: expect(received).toBe(expected) // Object.is equality Expected: false Received: true at /bateria/navegador/07-aprobacion.spec.ts:30:200"
+    },
+    {
+     "prueba": "07-aprobacion.spec.ts · tumba la aprobación cambiar un herraje: de manija a push",
+     "estabaBien": true,
+     "estado": "mal",
+     "deAmbiente": false,
+     "sintoma": true,
+     "dijo": "Error: expect(received).toBe(expected) // Object.is equality Expected: false Received: true at /bateria/navegador/07-aprobacion.spec.ts:30:200"
+    },
+    {
+     "prueba": "07-aprobacion.spec.ts · tumba la aprobación cambiar cómo se une un entrepaño",
+     "estabaBien": true,
+     "estado": "mal",
+     "deAmbiente": false,
+     "sintoma": true,
+     "dijo": "Error: expect(received).toBe(expected) // Object.is equality Expected: false Received: true at /bateria/navegador/07-aprobacion.spec.ts:30:200"
+    },
+    {
+     "prueba": "07-aprobacion.spec.ts · tumba la aprobación cambiar de dónde se mide un entrepaño",
+     "estabaBien": true,
+     "estado": "mal",
+     "deAmbiente": false,
+     "sintoma": true,
+     "dijo": "Error: expect(received).toBe(expected) // Object.is equality Expected: false Received: true at /bateria/navegador/07-aprobacion.spec.ts:30:200"
+    },
+    {
+     "prueba": "07-aprobacion.spec.ts · tumba la aprobación cambiar quitar un componente",
+     "estabaBien": true,
+     "estado": "mal",
+     "deAmbiente": false,
+     "sintoma": true,
+     "dijo": "Error: expect(received).toBe(expected) // Object.is equality Expected: false Received: true at /bateria/navegador/07-aprobacion.spec.ts:30:200"
+    },
+    {
+     "prueba": "07-aprobacion.spec.ts · cambiar a qué tablero llega un componente tumba la aprobación",
+     "estabaBien": true,
+     "estado": "mal",
+     "deAmbiente": false,
+     "sintoma": true,
+     "dijo": "Error: expect(received).toBe(expected) // Object.is equality Expected: false Received: true at /bateria/navegador/07-aprobacion.spec.ts:37:318"
+    },
+    {
+     "prueba": "07-aprobacion.spec.ts · tumba la aprobación cambiar el recorte",
+     "estabaBien": true,
+     "estado": "mal",
+     "deAmbiente": false,
+     "sintoma": true,
+     "dijo": "Error: dice que cambió, no solo que falta algo expect(received).toMatch(expected) Expected pattern: /El diseño cambió después de aprobarlo/ Received string: \" BORRADOR · NO CORTAR· Este diseño no está aprobado para el taller.· Identificación del diseño: 9ZJJ-7K1C-8ZCF-0· Antes de cortar, revise las medidas definitivas del sitio y las fichas de los equipos.· Lista de corte: Aprobación de QA· Cliente: sin registrar··· POR MÓDULO· Módulo;Pieza;Cantidad;Largo terminado (mm);Ancho terminado (mm);Espesor (mm);Material;Veta;Canto largo 1;Canto largo 2;Canto ancho 1;Canto ancho 2;Grosor del canto (mm);Largo de corte (mm);Ancho de corte (mm);Revisar;Códigos;Dónde va el canto;Recorte o diagonal despué"
+    },
+    {
+     "prueba": "07-aprobacion.spec.ts · tumba la aprobación cambiar la diagonal",
+     "estabaBien": true,
+     "estado": "mal",
+     "deAmbiente": false,
+     "sintoma": true,
+     "dijo": "Error: dice que cambió, no solo que falta algo expect(received).toMatch(expected) Expected pattern: /El diseño cambió después de aprobarlo/ Received string: \" BORRADOR · NO CORTAR· Este diseño no está aprobado para el taller.· Identificación del diseño: 1RWX-ES7K-TG8Z-V· Antes de cortar, revise las medidas definitivas del sitio y las fichas de los equipos.· Lista de corte: Aprobación de QA· Cliente: sin registrar··· POR MÓDULO· Módulo;Pieza;Cantidad;Largo terminado (mm);Ancho terminado (mm);Espesor (mm);Material;Veta;Canto largo 1;Canto largo 2;Canto ancho 1;Canto ancho 2;Grosor del canto (mm);Largo de corte (mm);Ancho de corte (mm);Revisar;Códigos;Dónde va el canto;Recorte o diagonal despué"
+    }
+   ],
+   "repetida": {
+    "conDefecto": true,
+    "sinDefecto": true
+   },
+   "firmasAjenas": [],
+   "cuentas": {
+    "unitarias": {
+     "superadas": 41,
+     "fallidas": 1,
+     "omitidas": 0,
+     "noEjecutadas": 0
+    },
+    "navegador": {
+     "superadas": 37,
+     "fallidas": 9,
+     "omitidas": 0,
+     "noEjecutadas": 0
+    }
+   },
+   "fallasNuevas": 10,
+   "fallasDelEquipo": 0,
+   "fallas": [
+    {
+     "grupo": "Unitarias",
+     "prueba": "02-parametrico-y-archivos.test.ts · proyectos de versiones anteriores personalizado-5.3.0: el CSV es el que daba su versión",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "AssertionError: expected [ 'APROBADO PARA EL TALLER', …(37) ] to deeply equal [ 'BORRADOR · NO CORTAR', …(37) ] at /bateria/unitarias/02-parametrico-y-archivos.test.ts:29:313 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:1695:35 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:26 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3402:20 "
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "03-migracion.spec.ts · personalizado-5.3.0: los documentos son los que daba la 5.3.0",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: expect(received).toEqual(expected) // deep equality - Expected - 2 + Received + 2 @@ -1,8 +1,8 @@ Array [ - \" BORRADOR · NO CORTAR\", - \"El diseño cambió después de aprobarlo el <fecha> a las <hora>.\", + \" APROBADO PARA EL TALLER\", + \"Fecha de aprobación: <fecha> a las <hora>\", \"Identificación del diseño: <huella>\", \"Antes de cortar, revise las medidas definitivas del sitio y las fichas de l"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "07-aprobacion.spec.ts · tumba la aprobación cambiar una dimensión del mueble",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: expect(received).toBe(expected) // Object.is equality Expected: false Received: true 28 | ]; 29 | for (const [k, que, cambiar] of CAMBIOS) test(`tumba la aprobación cambiar ${que}`, async ({ browser }) => { > 30 | const { j, e } = await repisa(browser, `07-tumba-${k}`); await j.anclar(); await j.cobrar(); await j.aprobar(); await j.abrir(); await cambiar(j, e); await j.guardado(); expect(aw"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "07-aprobacion.spec.ts · tumba la aprobación cambiar el recorte",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: dice que cambió, no solo que falta algo expect(received).toMatch(expected) Expected pattern: /El diseño cambió después de aprobarlo/ Received string: \" BORRADOR · NO CORTAR· Este diseño no está aprobado para el taller.· Identificación del diseño: 9ZJJ-7K1C-8ZCF-0· Antes de cortar, revise las medidas definitivas del sitio y las fichas de los equipos.· Lista de corte: Aprobación de QA· Client"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "07-aprobacion.spec.ts · tumba la aprobación cambiar la diagonal",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: dice que cambió, no solo que falta algo expect(received).toMatch(expected) Expected pattern: /El diseño cambió después de aprobarlo/ Received string: \" BORRADOR · NO CORTAR· Este diseño no está aprobado para el taller.· Identificación del diseño: 1RWX-ES7K-TG8Z-V· Antes de cortar, revise las medidas definitivas del sitio y las fichas de los equipos.· Lista de corte: Aprobación de QA· Client"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "07-aprobacion.spec.ts · tumba la aprobación cambiar un herraje: de manija a push",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: expect(received).toBe(expected) // Object.is equality Expected: false Received: true 28 | ]; 29 | for (const [k, que, cambiar] of CAMBIOS) test(`tumba la aprobación cambiar ${que}`, async ({ browser }) => { > 30 | const { j, e } = await repisa(browser, `07-tumba-${k}`); await j.anclar(); await j.cobrar(); await j.aprobar(); await j.abrir(); await cambiar(j, e); await j.guardado(); expect(aw"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "07-aprobacion.spec.ts · tumba la aprobación cambiar cómo se une un entrepaño",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: expect(received).toBe(expected) // Object.is equality Expected: false Received: true 28 | ]; 29 | for (const [k, que, cambiar] of CAMBIOS) test(`tumba la aprobación cambiar ${que}`, async ({ browser }) => { > 30 | const { j, e } = await repisa(browser, `07-tumba-${k}`); await j.anclar(); await j.cobrar(); await j.aprobar(); await j.abrir(); await cambiar(j, e); await j.guardado(); expect(aw"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "07-aprobacion.spec.ts · tumba la aprobación cambiar de dónde se mide un entrepaño",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: expect(received).toBe(expected) // Object.is equality Expected: false Received: true 28 | ]; 29 | for (const [k, que, cambiar] of CAMBIOS) test(`tumba la aprobación cambiar ${que}`, async ({ browser }) => { > 30 | const { j, e } = await repisa(browser, `07-tumba-${k}`); await j.anclar(); await j.cobrar(); await j.aprobar(); await j.abrir(); await cambiar(j, e); await j.guardado(); expect(aw"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "07-aprobacion.spec.ts · tumba la aprobación cambiar quitar un componente",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: expect(received).toBe(expected) // Object.is equality Expected: false Received: true 28 | ]; 29 | for (const [k, que, cambiar] of CAMBIOS) test(`tumba la aprobación cambiar ${que}`, async ({ browser }) => { > 30 | const { j, e } = await repisa(browser, `07-tumba-${k}`); await j.anclar(); await j.cobrar(); await j.aprobar(); await j.abrir(); await cambiar(j, e); await j.guardado(); expect(aw"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "07-aprobacion.spec.ts · cambiar a qué tablero llega un componente tumba la aprobación",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: expect(received).toBe(expected) // Object.is equality Expected: false Received: true 35 | const j = await Juan.llega(browser, '07-tumba-relacion'); await j.proyecto('Relación de QA'); await j.mueble('Bajo de QA', { ancho: 1200, alto: 500, fondo: 400 }); const d = await j.agregar('división'); await j.izquierda(500); const e = await j.agregar('entrepaño'); await j.altura(200); await j.opcion("
+    }
+   ]
+  },
+  {
+   "defecto": "archivo",
+   "control": false,
+   "que": "al abrir un proyecto, el segundo punto de la diagonal toma el valor del primero",
+   "cambio": {
+    "archivo": "src/motor/personalizado.ts",
+    "antes": "a: num(g.a), b: num(g.b), retira: g.retira",
+    "despues": "a: num(g.a), b: num(g.a), retira: g.retira"
+   },
+   "sintoma": "al importar, la distancia «b» de la diagonal sale con el valor de «a»",
+   "sha256 de la copia": "e8f5b5466066f86d1ab6c49941d5fae8fa90ac0e9ca7a207bfb476d6da67e8ca",
+   "veredicto": "detectado",
+   "debe": "detectado",
+   "bien": true,
+   "firma": [
+    {
+     "prueba": "04-diagonal-y-documentos.spec.ts · recorte de 80 × 60 y diagonal de 200 × 300 en el mismo costado: todos los documentos dicen lo mismo",
+     "estabaBien": true,
+     "estado": "mal",
+     "deAmbiente": false,
+     "sintoma": true,
+     "dijo": "Error: expect(received).toEqual(expected) // deep equality - Expected - 1 + Received + 1 @@ -16,11 +16,11 @@ \"n\": 1, \"nombre\": \"\", \"operaciones\": Array [ Object { \"a\": 200, - \"b\": 300, + \"b\": 200, \"desde\": Object { \"a\": \"fin\", \"b\": \"fin\", }, \"forma\": \"esquina\", at /bateria/navegador/04-diagonal-y-documentos.spec.ts:33:252 at /bateria/navegador/04-diagonal-y-documentos.spec.ts:33:3"
+    },
+    {
+     "prueba": "08-limites-y-azar.spec.ts · al azar por la pantalla, semilla 2",
+     "estabaBien": true,
+     "estado": "mal",
+     "deAmbiente": false,
+     "sintoma": true,
+     "dijo": "Error: importado, igual expect(received).toEqual(expected) // deep equality - Expected - 1 + Received + 1 @@ -52,11 +52,11 @@ \"n\": 3, \"nombre\": \"\", \"operaciones\": Array [ Object { \"a\": 240, - \"b\": 110, + \"b\": 240, \"desde\": Object { \"a\": \"inicio\", \"b\": \"fin\", }, \"forma\": \"esquina\", at /bateria/navegador/08-limites-y-azar.spec.ts:38:190"
+    },
+    {
+     "prueba": "08-limites-y-azar.spec.ts · al azar por la pantalla, semilla 5",
+     "estabaBien": true,
+     "estado": "mal",
+     "deAmbiente": false,
+     "sintoma": true,
+     "dijo": "Error: importado, igual expect(received).toEqual(expected) // deep equality - Expected - 2 + Received + 2 @@ -16,11 +16,11 @@ \"n\": 1, \"nombre\": \"\", \"operaciones\": Array [ Object { \"a\": 20, - \"b\": 700, + \"b\": 20, \"desde\": Object { \"a\": \"fin\", \"b\": \"fin\", }, \"forma\": \"esquina\", @@ -28,11 +28,11 @@ \"retira\": \"cerca\", \"tipo\": \"diagonal\", }, Object { \"a\": 20, - \"b\": 60, + \"b\": 20, \"desde\": Object { \"a\": \"fin\", \"b\": \"inicio\", }, \"forma\": \"esquina\", at /bateria/navegador/08-limites-y-azar.spec.ts:38:190"
+    },
+    {
+     "prueba": "08-limites-y-azar.spec.ts · al azar por la pantalla, semilla 7",
+     "estabaBien": true,
+     "estado": "mal",
+     "deAmbiente": false,
+     "sintoma": true,
+     "dijo": "Error: importado, igual expect(received).toEqual(expected) // deep equality - Expected - 1 + Received + 1 @@ -34,11 +34,11 @@ \"n\": 2, \"nombre\": \"\", \"operaciones\": Array [ Object { \"a\": 240, - \"b\": 20, + \"b\": 240, \"desde\": Object { \"a\": \"fin\", \"b\": \"fin\", }, \"forma\": \"esquina\", at /bateria/navegador/08-limites-y-azar.spec.ts:38:190"
+    },
+    {
+     "prueba": "08-limites-y-azar.spec.ts · al azar por la pantalla, semilla 8",
+     "estabaBien": true,
+     "estado": "mal",
+     "deAmbiente": false,
+     "sintoma": true,
+     "dijo": "Error: importado, igual expect(received).toEqual(expected) // deep equality - Expected - 1 + Received + 1 @@ -52,11 +52,11 @@ \"n\": 3, \"nombre\": \"\", \"operaciones\": Array [ Object { \"a\": 160, - \"b\": 240, + \"b\": 160, \"desde\": Object { \"a\": \"inicio\", \"b\": \"inicio\", }, \"forma\": \"esquina\", at /bateria/navegador/08-limites-y-azar.spec.ts:38:190"
+    }
+   ],
+   "repetida": {
+    "conDefecto": true,
+    "sinDefecto": true
+   },
+   "firmasAjenas": [],
+   "cuentas": {
+    "unitarias": {
+     "superadas": 36,
+     "fallidas": 6,
+     "omitidas": 0,
+     "noEjecutadas": 0
+    },
+    "navegador": {
+     "superadas": 38,
+     "fallidas": 8,
+     "omitidas": 0,
+     "noEjecutadas": 0
+    }
+   },
+   "fallasNuevas": 14,
+   "fallasDelEquipo": 0,
+   "fallas": [
+    {
+     "grupo": "Unitarias",
+     "prueba": "02-parametrico-y-archivos.test.ts · el mueble de 1200 × 1800 × 450 guardar y leer el archivo no cambia nada",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "AssertionError: expected [ { id: 'my828bwvdjnqbf', …(33) } ] to deeply equal [ { codigo: 'M1', …(33) } ] at /bateria/unitarias/02-parametrico-y-archivos.test.ts:25:192 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:1695:35 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:26 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3402:20 at new "
+    },
+    {
+     "grupo": "Unitarias",
+     "prueba": "02-parametrico-y-archivos.test.ts · la aprobación es de un solo diseño: cualquier cambio de fabricación le cambia la huella",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "AssertionError: el mismo diseño, la misma huella: expected '9l0sspw55i23' to be '9xsxo81qfneoc' // Object.is equality at /bateria/unitarias/02-parametrico-y-archivos.test.ts:38:133 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:1695:35 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:26 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:34"
+    },
+    {
+     "grupo": "Unitarias",
+     "prueba": "03-limites-y-azar.test.ts · al azar semillas 1 a 250",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "AssertionError: expected [ …(197) ] to deeply equal [] at /bateria/unitarias/03-limites-y-azar.test.ts:37:483 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:1695:35 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:26 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3402:20 at new Promise (<anonymous>) at runWithCancel (file:///bateria/no"
+    },
+    {
+     "grupo": "Unitarias",
+     "prueba": "03-limites-y-azar.test.ts · al azar semillas 251 a 500",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "AssertionError: expected [ …(194) ] to deeply equal [] at /bateria/unitarias/03-limites-y-azar.test.ts:37:483 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:1695:35 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:26 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3402:20 at new Promise (<anonymous>) at runWithCancel (file:///bateria/no"
+    },
+    {
+     "grupo": "Unitarias",
+     "prueba": "03-limites-y-azar.test.ts · al azar semillas 501 a 750",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "AssertionError: expected [ …(203) ] to deeply equal [] at /bateria/unitarias/03-limites-y-azar.test.ts:37:483 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:1695:35 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:26 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3402:20 at new Promise (<anonymous>) at runWithCancel (file:///bateria/no"
+    },
+    {
+     "grupo": "Unitarias",
+     "prueba": "03-limites-y-azar.test.ts · al azar semillas 751 a 1000",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "AssertionError: expected [ …(194) ] to deeply equal [] at /bateria/unitarias/03-limites-y-azar.test.ts:37:483 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:1695:35 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:26 at file:///bateria/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:3402:20 at new Promise (<anonymous>) at runWithCancel (file:///bateria/no"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "04-diagonal-y-documentos.spec.ts · recorte de 80 × 60 y diagonal de 200 × 300 en el mismo costado: todos los documentos dicen lo mismo",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: expect(received).toEqual(expected) // deep equality - Expected - 1 + Received + 1 @@ -16,11 +16,11 @@ \"n\": 1, \"nombre\": \"\", \"operaciones\": Array [ Object { \"a\": 200, - \"b\": 300, + \"b\": 200, \"desde\": Object { \"a\": \"fin\", \"b\": \"fin\", }, \"forma\": \"esquina\", 31 | }); 32 | await test.step('el plan en pantalla', async () => { const p = await j.plan(); expect(p.estado).toBe('bien'); expect(p.texto"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "07-aprobacion.spec.ts · una aprobación ficticia dura después de recargar, y los papeles dejan de ser borrador",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: expect(received).toBe(expected) // Object.is equality Expected: true Received: false 15 | }); 16 | test('una aprobación ficticia dura después de recargar, y los papeles dejan de ser borrador', async ({ browser }) => { > 17 | const { j } = await repisa(browser, '07-aprobado'); await j.anclar(); await j.cobrar(); await j.aprobar(); await j.recargar(); expect(await j.aprobado()).toBe(true); aw"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "08-limites-y-azar.spec.ts · al azar por la pantalla, semilla 1",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: importado, igual expect(received).toEqual(expected) // deep equality - Expected - 1 + Received + 1 @@ -52,11 +52,11 @@ \"n\": 3, \"nombre\": \"\", \"operaciones\": Array [ Object { \"a\": 110, - \"b\": 20, + \"b\": 110, \"desde\": Object { \"a\": \"inicio\", \"b\": \"fin\", }, \"forma\": \"esquina\", 36 | if (mal) { expect(mal, 'dice cuál componente').toMatch(/«|círculo/); expect(plan.estado).toBe('bloqueado'); const "
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "08-limites-y-azar.spec.ts · al azar por la pantalla, semilla 2",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: importado, igual expect(received).toEqual(expected) // deep equality - Expected - 1 + Received + 1 @@ -52,11 +52,11 @@ \"n\": 3, \"nombre\": \"\", \"operaciones\": Array [ Object { \"a\": 240, - \"b\": 110, + \"b\": 240, \"desde\": Object { \"a\": \"inicio\", \"b\": \"fin\", }, \"forma\": \"esquina\", 36 | if (mal) { expect(mal, 'dice cuál componente').toMatch(/«|círculo/); expect(plan.estado).toBe('bloqueado'); const"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "08-limites-y-azar.spec.ts · al azar por la pantalla, semilla 4",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: importado, igual expect(received).toEqual(expected) // deep equality - Expected - 2 + Received + 2 @@ -34,11 +34,11 @@ \"n\": 2, \"nombre\": \"\", \"operaciones\": Array [ Object { \"a\": 60, - \"b\": 700, + \"b\": 60, \"desde\": Object { \"a\": \"fin\", \"b\": \"inicio\", }, \"forma\": \"esquina\", @@ -46,11 +46,11 @@ \"retira\": \"cerca\", \"tipo\": \"diagonal\", }, Object { \"a\": 240, - \"b\": 20, + \"b\": 240, \"desde\": Object "
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "08-limites-y-azar.spec.ts · al azar por la pantalla, semilla 5",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: importado, igual expect(received).toEqual(expected) // deep equality - Expected - 2 + Received + 2 @@ -16,11 +16,11 @@ \"n\": 1, \"nombre\": \"\", \"operaciones\": Array [ Object { \"a\": 20, - \"b\": 700, + \"b\": 20, \"desde\": Object { \"a\": \"fin\", \"b\": \"fin\", }, \"forma\": \"esquina\", @@ -28,11 +28,11 @@ \"retira\": \"cerca\", \"tipo\": \"diagonal\", }, Object { \"a\": 20, - \"b\": 60, + \"b\": 20, \"desde\": Object { \"a\""
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "08-limites-y-azar.spec.ts · al azar por la pantalla, semilla 7",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: importado, igual expect(received).toEqual(expected) // deep equality - Expected - 1 + Received + 1 @@ -34,11 +34,11 @@ \"n\": 2, \"nombre\": \"\", \"operaciones\": Array [ Object { \"a\": 240, - \"b\": 20, + \"b\": 240, \"desde\": Object { \"a\": \"fin\", \"b\": \"fin\", }, \"forma\": \"esquina\", 36 | if (mal) { expect(mal, 'dice cuál componente').toMatch(/«|círculo/); expect(plan.estado).toBe('bloqueado'); const d ="
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "08-limites-y-azar.spec.ts · al azar por la pantalla, semilla 8",
+     "estado": "mal",
+     "deAmbiente": false,
+     "porque": "Error: importado, igual expect(received).toEqual(expected) // deep equality - Expected - 1 + Received + 1 @@ -52,11 +52,11 @@ \"n\": 3, \"nombre\": \"\", \"operaciones\": Array [ Object { \"a\": 160, - \"b\": 240, + \"b\": 160, \"desde\": Object { \"a\": \"inicio\", \"b\": \"inicio\", }, \"forma\": \"esquina\", 36 | if (mal) { expect(mal, 'dice cuál componente').toMatch(/«|círculo/); expect(plan.estado).toBe('bloqueado'); co"
+    }
+   ]
+  },
+  {
+   "defecto": "neutro",
+   "control": true,
+   "que": "cambia el HTML y nada más",
+   "cambio": {
+    "archivo": "index.html",
+    "antes": "<head>",
+    "despues": "<head><meta name=\"control-de-fuego\" content=\"neutro\">"
+   },
+   "sha256 de la copia": "3d6655606d426b537f48fa3f213c87d1d7101584721ead43d8df661f540981e1",
+   "veredicto": "no detectado",
+   "debe": "no detectado",
+   "bien": true,
+   "firma": [],
+   "repetida": null,
+   "firmasAjenas": [],
+   "cuentas": {
+    "unitarias": {
+     "superadas": 42,
+     "fallidas": 0,
+     "omitidas": 0,
+     "noEjecutadas": 0
+    },
+    "navegador": {
+     "superadas": 46,
+     "fallidas": 0,
+     "omitidas": 0,
+     "noEjecutadas": 0
+    }
+   },
+   "fallasNuevas": 0,
+   "fallasDelEquipo": 0,
+   "fallas": []
+  },
+  {
+   "defecto": "ambiente",
+   "control": true,
+   "que": "la aplicación está bien, pero el navegador no abre",
+   "sha256 de la copia": "30e6e2c4d807186da7469feed6befeda035cfe5d78bdcca7ee31291b9e48dbea",
+   "veredicto": "no concluyente",
+   "debe": "no concluyente",
+   "bien": true,
+   "firma": [],
+   "repetida": null,
+   "firmasAjenas": [],
+   "cuentas": {
+    "navegador": {
+     "superadas": 0,
+     "fallidas": 46,
+     "omitidas": 0,
+     "noEjecutadas": 0
+    }
+   },
+   "fallasNuevas": 46,
+   "fallasDelEquipo": 46,
+   "fallas": [
+    {
+     "grupo": "Navegador",
+     "prueba": "01-caso-1200-a-1350.spec.ts · al pasar de 1200 a 1350 se recalculan piezas, materiales y costos, y al volver queda como estaba",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "01-caso-1200-a-1350.spec.ts · guardar, recargar, exportar, importar en otro computador y restaurar la copia general",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "01-caso-1200-a-1350.spec.ts · un cambio que se acaba de escribir no se pierde al cerrar la página",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "02-cajonera-anterior.spec.ts · la cajonera de un proyecto anterior pasa de 560 a 610 de fondo",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "03-migracion.spec.ts · personalizado-5.3.0: los documentos son los que daba la 5.3.0",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "03-migracion.spec.ts · personalizado-con-frentes-5.3.0: los documentos son los que daba la 5.3.0",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "03-migracion.spec.ts · biblioteca-5.2.6: los documentos son los que daba la 5.2.6",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "03-migracion.spec.ts · actualizar en el mismo computador: lo guardado por la 5.3.0 lo abre la versión final",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "03-migracion.spec.ts · un archivo dañado o de otra cosa no entra ni borra lo que hay",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "04-diagonal-y-documentos.spec.ts · recorte de 80 × 60 y diagonal de 200 × 300 en el mismo costado: todos los documentos dicen lo mismo",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "04-diagonal-y-documentos.spec.ts · la diagonal guarda sus distancias cuando el costado pasa de 1200 × 400 a 1300 × 450",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "04-diagonal-y-documentos.spec.ts · las cuatro esquinas y los dos sentidos quedan donde se pidieron",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "05-editor.spec.ts · entrepaños: agregar, mover, redimensionar, copiar y eliminar",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "05-editor.spec.ts · divisiones: agregar, mover, redimensionar, copiar y eliminar",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "05-editor.spec.ts · dos puertas con cuatro bisagras y tres cajones con sus piezas y tres pares de rieles",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "05-editor.spec.ts · deshacer y rehacer, paso por paso",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "05-editor.spec.ts · duplicar un mueble no comparte componentes",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "05-editor.spec.ts · «Mi biblioteca»: guardar, usar en otro proyecto y cambiar la copia sin tocar el original",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "05-editor.spec.ts · lo que no puede ser se dice con el nombre del componente y bloquea el plan › choques entre tableros",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "05-editor.spec.ts · lo que no puede ser se dice con el nombre del componente y bloquea el plan › componentes fuera del mueble",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "05-editor.spec.ts · lo que no puede ser se dice con el nombre del componente y bloquea el plan › apoyos en círculo",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "05-editor.spec.ts · lo que no puede ser se dice con el nombre del componente y bloquea el plan › una referencia a un tablero que no existe",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "06-bloqueos.spec.ts · diagonales que no se pueden hacer",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "06-bloqueos.spec.ts · recortes que no se pueden hacer",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "06-bloqueos.spec.ts · un arco queda anotado, no se dibuja parecido, y bloquea",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "07-aprobacion.spec.ts · antes de aprobar se piden el anclaje, los dos cantos y la unión afectada",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "07-aprobacion.spec.ts · una aprobación ficticia dura después de recargar, y los papeles dejan de ser borrador",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "07-aprobacion.spec.ts · tumba la aprobación cambiar una dimensión del mueble",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "07-aprobacion.spec.ts · tumba la aprobación cambiar el recorte",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "07-aprobacion.spec.ts · tumba la aprobación cambiar la diagonal",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "07-aprobacion.spec.ts · tumba la aprobación cambiar un herraje: de manija a push",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "07-aprobacion.spec.ts · tumba la aprobación cambiar cómo se une un entrepaño",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "07-aprobacion.spec.ts · tumba la aprobación cambiar de dónde se mide un entrepaño",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "07-aprobacion.spec.ts · tumba la aprobación cambiar quitar un componente",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "07-aprobacion.spec.ts · cambiar a qué tablero llega un componente tumba la aprobación",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "08-limites-y-azar.spec.ts · las medidas del mueble: el mínimo y el máximo entran; lo que se pasa no, y se dice",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "08-limites-y-azar.spec.ts · trabajos junto al borde y piezas angostas: se permite hasta el grueso del tablero, ni un milímetro menos",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "08-limites-y-azar.spec.ts · cinco trabajos en un solo tablero, y montarlos uno sobre otro no se deja",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "08-limites-y-azar.spec.ts · al azar por la pantalla, semilla 1",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "08-limites-y-azar.spec.ts · al azar por la pantalla, semilla 2",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "08-limites-y-azar.spec.ts · al azar por la pantalla, semilla 3",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "08-limites-y-azar.spec.ts · al azar por la pantalla, semilla 4",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "08-limites-y-azar.spec.ts · al azar por la pantalla, semilla 5",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "08-limites-y-azar.spec.ts · al azar por la pantalla, semilla 6",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "08-limites-y-azar.spec.ts · al azar por la pantalla, semilla 7",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    },
+    {
+     "grupo": "Navegador",
+     "prueba": "08-limites-y-azar.spec.ts · al azar por la pantalla, semilla 8",
+     "estado": "mal",
+     "deAmbiente": true,
+     "porque": "Error: browserType.launch: Failed to launch chromium because executable doesn't exist at /no/hay/navegador"
+    }
+   ]
+  }
+ ]
+}
